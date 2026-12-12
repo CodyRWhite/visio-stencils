@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="306mm" height="128.4mm" viewBox="0 0 306 128.4"><title>Cisco Meraki MR46 - Top (face seen from below)</title><defs></defs>
+<path d="M3.0,4.494000000000001 Q153.0,-4.494000000000001 303.0,4.494000000000001 Q306,4.494000000000001 306,7.494000000000001 V120.906 Q306,123.906 303.0,123.906 Q153.0,132.894 3.0,123.906 Q0,123.906 0,120.906 V7.494000000000001 Q0,4.494000000000001 3.0,4.494000000000001 Z" fill="#f1f2f3" stroke="#8b8f94" stroke-width="0.6"/>
+<line x1="73.44" y1="2.6964" x2="73.44" y2="125.70360000000001" stroke="#b9bcc0" stroke-width="0.4"/>
+<line x1="232.56" y1="2.6964" x2="232.56" y2="125.70360000000001" stroke="#b9bcc0" stroke-width="0.4"/>
+<path d="M12.24,64.2 H67.32000000000001" stroke="none"/>
+<text x="153.0" y="69.336" font-family="Arial,Helvetica,sans-serif" font-size="15.408" fill="#6b6f74" text-anchor="middle" font-weight="bold">Cisco Meraki</text>
+<rect x="1.6" y="61.2" width="1.6" height="6" rx="0.8" fill="#43b02a"/>
+<text x="153.0" y="120.906" font-family="Arial,Helvetica,sans-serif" font-size="8.988000000000001" fill="#6b6f74" text-anchor="middle" font-weight="normal">MR46</text>
+</svg>

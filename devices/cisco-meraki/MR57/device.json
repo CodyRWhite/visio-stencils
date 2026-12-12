@@ -1,0 +1,38 @@
+{
+  "vendor": "Cisco Meraki",
+  "model": "MR57",
+  "category": "Wireless",
+  "description": "Wi-Fi 6E tri-band cloud-managed access point",
+  "rack_units": 0,
+  "status": "needs-review",
+  "props": {
+    "Manufacturer": "Cisco Meraki",
+    "Model": "MR57",
+    "Category": "Wireless",
+    "Description": "Wi-Fi 6E tri-band cloud-managed access point",
+    "Rack Units": "0",
+    "Ports": "2x 5G mGig RJ45 (Eth0/Eth1 PoE), 12V DC jack, USB-A, reset, Kensington",
+    "Dimensions HxWxD mm": "56 x 260 x 260",
+    "Weight kg": "1.7",
+    "Asset Tag": "",
+    "Serial Number": "",
+    "Hostname/IP": "",
+    "Rack Location": ""
+  },
+  "views": [
+    {
+      "view": "Top",
+      "svg": "MR57_top.svg",
+      "width_mm": 260,
+      "height_mm": 260,
+      "prompt": "Meraki MR57 - Top (face seen from below when ceiling mounted)"
+    },
+    {
+      "view": "Ports",
+      "svg": "MR57_ports.svg",
+      "width_mm": 260,
+      "height_mm": 260,
+      "prompt": "Meraki MR57 - Ports (back panel, cable bay)"
+    }
+  ]
+}

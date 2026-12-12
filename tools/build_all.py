@@ -27,6 +27,11 @@ MM_PER_IN = 25.4
 DPI = 300
 
 
+def slug(name):
+    """File-name-safe vendor name: spaces -> hyphens ('Cisco Meraki' -> 'Cisco-Meraki')."""
+    return name.replace(" ", "-")
+
+
 def devices(filters):
     for f in sorted(glob.glob(os.path.join(ROOT, "devices", "*", "*", "device.json"))):
         d = os.path.dirname(f)
@@ -54,7 +59,7 @@ def masters_for(dev, svg_dir):
 
 def build_device(key, ddir, dev):
     vendor_dir = key.split("/")[0]
-    vend, model = dev["vendor"], dev["model"]
+    vend, model = slug(dev["vendor"]), dev["model"]
     svg_out = os.path.join(ROOT, "assets", "svg", vendor_dir)
     png_out = os.path.join(ROOT, "assets", "png", vendor_dir)
     vis_out = os.path.join(ROOT, "assets", "visio", vendor_dir)
@@ -96,7 +101,7 @@ def update_catalog(all_devs):
     for key, _, dev in sorted(all_devs, key=lambda x: (x[2]["category"], x[0])):
         vd = key.split("/")[0]
         views = ", ".join(v["view"] for v in dev["views"])
-        stencil = f'[{dev["vendor"]}_{dev["model"]}.vssx](assets/visio/{vd}/{dev["vendor"]}_{dev["model"]}.vssx)'
+        stencil = f'[{slug(dev["vendor"])}_{dev["model"]}.vssx](assets/visio/{vd}/{slug(dev["vendor"])}_{dev["model"]}.vssx)'
         rows.append(f'| {dev["vendor"]} | {dev["model"]} | {dev["category"]} | {dev.get("rack_units", "")}U '
                     f'| {views} | {stencil} | {dev.get("status", "")} |')
     pre, rest = txt.split(start, 1)
@@ -121,7 +126,7 @@ def main():
     for (vd, vend), ms in by_vendor.items():
         if all(os.path.exists(m["svg"]) for m in ms):
             bv.build({"title": f"{vend} - All", "masters": ms},
-                     os.path.join(ROOT, "assets", "visio", vd, f"{vend}_All.vssx"))
+                     os.path.join(ROOT, "assets", "visio", vd, f"{slug(vend)}_All.vssx"))
     update_catalog(all_devs)
 
 
