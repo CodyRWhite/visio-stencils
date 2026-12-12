@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="445.0mm" height="44.0mm" viewBox="0 0 445.0 44.0"><title>Cisco CBS350-48T-4G - Rear (1RU)</title><defs><pattern id="hex" width="6.60" height="3.81" patternUnits="userSpaceOnUse"><rect width="6.60" height="3.81" fill="#3a3a3a"/><polygon points="1.80,0.00 0.90,1.56 -0.90,1.56 -1.80,0.00 -0.90,-1.56 0.90,-1.56" fill="#050505"/><polygon points="8.40,0.00 7.50,1.56 5.70,1.56 4.80,0.00 5.70,-1.56 7.50,-1.56" fill="#050505"/><polygon points="1.80,3.81 0.90,5.37 -0.90,5.37 -1.80,3.81 -0.90,2.25 0.90,2.25" fill="#050505"/><polygon points="8.40,3.81 7.50,5.37 5.70,5.37 4.80,3.81 5.70,2.25 7.50,2.25" fill="#050505"/><polygon points="5.10,1.91 4.20,3.47 2.40,3.47 1.50,1.91 2.40,0.34 4.20,0.34" fill="#050505"/></pattern></defs>
+<rect x="0.3" y="0.3" width="444.4" height="43.4" fill="#c4c7c9" stroke="#7d8183" stroke-width="0.5"/>
+<rect x="30" y="15" width="11.8" height="10.5" fill="#b5b5b5" stroke="#555" stroke-width="0.4"/><rect x="31.2" y="16.2" width="9.4" height="8.1" fill="#111"/><rect x="34.1" y="23.1" width="3.6" height="1.6" fill="#b5b5b5"/>
+<text x="35.9" y="30" font-family="Arial,Helvetica,sans-serif" font-size="1.7" fill="#333" text-anchor="middle" font-weight="normal">CONSOLE</text>
+<rect x="75" y="19" width="7" height="3.2" rx="1.6" fill="#222"/>
+<text x="78.5" y="26" font-family="Arial,Helvetica,sans-serif" font-size="1.5" fill="#333" text-anchor="middle" font-weight="normal">LOCK</text>
+<circle cx="300" cy="22" r="14" fill="#2a2a2a" stroke="#666" stroke-width="0.4"/><circle cx="300" cy="22" r="12" fill="url(#hex)"/><circle cx="300" cy="22" r="3.4" fill="#555"/>
+<circle cx="350" cy="36" r="2.0" fill="#9a9a9a" stroke="#555" stroke-width="0.4"/><line x1="348.8" y1="36" x2="351.2" y2="36" stroke="#444" stroke-width="0.5"/>
+<text x="350" y="31.5" font-family="Arial,Helvetica,sans-serif" font-size="1.4" fill="#333" text-anchor="middle" font-weight="normal">GND</text>
+<rect x="372" y="10" width="26" height="22" fill="#1a1a1a" stroke="#555" stroke-width="0.4"/>
+<path d="M375,14 h20 v9 l-4,5 h-12 l-4,-5 z" fill="#050505" stroke="#666" stroke-width="0.3"/>
+<rect x="376" y="16" width="3" height="4" fill="#aaa"/><rect x="391" y="16" width="3" height="4" fill="#aaa"/><rect x="383.5" y="23" width="3" height="3" fill="#aaa"/>
+<text x="385" y="36.5" font-family="Arial,Helvetica,sans-serif" font-size="1.5" fill="#333" text-anchor="middle" font-weight="normal">100-240V~ 50/60Hz</text>
+<circle cx="6" cy="22" r="1.6" fill="#9a9a9a" stroke="#555" stroke-width="0.4"/><line x1="5.04" y1="22" x2="6.96" y2="22" stroke="#444" stroke-width="0.5"/>
+<circle cx="439" cy="22" r="1.6" fill="#9a9a9a" stroke="#555" stroke-width="0.4"/><line x1="438.04" y1="22" x2="439.96" y2="22" stroke="#444" stroke-width="0.5"/>
+</svg>
