@@ -1,0 +1,52 @@
+{
+  "vendor": "HPE",
+  "model": "DL380-Gen10",
+  "category": "Server",
+  "description": "HPE ProLiant DL380 Gen10, 2U 2P rack server",
+  "rack_units": 2,
+  "status": "needs-review",
+  "props": {
+    "Manufacturer": "Hewlett Packard Enterprise",
+    "Model": "ProLiant DL380 Gen10",
+    "Category": "Server",
+    "Description": "HPE ProLiant DL380 Gen10, 2U 2P rack server",
+    "Rack Units": "2U",
+    "Dimensions HxWxD mm": "87.3 x 445.4 x 679.4 (SFF), 730.2 (LFF)",
+    "Weight kg": "14.9-19.5 (SFF), 17.1-24.5 (LFF)",
+    "Drive Bays": "8SFF / 24SFF / 12LFF front variants",
+    "Asset Tag": "",
+    "Serial Number": "",
+    "Hostname/IP": "",
+    "Rack Location": ""
+  },
+  "views": [
+    {
+      "view": "Front 8SFF",
+      "svg": "DL380-Gen10_front_8sff.svg",
+      "width_mm": 482.6,
+      "height_mm": 88.9,
+      "prompt": "HPE ProLiant DL380 Gen10, front 8sff (19in incl. rack ears)"
+    },
+    {
+      "view": "Front 24SFF",
+      "svg": "DL380-Gen10_front_24sff.svg",
+      "width_mm": 482.6,
+      "height_mm": 88.9,
+      "prompt": "HPE ProLiant DL380 Gen10, front 24sff (19in incl. rack ears)"
+    },
+    {
+      "view": "Front 12LFF",
+      "svg": "DL380-Gen10_front_12lff.svg",
+      "width_mm": 482.6,
+      "height_mm": 88.9,
+      "prompt": "HPE ProLiant DL380 Gen10, front 12lff (19in incl. rack ears)"
+    },
+    {
+      "view": "Rear",
+      "svg": "DL380-Gen10_rear.svg",
+      "width_mm": 445.4,
+      "height_mm": 87.3,
+      "prompt": "HPE ProLiant DL380 Gen10, rear (chassis)"
+    }
+  ]
+}

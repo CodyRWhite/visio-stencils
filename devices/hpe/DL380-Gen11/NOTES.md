@@ -1,0 +1,28 @@
+# HPE ProLiant DL380 Gen11 - notes
+
+Status: needs-review (photo check pending for the 24SFF front; everything else was read from HPE QuickSpecs figures).
+
+## Sources
+- QuickSpecs (HTML): https://www.hpe.com/us/en/collaterals/collateral.a50004307enw.html
+- QuickSpecs (API text): https://support.hpe.com/hpesc/public/api/document/a50004307enw
+- Figures viewed (HPE QuickSpecs overview, not stored in repo):
+  - Front 8SFF + Universal Media Bay: https://assets.ext.hpe.com/is/image/hpedam/a50004307enw_block1img2?$crimg$
+  - Front 12LFF: https://assets.ext.hpe.com/is/image/hpedam/a50004307enw_block1img3?$crimg$
+  - Front 12EDSFF: https://assets.ext.hpe.com/is/image/hpedam/a50004307enw_block1img5?$crimg$
+  - Rear (standard for all DL380 Gen11): https://assets.ext.hpe.com/is/image/hpedam/a50004307enw_block1img8?$crimg$
+
+## Dimensions
+SFF/EDSFF 8.75 x 44.8 x 72.7 cm; LFF 8.75 x 44.8 x 73.25 cm; 16-33 kg (SFF), 18-37 kg (LFF).
+Fronts drawn 482.6 x 88.9 mm; rear 448 x 87.5 mm.
+
+## Views and assumptions
+- Front 8SFF: Box 1 = Universal Media Bay (DisplayPort + 2x USB 2.0), Box 2 = blank, Box 3 = 8 SFF (matches photo + QuickSpecs).
+- Front 24SFF: three 8SFF boxes (QuickSpecs: 8SFF upgradable to 24SFF). Composed from the 8SFF box; no 24SFF photo seen.
+- Front 12LFF: 4 x 3 grid (photo).
+- Right ear: power, health, NIC, UID, iLO service port, USB 3.2 Gen1; left ear: serial-number pull tab, drive support label.
+- Rear: primary riser slots 1-3, secondary riser 4-6, tertiary riser 7-8 (optional), OCP 3.0 slots (x2, covered), 2 USB 3.2, iLO, serial (optional), VGA, 2 flex-slot PSUs, optional NS204i-u. Horizontal positions scaled from the QuickSpecs rear figure (approximate).
+- Variants chosen (most common real Gen11 cages): 8SFF, 24SFF, 12LFF. Other Gen11 cages not drawn: 12EDSFF (E3.S, up to 36 EDSFF), 8LFF, 8SFF with NVMe/U.3 cages (same face as 8SFF), 2LFF/4LFF/2SFF rear cages.
+- Drive carrier artwork (vents, red latch, LEDs) is a generic drawing, not a copy of HPE artwork.
+
+## Open questions
+- Confirm 24SFF look and exact rear slot spacing against a straight-on photo (photo check pending, browser pane was hidden).
