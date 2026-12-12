@@ -1,0 +1,44 @@
+{
+  "vendor": "Cisco",
+  "model": "FPR1120",
+  "category": "Firewall",
+  "description": "Cisco Firepower 1120 NGFW (FPR1120-NGFW-K9), 8x GE RJ45 + 4x 1G SFP, 1U",
+  "rack_units": 1,
+  "status": "needs-review",
+  "props": {
+    "Manufacturer": "Cisco",
+    "Model": "FPR1120",
+    "Category": "Firewall",
+    "Description": "Cisco Firepower 1120 NGFW (FPR1120-NGFW-K9), 8x GE RJ45 + 4x 1G SFP, 1U",
+    "Rack Units": "1U",
+    "PIDs": "FPR1120-NGFW-K9 (Threat Defense), FPR1120-ASA-K9; rack brackets FPR1K-RM-BRKT= (included, 2-post/4-post per guide)",
+    "Network Ports": "8x 10/100/1000 RJ45, 4x 1G SFP (ports 9-12)",
+    "Management Ports": "1x RJ45 mgmt, RJ45 console, USB mini-B console, USB-A 3.0",
+    "Storage": "200 GB SATA SSD (field-replaceable)",
+    "Power": "1x fixed AC, no redundancy",
+    "PoE": "No",
+    "I/O Side": "Rear (front panel has no connectors)",
+    "Dimensions HxWxD mm": "43.7 x 436.9 x 268.7",
+    "Weight kg": "3.63",
+    "Asset Tag": "",
+    "Serial Number": "",
+    "Hostname/IP": "",
+    "Rack Location": ""
+  },
+  "views": [
+    {
+      "view": "Front",
+      "svg": "FPR1120_front.svg",
+      "width_mm": 482.6,
+      "height_mm": 44.45,
+      "prompt": "Cisco Firepower 1120 1U, front (19in incl. rack brackets)"
+    },
+    {
+      "view": "Rear",
+      "svg": "FPR1120_rear.svg",
+      "width_mm": 436.9,
+      "height_mm": 43.7,
+      "prompt": "Cisco Firepower 1120 1U, rear (I/O side)"
+    }
+  ]
+}
