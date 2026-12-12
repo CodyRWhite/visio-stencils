@@ -49,8 +49,10 @@ connection point on each side.
 | HPE | StoreEver-1-8-G2-LTO7 | Backup | 1U | Front, Rear | [HPE_StoreEver-1-8-G2-LTO7.vssx](assets/visio/hpe/HPE_StoreEver-1-8-G2-LTO7.vssx) | needs-review |
 | Cisco Meraki | MX67W | Firewall | 0U | Front, Rear | [Cisco-Meraki_MX67W.vssx](assets/visio/cisco-meraki/Cisco-Meraki_MX67W.vssx) | needs-review |
 | Cisco Meraki | MX68W | Firewall | 0U | Front, Rear | [Cisco-Meraki_MX68W.vssx](assets/visio/cisco-meraki/Cisco-Meraki_MX68W.vssx) | needs-review |
+| Cisco | CSF1230 | Firewall | 1U | Front, Rear | [Cisco_CSF1230.vssx](assets/visio/cisco/Cisco_CSF1230.vssx) | needs-review |
 | Cisco | FMC1600 | Firewall | 1U | Front, Rear | [Cisco_FMC1600.vssx](assets/visio/cisco/Cisco_FMC1600.vssx) | needs-review |
 | Cisco | FMC2600 | Firewall | 1U | Front, Rear | [Cisco_FMC2600.vssx](assets/visio/cisco/Cisco_FMC2600.vssx) | complete |
+| Cisco | FPR1120 | Firewall | 1U | Front, Rear | [Cisco_FPR1120.vssx](assets/visio/cisco/Cisco_FPR1120.vssx) | needs-review |
 | Avocent | MPU2032 | KVM | 1U | Front, Rear | [Avocent_MPU2032.vssx](assets/visio/avocent/Avocent_MPU2032.vssx) | needs-review |
 | Cisco | C1111-8P | Router | 0U | Top, Front, Rear | [Cisco_C1111-8P.vssx](assets/visio/cisco/Cisco_C1111-8P.vssx) | needs-review |
 | Cisco | C8200-1N-4T | Router | 1U | Front, Rear | [Cisco_C8200-1N-4T.vssx](assets/visio/cisco/Cisco_C8200-1N-4T.vssx) | needs-review |
