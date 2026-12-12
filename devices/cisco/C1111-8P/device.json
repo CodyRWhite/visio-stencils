@@ -1,0 +1,45 @@
+{
+  "vendor": "Cisco",
+  "model": "C1111-8P",
+  "category": "Router",
+  "description": "Cisco ISR 1100, 1 WAN + 8 GE LAN (4 PoE, 2 PoE+), desktop",
+  "rack_units": 0,
+  "status": "needs-review",
+  "props": {
+    "Manufacturer": "Cisco Systems",
+    "Model": "C1111-8P",
+    "Category": "Router",
+    "Description": "ISR 1100 8-port LAN dual GE WAN router",
+    "Rack Units": "Desktop (rack kit optional)",
+    "Ports": "2x WAN GE (1 RJ45/SFP combo), 8x GE LAN, USB 3.0, micro-USB console",
+    "Dimensions HxWxD mm": "42 x 323 x 230",
+    "Weight kg": "2.5",
+    "Asset Tag": "",
+    "Serial Number": "",
+    "Hostname/IP": "",
+    "Rack Location": ""
+  },
+  "views": [
+    {
+      "view": "Top",
+      "svg": "C1111-8P_top.svg",
+      "width_mm": 323,
+      "height_mm": 230,
+      "prompt": "Cisco C1111-8P, top (footprint)"
+    },
+    {
+      "view": "Front",
+      "svg": "C1111-8P_front.svg",
+      "width_mm": 323,
+      "height_mm": 42,
+      "prompt": "Cisco C1111-8P, front"
+    },
+    {
+      "view": "Rear",
+      "svg": "C1111-8P_rear.svg",
+      "width_mm": 323,
+      "height_mm": 42,
+      "prompt": "Cisco C1111-8P, rear I/O face"
+    }
+  ]
+}
