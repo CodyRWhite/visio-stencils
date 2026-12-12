@@ -1,0 +1,41 @@
+{
+  "vendor": "HPE",
+  "model": "StoreEver-1-8-G2-LTO7",
+  "category": "Backup",
+  "description": "HPE StoreEver 1/8 G2 Tape Autoloader with LTO-7 Ultrium 15000 drive, 1U, 8 slots",
+  "rack_units": 1,
+  "status": "needs-review",
+  "props": {
+    "Manufacturer": "Hewlett Packard Enterprise",
+    "Model": "StoreEver 1/8 G2 Tape Autoloader (LTO-7 Ultrium 15000)",
+    "Category": "Backup",
+    "Description": "1/8 G2 tape autoloader, 1x LTO-7 half-height drive, 8 slots, 1U",
+    "Rack Units": "1U",
+    "Slots": "8 (2 magazines of 4, mailslot configurable)",
+    "Drive": "LTO-7 Ultrium 15000 (FC N7P34A or SAS N7P35A)",
+    "Management": "RJ45 Ethernet (RMI), USB",
+    "Power": "100-127/200-240 VAC, 80 W max",
+    "Dimensions HxWxD mm": "43 x 482 x 810 (incl. ears)",
+    "Weight kg": "11.5 (13.1 with 8 cartridges)",
+    "Asset Tag": "",
+    "Serial Number": "",
+    "Hostname/IP": "",
+    "Rack Location": ""
+  },
+  "views": [
+    {
+      "view": "Front",
+      "svg": "StoreEver-1-8-G2-LTO7_front.svg",
+      "width_mm": 482.6,
+      "height_mm": 44.45,
+      "prompt": "HPE StoreEver 1/8 G2 Tape Autoloader, front (19in incl. ears)"
+    },
+    {
+      "view": "Rear",
+      "svg": "StoreEver-1-8-G2-LTO7_rear.svg",
+      "width_mm": 440,
+      "height_mm": 43.2,
+      "prompt": "HPE StoreEver 1/8 G2 Tape Autoloader LTO-7 (SAS drive shown), rear"
+    }
+  ]
+}
