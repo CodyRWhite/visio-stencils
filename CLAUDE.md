@@ -23,3 +23,6 @@ Purpose: to-scale SVG/PNG/Visio stencils of hardware with no usable vendor stenc
 - Git: one topic per `feature/<topic>` branch; merge into `main` (integration branch); push both.
   Author commits as Cody White <56890437+CodyRWhite@users.noreply.github.com>, no co-author / "generated with" footers.
 - Don't hand-edit anything under `assets/`; it is rebuilt by `tools/build_all.py`.
+- Asset file names use the vendor name with spaces replaced by hyphens (e.g. `Cisco-Meraki_MR36.vssx`).
+- LibreOffice previews paint transparent areas of a shape's image in its default blue and add a thin
+  blue outline. That's a LibreOffice rendering quirk, not a stencil defect; Visio honours PNG transparency.
