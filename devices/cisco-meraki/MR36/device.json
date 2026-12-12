@@ -1,0 +1,38 @@
+{
+  "vendor": "Cisco Meraki",
+  "model": "MR36",
+  "category": "Wireless",
+  "description": "Wi-Fi 6 dual-band cloud-managed access point",
+  "rack_units": 0,
+  "status": "needs-review",
+  "props": {
+    "Manufacturer": "Cisco Meraki",
+    "Model": "MR36",
+    "Category": "Wireless",
+    "Description": "Wi-Fi 6 dual-band cloud-managed access point",
+    "Rack Units": "0",
+    "Ports": "1x 1G RJ45 Eth0 (802.3af PoE), 12V DC jack, reset, Kensington",
+    "Dimensions HxWxD mm": "36 x 250 x 120 (H x L x W)",
+    "Weight kg": "0.49",
+    "Asset Tag": "",
+    "Serial Number": "",
+    "Hostname/IP": "",
+    "Rack Location": ""
+  },
+  "views": [
+    {
+      "view": "Top",
+      "svg": "MR36_top.svg",
+      "width_mm": 250,
+      "height_mm": 120,
+      "prompt": "Meraki MR36 - Top (face seen from below when ceiling mounted)"
+    },
+    {
+      "view": "Ports",
+      "svg": "MR36_ports.svg",
+      "width_mm": 250,
+      "height_mm": 120,
+      "prompt": "Meraki MR36 - Ports (back panel, cable bay)"
+    }
+  ]
+}

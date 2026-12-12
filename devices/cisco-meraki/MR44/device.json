@@ -1,0 +1,38 @@
+{
+  "vendor": "Cisco Meraki",
+  "model": "MR44",
+  "category": "Wireless",
+  "description": "Wi-Fi 6 4x4 cloud-managed access point",
+  "rack_units": 0,
+  "status": "needs-review",
+  "props": {
+    "Manufacturer": "Cisco Meraki",
+    "Model": "MR44",
+    "Category": "Wireless",
+    "Description": "Wi-Fi 6 4x4 cloud-managed access point",
+    "Rack Units": "0",
+    "Ports": "1x 2.5G RJ45 Eth0 (802.3at PoE), 12V DC jack, reset, Kensington",
+    "Dimensions HxWxD mm": "44.3 x 306 x 128.4 (H x L x W)",
+    "Weight kg": "0.74",
+    "Asset Tag": "",
+    "Serial Number": "",
+    "Hostname/IP": "",
+    "Rack Location": ""
+  },
+  "views": [
+    {
+      "view": "Top",
+      "svg": "MR44_top.svg",
+      "width_mm": 306,
+      "height_mm": 128.4,
+      "prompt": "Meraki MR44 - Top (face seen from below when ceiling mounted)"
+    },
+    {
+      "view": "Ports",
+      "svg": "MR44_ports.svg",
+      "width_mm": 306,
+      "height_mm": 128.4,
+      "prompt": "Meraki MR44 - Ports (back panel, cable bay)"
+    }
+  ]
+}

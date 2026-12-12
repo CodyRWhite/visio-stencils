@@ -1,0 +1,38 @@
+{
+  "vendor": "Cisco Meraki",
+  "model": "MR56",
+  "category": "Wireless",
+  "description": "Wi-Fi 6 8x8 cloud-managed access point",
+  "rack_units": 0,
+  "status": "needs-review",
+  "props": {
+    "Manufacturer": "Cisco Meraki",
+    "Model": "MR56",
+    "Category": "Wireless",
+    "Description": "Wi-Fi 6 8x8 cloud-managed access point",
+    "Rack Units": "0",
+    "Ports": "1x 5G mGig RJ45 Eth0 (802.3at PoE), 12V DC jack, reset, Kensington",
+    "Dimensions HxWxD mm": "44.7 x 326 x 140.8 (H x L x W)",
+    "Weight kg": "1.0",
+    "Asset Tag": "",
+    "Serial Number": "",
+    "Hostname/IP": "",
+    "Rack Location": ""
+  },
+  "views": [
+    {
+      "view": "Top",
+      "svg": "MR56_top.svg",
+      "width_mm": 326,
+      "height_mm": 140.8,
+      "prompt": "Meraki MR56 - Top (face seen from below when ceiling mounted)"
+    },
+    {
+      "view": "Ports",
+      "svg": "MR56_ports.svg",
+      "width_mm": 326,
+      "height_mm": 140.8,
+      "prompt": "Meraki MR56 - Ports (back panel, cable bay)"
+    }
+  ]
+}

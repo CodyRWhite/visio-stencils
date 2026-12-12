@@ -1,0 +1,38 @@
+{
+  "vendor": "Cisco Meraki",
+  "model": "CW9172I",
+  "category": "Wireless",
+  "description": "Cisco Wireless Wi-Fi 7 access point (Meraki-managed), internal antennas",
+  "rack_units": 0,
+  "status": "complete",
+  "props": {
+    "Manufacturer": "Cisco (Meraki-managed)",
+    "Model": "CW9172I",
+    "Category": "Wireless",
+    "Description": "Cisco Wireless Wi-Fi 7 access point (Meraki-managed), internal antennas",
+    "Rack Units": "0",
+    "Ports": "1x 2.5G RJ45 (802.3af/at/bt PoE), 54V DC, console, USB 2.0, reset, Kensington",
+    "Dimensions HxWxD mm": "53 x 200 x 200",
+    "Weight kg": "0.874",
+    "Asset Tag": "",
+    "Serial Number": "",
+    "Hostname/IP": "",
+    "Rack Location": ""
+  },
+  "views": [
+    {
+      "view": "Top",
+      "svg": "CW9172I_top.svg",
+      "width_mm": 200,
+      "height_mm": 200,
+      "prompt": "Cisco CW9172I - Top (face seen from below when ceiling mounted)"
+    },
+    {
+      "view": "Ports",
+      "svg": "CW9172I_ports.svg",
+      "width_mm": 200,
+      "height_mm": 53,
+      "prompt": "Cisco CW9172I - Ports (edge view)"
+    }
+  ]
+}

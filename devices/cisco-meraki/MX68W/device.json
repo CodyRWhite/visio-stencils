@@ -1,0 +1,38 @@
+{
+  "vendor": "Cisco Meraki",
+  "model": "MX68W",
+  "category": "Firewall",
+  "description": "Security and SD-WAN appliance with 802.11ac Wi-Fi, desktop/wall",
+  "rack_units": 0,
+  "status": "needs-review",
+  "props": {
+    "Manufacturer": "Cisco Meraki",
+    "Model": "MX68W",
+    "Category": "Firewall",
+    "Description": "Security and SD-WAN appliance with 802.11ac Wi-Fi, desktop/wall",
+    "Rack Units": "0",
+    "Ports": "2x WAN, 8x LAN GbE RJ45, 2x LAN GbE PoE+ (30W), USB 2.0 (side), 2x external RP-SMA dipole antennas",
+    "Dimensions HxWxD mm": "27 x 172 x 284",
+    "Weight kg": "1.16",
+    "Asset Tag": "",
+    "Serial Number": "",
+    "Hostname/IP": "",
+    "Rack Location": ""
+  },
+  "views": [
+    {
+      "view": "Front",
+      "svg": "MX68W_front.svg",
+      "width_mm": 284,
+      "height_mm": 27,
+      "prompt": "Meraki MX68W - Front"
+    },
+    {
+      "view": "Rear",
+      "svg": "MX68W_rear.svg",
+      "width_mm": 284,
+      "height_mm": 112,
+      "prompt": "Meraki MX68W - Rear (port face, antennas upright)"
+    }
+  ]
+}
