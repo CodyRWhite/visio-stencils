@@ -49,7 +49,9 @@ connection point on each side.
 | Cisco | WS-C2960X-48FPS-L | Switch | 1U | Front, Rear | [Cisco_WS-C2960X-48FPS-L.vssx](assets/visio/cisco/Cisco_WS-C2960X-48FPS-L.vssx) | complete |
 | Cisco | WS-C2960X-48TD-L | Switch | 1U | Front, Rear | [Cisco_WS-C2960X-48TD-L.vssx](assets/visio/cisco/Cisco_WS-C2960X-48TD-L.vssx) | complete |
 | Cisco | WS-C2960X-48TS-LL | Switch | 1U | Front, Rear | [Cisco_WS-C2960X-48TS-LL.vssx](assets/visio/cisco/Cisco_WS-C2960X-48TS-LL.vssx) | needs-review |
+| APC | SMX2000RMLV2U | UPS | 2U | Front, Rear | [APC_SMX2000RMLV2U.vssx](assets/visio/apc/APC_SMX2000RMLV2U.vssx) | complete |
 | APC | SRT3000RMXLA | UPS | 2U | Front, Rear | [APC_SRT3000RMXLA.vssx](assets/visio/apc/APC_SRT3000RMXLA.vssx) | complete |
+| Tripp Lite | SMART1500RM2U | UPS | 2U | Front, Rear | [Tripp-Lite_SMART1500RM2U.vssx](assets/visio/tripp-lite/Tripp-Lite_SMART1500RM2U.vssx) | complete |
 <!-- CATALOG:END -->
 
 ## Notes
