@@ -26,3 +26,6 @@ Purpose: to-scale SVG/PNG/Visio stencils of hardware with no usable vendor stenc
 - Asset file names use the vendor name with spaces replaced by hyphens (e.g. `Cisco-Meraki_MR36.vssx`).
 - LibreOffice previews paint transparent areas of a shape's image in its default blue and add a thin
   blue outline. That's a LibreOffice rendering quirk, not a stencil defect; Visio honours PNG transparency.
+- Visio needs `visio/pages/pages.xml` (page ID 0, which document.xml's TopPage points at) and
+  `visio/windows.xml` even in a stencil; without them it reports "some parts are missing or invalid".
+  LibreOffice doesn't care, so a LibreOffice render is NOT proof a file opens in Visio.
