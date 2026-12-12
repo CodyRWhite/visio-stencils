@@ -1,0 +1,38 @@
+{
+  "vendor": "Cisco",
+  "model": "C8300-1N1S-4T2X",
+  "category": "Router",
+  "description": "Catalyst 8300 edge platform, 1RU, 1 NIM + 1 SM, 4x 1GE + 2x 10GE",
+  "rack_units": 1,
+  "status": "needs-review",
+  "props": {
+    "Manufacturer": "Cisco Systems",
+    "Model": "C8300-1N1S-4T2X",
+    "Category": "Router",
+    "Description": "Catalyst 8300 1RU, 1 NIM, 1 SM, 1 PIM, 4x 1GE + 2x 10GE SFP+",
+    "Rack Units": "1U",
+    "Ports": "4x 1GE (2 RJ45 + 2 SFP), 2x 10GE SFP+, MGMT, console, USB, 1 NIM, 1 SM, 1 PIM, 2 PSU bays",
+    "Dimensions HxWxD mm": "43.9 x 444.5 x 412.8",
+    "Weight kg": "9.1 (with 2 PSUs)",
+    "Asset Tag": "",
+    "Serial Number": "",
+    "Hostname/IP": "",
+    "Rack Location": ""
+  },
+  "views": [
+    {
+      "view": "Front",
+      "svg": "C8300-1N1S-4T2X_front.svg",
+      "width_mm": 482.6,
+      "height_mm": 44.45,
+      "prompt": "Cisco C8300-1N1S-4T2X, front (19in incl. ears)"
+    },
+    {
+      "view": "Rear",
+      "svg": "C8300-1N1S-4T2X_rear.svg",
+      "width_mm": 444.5,
+      "height_mm": 43.9,
+      "prompt": "Cisco C8300-1N1S-4T2X, rear (ports and slots)"
+    }
+  ]
+}

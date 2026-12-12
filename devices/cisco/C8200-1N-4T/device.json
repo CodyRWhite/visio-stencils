@@ -1,0 +1,38 @@
+{
+  "vendor": "Cisco",
+  "model": "C8200-1N-4T",
+  "category": "Router",
+  "description": "Catalyst 8200 edge platform, 1RU, 1 NIM, 4x 1GE",
+  "rack_units": 1,
+  "status": "needs-review",
+  "props": {
+    "Manufacturer": "Cisco Systems",
+    "Model": "C8200-1N-4T",
+    "Category": "Router",
+    "Description": "Catalyst 8200 1RU, 1 NIM slot, 1 PIM slot, 4x 1GE WAN",
+    "Rack Units": "1U",
+    "Ports": "2x RJ45 + 2x SFP 1GE, MGMT, console RJ45/mini-USB, 2x USB, 1 NIM, 1 PIM",
+    "Dimensions HxWxD mm": "43.9 x 438.1 x 299.7",
+    "Weight kg": "4.5",
+    "Asset Tag": "",
+    "Serial Number": "",
+    "Hostname/IP": "",
+    "Rack Location": ""
+  },
+  "views": [
+    {
+      "view": "Front",
+      "svg": "C8200-1N-4T_front.svg",
+      "width_mm": 482.6,
+      "height_mm": 44.45,
+      "prompt": "Cisco C8200-1N-4T, front (19in incl. ears)"
+    },
+    {
+      "view": "Rear",
+      "svg": "C8200-1N-4T_rear.svg",
+      "width_mm": 438.1,
+      "height_mm": 43.9,
+      "prompt": "Cisco C8200-1N-4T, rear (ports and slots)"
+    }
+  ]
+}
