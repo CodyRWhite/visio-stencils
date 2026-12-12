@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="439mm" height="88mm" viewBox="0 0 439 88"><title>Tripp Lite SMART1500RM2U - Rear (2U)</title><defs><pattern id="v" width="5" height="5" patternUnits="userSpaceOnUse"><rect width="5" height="5" fill="#1c1c1c"/><circle cx="2.5" cy="2.5" r="1.5" fill="#000"/></pattern></defs>
+<rect x="0.5" y="0.5" width="438" height="87" fill="#262626" stroke="#0d0d0d" stroke-width="0.8"/>
+<circle cx="13" cy="14" r="5" fill="#0a0a0a" stroke="#666" stroke-width="0.5"/><circle cx="13" cy="14" r="2.8" fill="#222"/>
+<text x="13" y="6" font-family="Arial,Helvetica,sans-serif" font-size="1.7" fill="#ddd" text-anchor="middle" font-weight="normal">INPUT</text>
+<text x="13" y="8" font-family="Arial,Helvetica,sans-serif" font-size="1.7" fill="#ddd" text-anchor="middle" font-weight="normal">BREAKER</text>
+<path d="M0,43 H20" stroke="#0a0a0a" stroke-width="9"/><circle cx="22" cy="43" r="5" fill="#0a0a0a" stroke="#444" stroke-width="0.4"/>
+<circle cx="15" cy="66" r="4.2" fill="#2e8b3e" stroke="#9a9a9a" stroke-width="0.8"/>
+<text x="15" y="67.2" font-family="Arial,Helvetica,sans-serif" font-size="4.5" fill="#fff" text-anchor="middle" font-weight="normal">⏚</text>
+<rect x="56" y="10" width="29" height="28" rx="1.5" fill="#0c0c0c" stroke="#555" stroke-width="0.4"/><rect x="64.9" y="17" width="1.6" height="6" fill="#9a9a9a"/><rect x="74.5" y="17" width="1.6" height="6" fill="#9a9a9a"/><path d="M68.6,33 v-2.6 a1.9,1.9 0 0 1 3.8,0 v2.6 z" fill="#9a9a9a"/>
+<rect x="56" y="45" width="29" height="28" rx="1.5" fill="#0c0c0c" stroke="#555" stroke-width="0.4"/><rect x="64.9" y="52" width="1.6" height="6" fill="#9a9a9a"/><rect x="74.5" y="52" width="1.6" height="6" fill="#9a9a9a"/><path d="M68.6,68 v-2.6 a1.9,1.9 0 0 1 3.8,0 v2.6 z" fill="#9a9a9a"/>
+<rect x="98" y="10" width="29" height="28" rx="1.5" fill="#0c0c0c" stroke="#555" stroke-width="0.4"/><rect x="106.9" y="17" width="1.6" height="6" fill="#9a9a9a"/><rect x="116.5" y="17" width="1.6" height="6" fill="#9a9a9a"/><path d="M110.6,33 v-2.6 a1.9,1.9 0 0 1 3.8,0 v2.6 z" fill="#9a9a9a"/>
+<rect x="98" y="45" width="29" height="28" rx="1.5" fill="#0c0c0c" stroke="#555" stroke-width="0.4"/><rect x="106.9" y="52" width="1.6" height="6" fill="#9a9a9a"/><rect x="116.5" y="52" width="1.6" height="6" fill="#9a9a9a"/><path d="M110.6,68 v-2.6 a1.9,1.9 0 0 1 3.8,0 v2.6 z" fill="#9a9a9a"/>
+<rect x="143" y="10" width="29" height="28" rx="1.5" fill="#0c0c0c" stroke="#555" stroke-width="0.4"/><rect x="151.9" y="17" width="1.6" height="6" fill="#9a9a9a"/><rect x="161.5" y="17" width="1.6" height="6" fill="#9a9a9a"/><path d="M155.6,33 v-2.6 a1.9,1.9 0 0 1 3.8,0 v2.6 z" fill="#9a9a9a"/>
+<rect x="143" y="45" width="29" height="28" rx="1.5" fill="#0c0c0c" stroke="#555" stroke-width="0.4"/><rect x="151.9" y="52" width="1.6" height="6" fill="#9a9a9a"/><rect x="161.5" y="52" width="1.6" height="6" fill="#9a9a9a"/><path d="M155.6,68 v-2.6 a1.9,1.9 0 0 1 3.8,0 v2.6 z" fill="#9a9a9a"/>
+<rect x="185" y="10" width="29" height="28" rx="1.5" fill="#0c0c0c" stroke="#555" stroke-width="0.4"/><rect x="193.9" y="17" width="1.6" height="6" fill="#9a9a9a"/><rect x="203.5" y="17" width="1.6" height="6" fill="#9a9a9a"/><path d="M197.6,33 v-2.6 a1.9,1.9 0 0 1 3.8,0 v2.6 z" fill="#9a9a9a"/>
+<rect x="185" y="45" width="29" height="28" rx="1.5" fill="#0c0c0c" stroke="#555" stroke-width="0.4"/><rect x="193.9" y="52" width="1.6" height="6" fill="#9a9a9a"/><rect x="203.5" y="52" width="1.6" height="6" fill="#9a9a9a"/><path d="M197.6,68 v-2.6 a1.9,1.9 0 0 1 3.8,0 v2.6 z" fill="#9a9a9a"/>
+<path d="M70,39 v3 h42 v-3" fill="none" stroke="#ddd" stroke-width="0.3"/>
+<text x="91.0" y="44.6" font-family="Arial,Helvetica,sans-serif" font-size="1.8" fill="#ddd" text-anchor="middle" font-weight="normal">LOAD 3</text>
+<text x="157.5" y="42.4" font-family="Arial,Helvetica,sans-serif" font-size="1.8" fill="#ddd" text-anchor="middle" font-weight="normal">LOAD 2</text>
+<text x="199.5" y="42.4" font-family="Arial,Helvetica,sans-serif" font-size="1.8" fill="#ddd" text-anchor="middle" font-weight="normal">LOAD 1</text>
+<text x="91.5" y="79" font-family="Arial,Helvetica,sans-serif" font-size="2" fill="#ddd" text-anchor="middle" font-weight="normal">UNSWITCHED OUTLETS</text>
+<text x="178.5" y="79" font-family="Arial,Helvetica,sans-serif" font-size="2" fill="#ddd" text-anchor="middle" font-weight="normal">SWITCHED OUTLETS</text>
+<rect x="260" y="10" width="80" height="28" fill="#080808" stroke="#555" stroke-width="0.4"/>
+<text x="300" y="44" font-family="Arial,Helvetica,sans-serif" font-size="2" fill="#ddd" text-anchor="middle" font-weight="normal">ACC. SLOT</text>
+<rect x="346" y="16" width="88" height="45" fill="url(#v)"/>
+<rect x="279" y="68" width="8" height="10" fill="#b5b5b5" stroke="#555" stroke-width="0.3"/><rect x="280.6" y="69.6" width="4.8" height="6" fill="#111"/>
+<text x="283" y="83" font-family="Arial,Helvetica,sans-serif" font-size="1.8" fill="#ddd" text-anchor="middle" font-weight="normal">EPO</text>
+<rect x="306" y="68" width="10" height="9" fill="#b5b5b5" stroke="#555" stroke-width="0.4"/><rect x="307.6" y="69.6" width="6.8" height="5.8" fill="#111"/>
+<text x="311" y="83" font-family="Arial,Helvetica,sans-serif" font-size="1.8" fill="#ddd" text-anchor="middle" font-weight="normal">USB</text>
+<path d="M343,68 h17 l-1.6,9 h-13.8 z" fill="#b5b5b5" stroke="#555" stroke-width="0.4"/><path d="M344.6,69.5 h13.8 l-1,6 h-11.8 z" fill="#111"/>
+<text x="351.5" y="83" font-family="Arial,Helvetica,sans-serif" font-size="1.8" fill="#ddd" text-anchor="middle" font-weight="normal">RS232</text>
+<text x="395" y="72" font-family="Arial,Helvetica,sans-serif" font-size="4.5" fill="#eee" text-anchor="middle" font-weight="bold">EATON</text>
+<text x="395" y="76" font-family="Arial,Helvetica,sans-serif" font-size="2.2" fill="#ccc" text-anchor="middle" font-weight="normal">TRIPP LITE</text>
+<text x="395" y="80.5" font-family="Arial,Helvetica,sans-serif" font-size="1.7" fill="#aaa" text-anchor="middle" font-weight="normal">MODEL: SMART1500RM2U</text>
+</svg>
