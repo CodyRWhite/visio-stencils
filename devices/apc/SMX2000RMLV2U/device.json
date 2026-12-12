@@ -1,0 +1,42 @@
+{
+  "vendor": "APC",
+  "model": "SMX2000RMLV2U",
+  "category": "UPS",
+  "description": "Smart-UPS X 2000VA Rack/Tower LCD, 2U, 100-127V",
+  "rack_units": 2,
+  "status": "complete",
+  "props": {
+    "Manufacturer": "APC by Schneider Electric",
+    "Model": "SMX2000RMLV2U",
+    "Category": "UPS",
+    "Description": "Smart-UPS X 2000VA (1920VA/1800W) Rack/Tower LCD, 2U, 120V",
+    "Rack Units": "2U",
+    "Capacity VA": "1920",
+    "Capacity W": "1800",
+    "Input": "NEMA 5-20P (8 ft cord)",
+    "Outputs": "Grp1 3x 5-15R, Grp2 3x 5-20R, Grp3 1x L5-20R",
+    "Ports": "USB, Serial RJ45, EPO, SmartSlot, 120VDC ext. battery",
+    "Dimensions HxWxD mm": "85 x 432 x 667",
+    "Weight kg": "38.45",
+    "Asset Tag": "",
+    "Serial Number": "",
+    "Hostname/IP": "",
+    "Rack Location": ""
+  },
+  "views": [
+    {
+      "view": "Front",
+      "svg": "SMX2000RMLV2U_front.svg",
+      "width_mm": 482.6,
+      "height_mm": 88.9,
+      "prompt": "APC Smart-UPS X 2000VA 2U, front (19in incl. rack ears)"
+    },
+    {
+      "view": "Rear",
+      "svg": "SMX2000RMLV2U_rear.svg",
+      "width_mm": 432,
+      "height_mm": 85,
+      "prompt": "APC Smart-UPS X 2000VA 2U, rear (17in chassis)"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "vendor": "Cisco Meraki",
+  "model": "MX67W",
+  "category": "Firewall",
+  "description": "Security and SD-WAN appliance with 802.11ac Wi-Fi, desktop/wall",
+  "rack_units": 0,
+  "status": "needs-review",
+  "props": {
+    "Manufacturer": "Cisco Meraki",
+    "Model": "MX67W",
+    "Category": "Firewall",
+    "Description": "Security and SD-WAN appliance with 802.11ac Wi-Fi, desktop/wall",
+    "Rack Units": "0",
+    "Ports": "1x WAN, 4x LAN GbE RJ45 (LAN2 convertible to WAN), USB 3.0 (rear), 2x external RP-SMA dipole antennas",
+    "Dimensions HxWxD mm": "27 x 164 x 239",
+    "Weight kg": "0.83",
+    "Asset Tag": "",
+    "Serial Number": "",
+    "Hostname/IP": "",
+    "Rack Location": ""
+  },
+  "views": [
+    {
+      "view": "Front",
+      "svg": "MX67W_front.svg",
+      "width_mm": 239,
+      "height_mm": 27,
+      "prompt": "Meraki MX67W - Front"
+    },
+    {
+      "view": "Rear",
+      "svg": "MX67W_rear.svg",
+      "width_mm": 239,
+      "height_mm": 112,
+      "prompt": "Meraki MX67W - Rear (port face, antennas upright)"
+    }
+  ]
+}

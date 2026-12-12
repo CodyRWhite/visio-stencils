@@ -43,7 +43,24 @@ connection point on each side.
 <!-- CATALOG:START -->
 | Vendor | Model | Category | RU | Views | Stencil | Status |
 |---|---|---|---|---|---|---|
+| Cisco Meraki | MX67W | Firewall | 0U | Front, Rear | [Cisco-Meraki_MX67W.vssx](assets/visio/cisco-meraki/Cisco-Meraki_MX67W.vssx) | needs-review |
+| Cisco Meraki | MX68W | Firewall | 0U | Front, Rear | [Cisco-Meraki_MX68W.vssx](assets/visio/cisco-meraki/Cisco-Meraki_MX68W.vssx) | needs-review |
+| Cisco | WS-C2960X-24PS-L | Switch | 1U | Front, Rear | [Cisco_WS-C2960X-24PS-L.vssx](assets/visio/cisco/Cisco_WS-C2960X-24PS-L.vssx) | complete |
+| Cisco | WS-C2960X-24TD-L | Switch | 1U | Front, Rear | [Cisco_WS-C2960X-24TD-L.vssx](assets/visio/cisco/Cisco_WS-C2960X-24TD-L.vssx) | complete |
+| Cisco | WS-C2960X-24TS-LL | Switch | 1U | Front, Rear | [Cisco_WS-C2960X-24TS-LL.vssx](assets/visio/cisco/Cisco_WS-C2960X-24TS-LL.vssx) | needs-review |
+| Cisco | WS-C2960X-48FPS-L | Switch | 1U | Front, Rear | [Cisco_WS-C2960X-48FPS-L.vssx](assets/visio/cisco/Cisco_WS-C2960X-48FPS-L.vssx) | complete |
+| Cisco | WS-C2960X-48TD-L | Switch | 1U | Front, Rear | [Cisco_WS-C2960X-48TD-L.vssx](assets/visio/cisco/Cisco_WS-C2960X-48TD-L.vssx) | complete |
+| Cisco | WS-C2960X-48TS-LL | Switch | 1U | Front, Rear | [Cisco_WS-C2960X-48TS-LL.vssx](assets/visio/cisco/Cisco_WS-C2960X-48TS-LL.vssx) | needs-review |
+| APC | SMX2000RMLV2U | UPS | 2U | Front, Rear | [APC_SMX2000RMLV2U.vssx](assets/visio/apc/APC_SMX2000RMLV2U.vssx) | complete |
 | APC | SRT3000RMXLA | UPS | 2U | Front, Rear | [APC_SRT3000RMXLA.vssx](assets/visio/apc/APC_SRT3000RMXLA.vssx) | complete |
+| Tripp Lite | SMART1500RM2U | UPS | 2U | Front, Rear | [Tripp-Lite_SMART1500RM2U.vssx](assets/visio/tripp-lite/Tripp-Lite_SMART1500RM2U.vssx) | complete |
+| Cisco Meraki | CW9172I | Wireless | 0U | Top, Ports | [Cisco-Meraki_CW9172I.vssx](assets/visio/cisco-meraki/Cisco-Meraki_CW9172I.vssx) | complete |
+| Cisco Meraki | CW9176I | Wireless | 0U | Top, Ports | [Cisco-Meraki_CW9176I.vssx](assets/visio/cisco-meraki/Cisco-Meraki_CW9176I.vssx) | needs-review |
+| Cisco Meraki | MR36 | Wireless | 0U | Top, Ports | [Cisco-Meraki_MR36.vssx](assets/visio/cisco-meraki/Cisco-Meraki_MR36.vssx) | needs-review |
+| Cisco Meraki | MR44 | Wireless | 0U | Top, Ports | [Cisco-Meraki_MR44.vssx](assets/visio/cisco-meraki/Cisco-Meraki_MR44.vssx) | needs-review |
+| Cisco Meraki | MR46 | Wireless | 0U | Top, Ports | [Cisco-Meraki_MR46.vssx](assets/visio/cisco-meraki/Cisco-Meraki_MR46.vssx) | needs-review |
+| Cisco Meraki | MR56 | Wireless | 0U | Top, Ports | [Cisco-Meraki_MR56.vssx](assets/visio/cisco-meraki/Cisco-Meraki_MR56.vssx) | needs-review |
+| Cisco Meraki | MR57 | Wireless | 0U | Top, Ports | [Cisco-Meraki_MR57.vssx](assets/visio/cisco-meraki/Cisco-Meraki_MR57.vssx) | needs-review |
 <!-- CATALOG:END -->
 
 ## Notes
