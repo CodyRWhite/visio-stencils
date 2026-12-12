@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="482.6mm" height="44.45mm" viewBox="0 0 482.6 44.45"><title>HPE StoreEver 1/8 G2 Tape Autoloader - Front (1U)</title><defs><linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3e4144"/><stop offset="1" stop-color="#26282a"/></linearGradient><linearGradient id="lcd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#13261a"/><stop offset="1" stop-color="#0b1a10"/></linearGradient></defs>
+<rect x="0" y="0.5" width="482.6" height="43.45" fill="url(#b)" stroke="#0d0d0d" stroke-width="0.6"/>
+<rect x="0" y="0.5" width="21" height="43.45" fill="#1b1b1b" stroke="#0d0d0d" stroke-width="0.5"/>
+<rect x="7" y="19.225" width="7" height="6" rx="3" fill="#000"/>
+<rect x="461.6" y="0.5" width="21" height="43.45" fill="#1b1b1b" stroke="#0d0d0d" stroke-width="0.5"/>
+<rect x="468.6" y="19.225" width="7" height="6" rx="3" fill="#000"/>
+<rect x="465.6" y="7" width="13" height="5" fill="#01a982"/>
+<text x="10.5" y="11" font-family="Arial,Helvetica,sans-serif" font-size="3" fill="#ddd" text-anchor="middle" font-weight="bold">HPE</text>
+<text x="10.5" y="16" font-family="Arial,Helvetica,sans-serif" font-size="2" fill="#bbb" text-anchor="middle" font-weight="normal">StoreEver</text>
+<rect x="28" y="4" width="113" height="36.45" rx="1.5" fill="#1d1f21" stroke="#555" stroke-width="0.5"/>
+<rect x="42" y="16.725" width="85" height="11" rx="2" fill="#050505" stroke="#444" stroke-width="0.4"/>
+<rect x="346" y="4" width="113" height="36.45" rx="1.5" fill="#1d1f21" stroke="#555" stroke-width="0.5"/>
+<rect x="360" y="16.725" width="85" height="11" rx="2" fill="#050505" stroke="#444" stroke-width="0.4"/>
+<rect x="143" y="7" width="34" height="3" rx="0.8" fill="#080808"/>
+<rect x="143" y="13" width="34" height="3" rx="0.8" fill="#080808"/>
+<rect x="143" y="19" width="34" height="3" rx="0.8" fill="#080808"/>
+<rect x="143" y="25" width="34" height="3" rx="0.8" fill="#080808"/>
+<rect x="143" y="31" width="34" height="3" rx="0.8" fill="#080808"/>
+<rect x="306" y="7" width="34" height="3" rx="0.8" fill="#080808"/>
+<rect x="306" y="13" width="34" height="3" rx="0.8" fill="#080808"/>
+<rect x="306" y="19" width="34" height="3" rx="0.8" fill="#080808"/>
+<rect x="306" y="25" width="34" height="3" rx="0.8" fill="#080808"/>
+<rect x="306" y="31" width="34" height="3" rx="0.8" fill="#080808"/>
+<rect x="178" y="4" width="127" height="36.45" rx="1.5" fill="#222" stroke="#555" stroke-width="0.5"/>
+<circle cx="193" cy="23.225" r="5" fill="#111" stroke="#777" stroke-width="0.5"/>
+<path d="M193,20.625 v2.6 M190.8,22.025000000000002 a2.6,2.6 0 1 0 4.4,0" stroke="#ddd" stroke-width="0.6" fill="none"/>
+<rect x="204" y="17" width="56" height="15" rx="1" fill="url(#lcd)" stroke="#666" stroke-width="0.4"/>
+<text x="206" y="23" font-family="Arial,Helvetica,sans-serif" font-size="2.6" fill="#7fe39a" text-anchor="start" font-weight="normal">HPE StoreEver 1/8</text>
+<text x="206" y="28" font-family="Arial,Helvetica,sans-serif" font-size="2.6" fill="#7fe39a" text-anchor="start" font-weight="normal">Ready</text>
+<circle cx="210" cy="10" r="1.0" fill="#3c3"/>
+<text x="210" y="14" font-family="Arial,Helvetica,sans-serif" font-size="1.9" fill="#ccc" text-anchor="middle" font-weight="normal">Ready</text>
+<circle cx="224" cy="10" r="1.0" fill="#5a4a1a"/>
+<text x="224" y="14" font-family="Arial,Helvetica,sans-serif" font-size="1.9" fill="#ccc" text-anchor="middle" font-weight="normal">Clean</text>
+<circle cx="238" cy="10" r="1.0" fill="#5a4a1a"/>
+<text x="238" y="14" font-family="Arial,Helvetica,sans-serif" font-size="1.9" fill="#ccc" text-anchor="middle" font-weight="normal">Attention</text>
+<circle cx="252" cy="10" r="1.0" fill="#5a4a1a"/>
+<text x="252" y="14" font-family="Arial,Helvetica,sans-serif" font-size="1.9" fill="#ccc" text-anchor="middle" font-weight="normal">Error</text>
+<rect x="266" y="12" width="14" height="9" rx="1.5" fill="#3c3c3c" stroke="#666" stroke-width="0.3"/>
+<text x="273" y="17.6" font-family="Arial,Helvetica,sans-serif" font-size="3" fill="#eee" text-anchor="middle" font-weight="normal">✕</text>
+<rect x="283" y="12" width="14" height="9" rx="1.5" fill="#3c3c3c" stroke="#666" stroke-width="0.3"/>
+<text x="290" y="17.6" font-family="Arial,Helvetica,sans-serif" font-size="3" fill="#eee" text-anchor="middle" font-weight="normal">↵</text>
+<rect x="266" y="26" width="14" height="9" rx="1.5" fill="#3c3c3c" stroke="#666" stroke-width="0.3"/>
+<text x="273" y="31.6" font-family="Arial,Helvetica,sans-serif" font-size="3" fill="#eee" text-anchor="middle" font-weight="normal">◀</text>
+<rect x="283" y="26" width="14" height="9" rx="1.5" fill="#3c3c3c" stroke="#666" stroke-width="0.3"/>
+<text x="290" y="31.6" font-family="Arial,Helvetica,sans-serif" font-size="3" fill="#eee" text-anchor="middle" font-weight="normal">▶</text>
+</svg>
