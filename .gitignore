@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.tmp
+*.stencil.tmp
+.~lock.*
+~$*
+/reference-photos/

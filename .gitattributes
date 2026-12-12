@@ -1,0 +1,4 @@
+*.vssx binary
+*.vsdx binary
+*.png binary
+*.svg text eol=lf
