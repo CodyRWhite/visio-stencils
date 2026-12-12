@@ -1,0 +1,44 @@
+{
+  "vendor": "Cisco",
+  "model": "CSF1230",
+  "category": "Firewall",
+  "description": "Cisco Secure Firewall 1230 (CSF1230-TD-K9 / CSF1230-ASA-K9), 8x GE RJ45 + 4x SFP+, 1U",
+  "rack_units": 1,
+  "status": "needs-review",
+  "props": {
+    "Manufacturer": "Cisco",
+    "Model": "CSF1230",
+    "Category": "Firewall",
+    "Description": "Cisco Secure Firewall 1230 (CSF1230-TD-K9 / CSF1230-ASA-K9), 8x GE RJ45 + 4x SFP+, 1U",
+    "Rack Units": "1U",
+    "PIDs": "CSF1230-TD-K9 (Threat Defense), CSF1230-ASA-K9 (ASA); rack brackets CSF1200-BRKT= (2 included); cable guides CSF1200-CBL-MGMT=",
+    "Network Ports": "8x 10/100/1000 RJ45, 4x 1/10G SFP+ (ports 9-12)",
+    "Management Ports": "1x RJ45 mgmt, RJ45 console, USB-C console, USB-A 3.0",
+    "Storage": "960 GB NVMe SED SSD (CSF1200-SSD960, field-replaceable)",
+    "Power": "1x fixed AC, no redundancy, 2 fixed fans",
+    "PoE": "No",
+    "I/O Side": "Front (power switch, AC inlet, fans on rear)",
+    "Dimensions HxWxD mm": "43.7 x 438.1 x 285 (see NOTES)",
+    "Weight kg": "4.24",
+    "Asset Tag": "",
+    "Serial Number": "",
+    "Hostname/IP": "",
+    "Rack Location": ""
+  },
+  "views": [
+    {
+      "view": "Front",
+      "svg": "CSF1230_front.svg",
+      "width_mm": 482.6,
+      "height_mm": 44.45,
+      "prompt": "Cisco Secure Firewall 1230 1U, front I/O (19in incl. rack brackets)"
+    },
+    {
+      "view": "Rear",
+      "svg": "CSF1230_rear.svg",
+      "width_mm": 438.1,
+      "height_mm": 43.7,
+      "prompt": "Cisco Secure Firewall 1230 1U, rear (power, fans)"
+    }
+  ]
+}
