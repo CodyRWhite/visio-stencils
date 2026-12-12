@@ -16,5 +16,9 @@ Fronts 482.6 x 44.45 mm; rear 434.6 x 42.9 mm.
 - SFF drives drawn lying flat in 2 rows (4 columns for 8SFF, 5 for 10SFF), media/blank area on the right; 4LFF drawn as 4 LFF in one row (optional DVD/SID area not drawn). Right-ear controls copied from DL380 Gen11 layout. All unverified.
 - Rear positions are an assumption (slots left, ports centre, PSUs right; PS2 left of PS1).
 
+## Front Bezel view
+- Part: 867998-B21 "HPE 1U Gen10 Bezel Kit" (QuickSpecs PDF https://cdn.shopify.com/s/files/1/0554/7982/8649/files/a00008159enw.pdf); lock kit 875519-B21 (requires the bezel kit). The coordinator's guess 867999-B21 was not found; 867998-B21 is the HPE part. Listing: https://www.cdw.com/product/HPE-system-cabinet-bezel-kit-1U/4743172 (1U, DL360 Gen10), size 4.45 x 43.18 cm per Digitec/Galaxus.
+- NOT photo-checked for the 1U (reseller pages blocked by bot checks/CAPTCHA, not bypassed). Drawn as the Gen10 look seen on the 2U bezel images (see DL380-Gen10 NOTES), scaled to 1U. Key-lock position and ear visibility are assumptions.
+
 ## Open questions
 - Verify drive arrangement for 8SFF/10SFF/4LFF and the rear layout from photos.

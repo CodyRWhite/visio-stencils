@@ -17,7 +17,8 @@
     "Asset Tag": "",
     "Serial Number": "",
     "Hostname/IP": "",
-    "Rack Location": ""
+    "Rack Location": "",
+    "Bezel Part": "867809-B21 (HPE Gen10 2U Bezel Kit); lock: 875519-B21"
   },
   "views": [
     {
@@ -40,6 +41,13 @@
       "width_mm": 482.6,
       "height_mm": 88.9,
       "prompt": "HPE ProLiant DL380 Gen10, front 12lff (19in incl. rack ears)"
+    },
+    {
+      "view": "Front Bezel",
+      "svg": "DL380-Gen10_front_bezel.svg",
+      "width_mm": 482.6,
+      "height_mm": 88.9,
+      "prompt": "HPE ProLiant DL380 Gen10, front with security bezel installed (19in incl. rack ears)"
     },
     {
       "view": "Rear",

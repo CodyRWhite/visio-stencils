@@ -25,6 +25,11 @@ LFF_H = 27.6
 def svg_head(W, H, title):
     defs = (f'<pattern id="vent" width="3" height="3" patternUnits="userSpaceOnUse"><rect width="3" height="3" fill="#161616"/>'
             f'<circle cx="1.5" cy="1.5" r="0.85" fill="#000"/></pattern>'
+            f'<pattern id="mesh10" width="3.4" height="3.4" patternUnits="userSpaceOnUse"><rect width="3.4" height="3.4" fill="#17181a"/>'
+            f'<rect x="0.5" y="0.5" width="1.5" height="1.5" rx="0.3" fill="#5a5d61"/><rect x="2.2" y="2.2" width="1.5" height="1.5" rx="0.3" fill="#5a5d61"/></pattern>'
+            f'<pattern id="brick11" width="12" height="4.4" patternUnits="userSpaceOnUse"><rect width="12" height="4.4" fill="#17181a"/>'
+            f'<rect x="0.6" y="0.5" width="10.2" height="1.5" rx="0.3" fill="#5a5d61"/><rect x="6.6" y="2.7" width="10.2" height="1.5" rx="0.3" fill="#5a5d61"/>'
+            f'<rect x="-5.4" y="2.7" width="10.2" height="1.5" rx="0.3" fill="#5a5d61"/></pattern>'
             f'<pattern id="grille" width="3" height="2.2" patternUnits="userSpaceOnUse"><rect width="3" height="2.2" fill="#2a2a2a"/>'
             f'<rect y="0" width="3" height="1.2" fill="#0a0a0a"/></pattern>')
     return svg_open(W, H, title, defs)
@@ -184,3 +189,39 @@ def edsff_cage(x, y, w=8*SFF_V_W, h=SFF_V_H, n=12):
         o += f'<rect x="{cx+2.0}" y="{y+h*0.55+8}" width="{p-4}" height="{h*0.16}" rx="0.5" fill="{LATCH}"/>'
         o += led(cx + p/2, y + h - 6, GREEN, 0.7)
     return o
+
+# ------------------------------------------------------------------ front bezel (optional HPE security bezel)
+FRAME = "#a2a5a8"; FRAME_D = "#7d8084"
+
+def bezel(x, w, H, style="gen11"):
+    """HPE security bezel covering the drive area between the ears.
+    style gen11: brick-slot grille (P50400-B21 look); gen10: fine staggered perforation.
+    Plain text wordmark only; key lock on the left."""
+    m = 4.0 if H > 60 else 2.6
+    pat = "brick11" if style == "gen11" else "mesh10"
+    il, ir = (22, 22) if H > 60 else (16, 16)
+    o = f'<rect x="{x}" y="1" width="{w}" height="{H-2}" rx="1.5" fill="{FRAME}" stroke="#555" stroke-width="0.4"/>'
+    # slanted end wings (handles)
+    o += f'<polygon points="{x+1},{m} {x+il-4},{m+0.5} {x+il+6},{H-m} {x+1},{H-m}" fill="{FRAME_D}"/>'
+    o += f'<polygon points="{x+w-1},{m} {x+w-ir+4},{m+0.5} {x+w-ir-6},{H-m} {x+w-1},{H-m}" fill="{FRAME_D}"/>'
+    o += f'<rect x="{x+1.5}" y="{H*0.28}" width="5" height="{H*0.44}" rx="1" fill="#0e0e0e"/>'
+    o += f'<rect x="{x+w-6.5}" y="{H*0.28}" width="5" height="{H*0.44}" rx="1" fill="#0e0e0e"/>'
+    # grille panel (slightly slanted ends)
+    o += (f'<polygon points="{x+il},{m} {x+w-ir},{m} {x+w-ir-5},{H-m} {x+il+5},{H-m}" fill="url(#{pat})" stroke="#2a2a2a" stroke-width="0.5"/>')
+    # key lock
+    kx, ky = x + il + (14 if H > 60 else 10), H/2
+    o += f'<circle cx="{kx}" cy="{ky}" r="{3.4 if H>60 else 2.6}" fill="{FRAME_D}" stroke="#444" stroke-width="0.3"/>'
+    o += f'<circle cx="{kx}" cy="{ky-0.6}" r="0.9" fill="#111"/><rect x="{kx-0.35}" y="{ky-0.6}" width="0.7" height="{2.0 if H>60 else 1.4}" fill="#111"/>'
+    # text wordmark
+    cx = x + w/2
+    fs = 7.5 if H > 60 else 5
+    o += f'<rect x="{cx-fs*1.9}" y="{H/2-fs*0.95}" width="{fs*3.8}" height="{fs*1.9}" fill="#111"/>'
+    o += label(cx, H/2 + fs*0.36, "HPE", fs, "#2fcfa0", "middle", "bold")
+    return o
+
+def front_bezel(title, H, left_w, right_w, style="gen11", W=RACK_W):
+    """Front with the bezel installed: ears (left items, right-ear controls) stay visible."""
+    o = [svg_head(W, H, title), f'<rect x="0" y="0" width="{W}" height="{H}" fill="{CHASSIS}"/>',
+         ear_left(0, left_w, H), ear_right(W - right_w, right_w, H),
+         bezel(left_w, W - left_w - right_w, H, style), svg_close()]
+    return "\n".join(o)
