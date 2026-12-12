@@ -73,10 +73,10 @@ def master_xml(m):
     ])
     # connection points at the four side midpoints (handy for cabling/power diagrams)
     conn = ('<Section N="Connection">'
-            '<Row IX="0">' + cell("X", 0, "IN", "Width*0") + cell("Y", h/2, "IN", "Height*0.5") + '</Row>'
-            '<Row IX="1">' + cell("X", w, "IN", "Width*1") + cell("Y", h/2, "IN", "Height*0.5") + '</Row>'
-            '<Row IX="2">' + cell("X", w/2, "IN", "Width*0.5") + cell("Y", 0, "IN", "Height*0") + '</Row>'
-            '<Row IX="3">' + cell("X", w/2, "IN", "Width*0.5") + cell("Y", h, "IN", "Height*1") + '</Row>'
+            '<Row T="Connection" IX="0">' + cell("X", 0, "IN", "Width*0") + cell("Y", h/2, "IN", "Height*0.5") + '</Row>'
+            '<Row T="Connection" IX="1">' + cell("X", w, "IN", "Width*1") + cell("Y", h/2, "IN", "Height*0.5") + '</Row>'
+            '<Row T="Connection" IX="2">' + cell("X", w/2, "IN", "Width*0.5") + cell("Y", 0, "IN", "Height*0") + '</Row>'
+            '<Row T="Connection" IX="3">' + cell("X", w/2, "IN", "Width*0.5") + cell("Y", h, "IN", "Height*1") + '</Row>'
             '</Section>')
     geom = ('<Section N="Geometry" IX="0">' + cell("NoFill", 1) + cell("NoLine", 1) + cell("NoShow", 0) +
             f'<Row T="RelMoveTo" IX="1">{cell("X",0)}{cell("Y",0)}</Row>'
@@ -140,6 +140,13 @@ DOCUMENT = HDR + f'''<VisioDocument {NS}>
 <Cell N="PreviewQuality" V="0"/><Cell N="PreviewScope" V="0"/><Cell N="DocLangID" V="en-US"/></DocumentSheet>
 </VisioDocument>'''
 
+EMPTY_PAGES = (HDR + f'<Pages {NS}><Page ID="0" NameU="Page-1" Name="Page-1" ViewScale="-1" ViewCenterX="0" ViewCenterY="0">'
+               '<PageSheet LineStyle="0" FillStyle="0" TextStyle="0"><Cell N="PageWidth" V="8.5"/><Cell N="PageHeight" V="11"/>'
+               '<Cell N="PageScale" V="1" U="IN_F"/><Cell N="DrawingScale" V="1" U="IN_F"/><Cell N="DrawingSizeType" V="0"/>'
+               '<Cell N="DrawingScaleType" V="0"/></PageSheet></Page></Pages>')
+WINDOWS = HDR + f'<Windows ClientWidth="0" ClientHeight="0" {NS}/>'
+
+
 def build(spec_path, out):
     if isinstance(spec_path, dict):
         spec, base = spec_path, spec_path.get("_base", ".")
@@ -152,6 +159,8 @@ def build(spec_path, out):
           '<Default Extension="png" ContentType="image/png"/>',
           '<Override PartName="/visio/document.xml" ContentType="application/vnd.ms-visio.stencil.main+xml"/>',
           '<Override PartName="/visio/masters/masters.xml" ContentType="application/vnd.ms-visio.masters+xml"/>',
+          '<Override PartName="/visio/pages/pages.xml" ContentType="application/vnd.ms-visio.pages+xml"/>',
+          '<Override PartName="/visio/windows.xml" ContentType="application/vnd.ms-visio.windows+xml"/>',
           '<Override PartName="/docProps/core.xml" ContentType="application/vnd.openxmlformats-package.core-properties+xml"/>',
           '<Override PartName="/docProps/app.xml" ContentType="application/vnd.openxmlformats-officedocument.extended-properties+xml"/>']
     ct += [f'<Override PartName="/visio/masters/master{i}.xml" ContentType="application/vnd.ms-visio.master+xml"/>' for i in range(1, n+1)]
@@ -163,7 +172,10 @@ def build(spec_path, out):
                  '<Relationship Id="rId3" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/extended-properties" Target="docProps/app.xml"/>'
                  '</Relationships>')
     doc_rels = (HDR + f'<Relationships xmlns="{R}"><Relationship Id="rId1" '
-                'Type="http://schemas.microsoft.com/visio/2010/relationships/masters" Target="masters/masters.xml"/></Relationships>')
+                'Type="http://schemas.microsoft.com/visio/2010/relationships/masters" Target="masters/masters.xml"/>'
+                '<Relationship Id="rId2" Type="http://schemas.microsoft.com/visio/2010/relationships/pages" Target="pages/pages.xml"/>'
+                '<Relationship Id="rId3" Type="http://schemas.microsoft.com/visio/2010/relationships/windows" Target="windows.xml"/>'
+                '</Relationships>')
     mrels = HDR + f'<Relationships xmlns="{R}">' + "".join(
         f'<Relationship Id="rId{i}" Type="http://schemas.microsoft.com/visio/2010/relationships/master" Target="master{i}.xml"/>'
         for i in range(1, n+1)) + '</Relationships>'
@@ -180,6 +192,8 @@ def build(spec_path, out):
         z.writestr("docProps/core.xml", core); z.writestr("docProps/app.xml", app)
         z.writestr("visio/document.xml", DOCUMENT)
         z.writestr("visio/_rels/document.xml.rels", doc_rels)
+        z.writestr("visio/pages/pages.xml", EMPTY_PAGES)
+        z.writestr("visio/windows.xml", WINDOWS)
         z.writestr("visio/masters/masters.xml", masters_xml(ms))
         z.writestr("visio/masters/_rels/masters.xml.rels", mrels)
         for i, m in enumerate(ms, 1):
@@ -216,10 +230,9 @@ def build_sample_vsdx(spec_path, out):
             d = src.read(n)
             if n == "[Content_Types].xml":
                 d = d.decode().replace("vnd.ms-visio.stencil.main+xml", "vnd.ms-visio.drawing.main+xml").replace(
-                    "</Types>", '<Override PartName="/visio/pages/pages.xml" ContentType="application/vnd.ms-visio.pages+xml"/>'
-                    '<Override PartName="/visio/pages/page1.xml" ContentType="application/vnd.ms-visio.page+xml"/></Types>').encode()
-            elif n == "visio/_rels/document.xml.rels":
-                d = d.decode().replace("</Relationships>", '<Relationship Id="rId2" Type="http://schemas.microsoft.com/visio/2010/relationships/pages" Target="pages/pages.xml"/></Relationships>').encode()
+                    "</Types>", '<Override PartName="/visio/pages/page1.xml" ContentType="application/vnd.ms-visio.page+xml"/></Types>').encode()
+            elif n == "visio/pages/pages.xml":
+                continue  # replaced by the sample page list below
             z.writestr(n, d)
         z.writestr("visio/pages/pages.xml", pages)
         z.writestr("visio/pages/_rels/pages.xml.rels", HDR + f'<Relationships xmlns="{R}"><Relationship Id="rId1" Type="http://schemas.microsoft.com/visio/2010/relationships/page" Target="page1.xml"/></Relationships>')
