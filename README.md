@@ -43,14 +43,33 @@ connection point on each side.
 <!-- CATALOG:START -->
 | Vendor | Model | Category | RU | Views | Stencil | Status |
 |---|---|---|---|---|---|---|
+| Dell EMC | DD2200 | Backup | 2U | Front, Rear | [Dell-EMC_DD2200.vssx](assets/visio/dell-emc/Dell-EMC_DD2200.vssx) | needs-review |
+| Dell EMC | DD3300 | Backup | 2U | Front, Front no bezel, Rear | [Dell-EMC_DD3300.vssx](assets/visio/dell-emc/Dell-EMC_DD3300.vssx) | needs-review |
+| Dell EMC | DD6400 | Backup | 2U | Front, Front no bezel, Rear | [Dell-EMC_DD6400.vssx](assets/visio/dell-emc/Dell-EMC_DD6400.vssx) | needs-review |
+| HPE | StoreEver-1-8-G2-LTO7 | Backup | 1U | Front, Rear | [HPE_StoreEver-1-8-G2-LTO7.vssx](assets/visio/hpe/HPE_StoreEver-1-8-G2-LTO7.vssx) | needs-review |
 | Cisco Meraki | MX67W | Firewall | 0U | Front, Rear | [Cisco-Meraki_MX67W.vssx](assets/visio/cisco-meraki/Cisco-Meraki_MX67W.vssx) | needs-review |
 | Cisco Meraki | MX68W | Firewall | 0U | Front, Rear | [Cisco-Meraki_MX68W.vssx](assets/visio/cisco-meraki/Cisco-Meraki_MX68W.vssx) | needs-review |
+| Cisco | FMC1600 | Firewall | 1U | Front, Rear | [Cisco_FMC1600.vssx](assets/visio/cisco/Cisco_FMC1600.vssx) | needs-review |
+| Cisco | FMC2600 | Firewall | 1U | Front, Rear | [Cisco_FMC2600.vssx](assets/visio/cisco/Cisco_FMC2600.vssx) | complete |
+| Avocent | MPU2032 | KVM | 1U | Front, Rear | [Avocent_MPU2032.vssx](assets/visio/avocent/Avocent_MPU2032.vssx) | needs-review |
+| Cisco | C1111-8P | Router | 0U | Top, Front, Rear | [Cisco_C1111-8P.vssx](assets/visio/cisco/Cisco_C1111-8P.vssx) | needs-review |
+| Cisco | C8200-1N-4T | Router | 1U | Front, Rear | [Cisco_C8200-1N-4T.vssx](assets/visio/cisco/Cisco_C8200-1N-4T.vssx) | needs-review |
+| Cisco | C8300-1N1S-4T2X | Router | 1U | Front, Rear | [Cisco_C8300-1N1S-4T2X.vssx](assets/visio/cisco/Cisco_C8300-1N1S-4T2X.vssx) | needs-review |
+| HPE | DL360-Gen10 | Server | 1U | Front 8SFF, Front 10SFF, Front 4LFF, Front Bezel, Rear | [HPE_DL360-Gen10.vssx](assets/visio/hpe/HPE_DL360-Gen10.vssx) | needs-review |
+| HPE | DL380-Gen10 | Server | 2U | Front 8SFF, Front 24SFF, Front 12LFF, Front Bezel, Rear | [HPE_DL380-Gen10.vssx](assets/visio/hpe/HPE_DL380-Gen10.vssx) | needs-review |
+| HPE | DL380-Gen11 | Server | 2U | Front 8SFF, Front 24SFF, Front 12LFF, Front 12EDSFF, Front Bezel, Rear | [HPE_DL380-Gen11.vssx](assets/visio/hpe/HPE_DL380-Gen11.vssx) | needs-review |
+| Dell EMC | UnityXT-380 | Storage | 2U | Front, Front no bezel, Rear | [Dell-EMC_UnityXT-380.vssx](assets/visio/dell-emc/Dell-EMC_UnityXT-380.vssx) | needs-review |
+| Dell EMC | UnityXT-DAE-15x3.5 | Storage | 3U | Front, Front no bezel, Rear | [Dell-EMC_UnityXT-DAE-15x3.5.vssx](assets/visio/dell-emc/Dell-EMC_UnityXT-DAE-15x3.5.vssx) | needs-review |
+| Cisco | CBS350-24T-4G | Switch | 1U | Front, Rear | [Cisco_CBS350-24T-4G.vssx](assets/visio/cisco/Cisco_CBS350-24T-4G.vssx) | needs-review |
+| Cisco | CBS350-48T-4G | Switch | 1U | Front, Rear | [Cisco_CBS350-48T-4G.vssx](assets/visio/cisco/Cisco_CBS350-48T-4G.vssx) | needs-review |
+| Cisco | CBS350-8T-E-2G | Switch | 0U | Front, Rear | [Cisco_CBS350-8T-E-2G.vssx](assets/visio/cisco/Cisco_CBS350-8T-E-2G.vssx) | needs-review |
 | Cisco | WS-C2960X-24PS-L | Switch | 1U | Front, Rear | [Cisco_WS-C2960X-24PS-L.vssx](assets/visio/cisco/Cisco_WS-C2960X-24PS-L.vssx) | complete |
 | Cisco | WS-C2960X-24TD-L | Switch | 1U | Front, Rear | [Cisco_WS-C2960X-24TD-L.vssx](assets/visio/cisco/Cisco_WS-C2960X-24TD-L.vssx) | complete |
 | Cisco | WS-C2960X-24TS-LL | Switch | 1U | Front, Rear | [Cisco_WS-C2960X-24TS-LL.vssx](assets/visio/cisco/Cisco_WS-C2960X-24TS-LL.vssx) | needs-review |
 | Cisco | WS-C2960X-48FPS-L | Switch | 1U | Front, Rear | [Cisco_WS-C2960X-48FPS-L.vssx](assets/visio/cisco/Cisco_WS-C2960X-48FPS-L.vssx) | complete |
 | Cisco | WS-C2960X-48TD-L | Switch | 1U | Front, Rear | [Cisco_WS-C2960X-48TD-L.vssx](assets/visio/cisco/Cisco_WS-C2960X-48TD-L.vssx) | complete |
 | Cisco | WS-C2960X-48TS-LL | Switch | 1U | Front, Rear | [Cisco_WS-C2960X-48TS-LL.vssx](assets/visio/cisco/Cisco_WS-C2960X-48TS-LL.vssx) | needs-review |
+| Cisco | WS-C3850-48P | Switch | 1U | Front, Rear | [Cisco_WS-C3850-48P.vssx](assets/visio/cisco/Cisco_WS-C3850-48P.vssx) | needs-review |
 | APC | SMX2000RMLV2U | UPS | 2U | Front, Rear | [APC_SMX2000RMLV2U.vssx](assets/visio/apc/APC_SMX2000RMLV2U.vssx) | complete |
 | APC | SRT3000RMXLA | UPS | 2U | Front, Rear | [APC_SRT3000RMXLA.vssx](assets/visio/apc/APC_SRT3000RMXLA.vssx) | complete |
 | Tripp Lite | SMART1500RM2U | UPS | 2U | Front, Rear | [Tripp-Lite_SMART1500RM2U.vssx](assets/visio/tripp-lite/Tripp-Lite_SMART1500RM2U.vssx) | complete |
