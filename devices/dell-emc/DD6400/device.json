@@ -1,0 +1,32 @@
+{
+  "vendor": "Dell EMC",
+  "model": "DD6400",
+  "category": "Backup",
+  "description": "PowerProtect / Data Domain DD6400 controller, 2U, 12x 3.5in bays (head only, no ES40 shelves)",
+  "rack_units": 2,
+  "status": "needs-review",
+  "props": {
+    "Manufacturer": "Dell EMC",
+    "Model": "DD6400",
+    "Category": "Backup",
+    "Description": "PowerProtect DD6400 controller (head only), 2U, 12x 3.5in front bays",
+    "Rack Units": "2U",
+    "Drive Bays": "12x 3.5in (8x 8TB HDD + SSD boot/cache)",
+    "Ports": "4x ethMa-d (NDC), iDRAC, serial, PCIe I/O modules (FC/Ethernet/SAS)",
+    "Power": "2x 1100 W PSU",
+    "Dimensions HxWxD mm": "87 x 434 x 724",
+    "Weight kg": "28.6",
+    "Asset Tag": "",
+    "Serial Number": "",
+    "Hostname/IP": "",
+    "Rack Location": ""
+  },
+  "views": [
+    {"view": "Front", "svg": "DD6400_front.svg", "width_mm": 482.6, "height_mm": 88.9,
+     "prompt": "DD6400 2U controller, front with bezel on (19in incl. ears)"},
+    {"view": "Front no bezel", "svg": "DD6400_front_nobezel.svg", "width_mm": 482.6, "height_mm": 88.9,
+     "prompt": "DD6400 2U controller, front with bezel removed (12x 3.5in bays)"},
+    {"view": "Rear", "svg": "DD6400_rear.svg", "width_mm": 434.3, "height_mm": 86.8,
+     "prompt": "DD6400 2U controller, rear"}
+  ]
+}

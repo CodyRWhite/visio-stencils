@@ -1,0 +1,32 @@
+{
+  "vendor": "Dell EMC",
+  "model": "UnityXT-DAE-15x3.5",
+  "category": "Storage",
+  "description": "Unity XT 15-drive 3.5in 3U disk array enclosure (DAE) for Unity XT 380 hybrid arrays",
+  "rack_units": 3,
+  "status": "needs-review",
+  "props": {
+    "Manufacturer": "Dell EMC",
+    "Model": "Unity XT 15x3.5in DAE (D3123F)",
+    "Category": "Storage",
+    "Description": "Unity XT 3U DAE, 15x 3.5in 12Gb SAS drives, hybrid arrays only",
+    "Rack Units": "3U",
+    "Drive Bays": "15x 3.5in 12Gb SAS (NL-SAS 4/6/12 TB)",
+    "Ports": "2x LCC, mini-SAS HD back-end",
+    "Power": "2x PSU 100-240 VAC, IEC C14",
+    "Dimensions HxWxD mm": "133.4 x 444.5 x 355.6",
+    "Weight kg": "14.5 (empty) / 30.8 (full)",
+    "Asset Tag": "",
+    "Serial Number": "",
+    "Hostname/IP": "",
+    "Rack Location": ""
+  },
+  "views": [
+    {"view": "Front", "svg": "UnityXT-DAE-15x3.5_front.svg", "width_mm": 482.6, "height_mm": 133.35,
+     "prompt": "Unity XT 15x3.5in DAE 3U, front with bezel on (19in incl. ears)"},
+    {"view": "Front no bezel", "svg": "UnityXT-DAE-15x3.5_front_nobezel.svg", "width_mm": 482.6, "height_mm": 133.35,
+     "prompt": "Unity XT 15x3.5in DAE 3U, front with bezel removed (15 vertical 3.5in drives)"},
+    {"view": "Rear", "svg": "UnityXT-DAE-15x3.5_rear.svg", "width_mm": 444.5, "height_mm": 133.35,
+     "prompt": "Unity XT 15x3.5in DAE 3U, rear (2 PSUs, LCC A/B)"}
+  ]
+}

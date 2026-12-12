@@ -1,0 +1,32 @@
+{
+  "vendor": "Dell EMC",
+  "model": "UnityXT-380",
+  "category": "Storage",
+  "description": "Unity XT 380 hybrid DPE, 2U, 25x 2.5in SAS drives, two storage processors",
+  "rack_units": 2,
+  "status": "needs-review",
+  "props": {
+    "Manufacturer": "Dell EMC",
+    "Model": "Unity XT 380",
+    "Category": "Storage",
+    "Description": "Unity XT 380 DPE, 2U, 25x 2.5in drives, dual SP",
+    "Rack Units": "2U",
+    "Drive Bays": "25x 2.5in SAS (first 4 = system drives)",
+    "Ports": "Per SP: 2x 12Gb SAS BE, 2x 10GbE BaseT, 2x CNA (FC/10GbE/1GbE), mgmt, service, 2x I/O module slots",
+    "Power": "2x PSU 100-240 VAC",
+    "Dimensions HxWxD mm": "88.8 x 447.6 x 613.9",
+    "Weight kg": "24.6 (empty)",
+    "Asset Tag": "",
+    "Serial Number": "",
+    "Hostname/IP": "",
+    "Rack Location": ""
+  },
+  "views": [
+    {"view": "Front", "svg": "UnityXT-380_front.svg", "width_mm": 482.6, "height_mm": 88.9,
+     "prompt": "Unity XT 380 DPE 2U, front with bezel on (19in incl. ears)"},
+    {"view": "Front no bezel", "svg": "UnityXT-380_front_nobezel.svg", "width_mm": 482.6, "height_mm": 88.9,
+     "prompt": "Unity XT 380 DPE 2U, front with bezel removed (25x 2.5in)"},
+    {"view": "Rear", "svg": "UnityXT-380_rear.svg", "width_mm": 447.6, "height_mm": 88.9,
+     "prompt": "Unity XT 380 DPE 2U, rear (SPA top, SPB inverted below)"}
+  ]
+}
