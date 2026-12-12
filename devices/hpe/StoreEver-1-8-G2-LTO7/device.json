@@ -12,7 +12,7 @@
     "Description": "1/8 G2 tape autoloader, 1x LTO-7 half-height drive, 8 slots, 1U",
     "Rack Units": "1U",
     "Slots": "8 (2 magazines of 4, mailslot configurable)",
-    "Drive": "LTO-7 Ultrium 15000 (FC N7P34A or SAS N7P35A)",
+    "Drive": "LTO-7 Ultrium 15000 SAS (N7P35A)",
     "Management": "RJ45 Ethernet (RMI), USB",
     "Power": "100-127/200-240 VAC, 80 W max",
     "Dimensions HxWxD mm": "43 x 482 x 810 (incl. ears)",

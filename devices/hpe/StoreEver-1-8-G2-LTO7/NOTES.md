@@ -13,7 +13,7 @@ Status: needs-review — photo check pending for the rear view; drive interface 
 Front 482.6 x 44.45 mm (1U incl. ears); rear 440 x 43.2 mm (width ASSUMED; QuickSpecs gives 19 in incl. ears). Depth ~810 mm.
 
 ## Open questions for Cody
-1. Is the drive FC (N7P34A) or SAS (N7P35A)? Rear drawn as SAS (Ethernet, SAS A, SAS B) as the best guess; FC would show LC ports A/B.
+1. RESOLVED 2026-12-11: Cody confirmed the drive is SAS (N7P35A); rear drawn with Ethernet, SAS A, SAS B. Rear port positions still need a photo check.
 2. Rear photo check pending (no usable straight-on rear photo; only the guide's partial back-panel figure). Position of the power inlet (drawn far left with vent slots) and exact drive/fan/controller spacing are NOT confirmed.
 3. Chassis rear width (440 mm) is an assumption.
 
