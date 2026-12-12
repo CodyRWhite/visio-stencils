@@ -172,3 +172,15 @@ def rear_frame(title, W, H, body):
                       body, svg_close()])
 
 def uid_led(x, y): return led(x, y, BLUE, 1.0)
+
+def edsff_cage(x, y, w=8*SFF_V_W, h=SFF_V_H, n=12):
+    """EDSFF (E3.S) cage: n slim vertical carriers in one box."""
+    p = w / n
+    o = f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="#101010" stroke="#555" stroke-width="0.4"/>'
+    for i in range(n):
+        cx = x + i*p
+        o += f'<rect x="{cx+0.8}" y="{y+1.5}" width="{p-1.6}" height="{h-3}" rx="0.5" fill="{TRAY}" stroke="#000" stroke-width="0.25"/>'
+        o += f'<rect x="{cx+2.2}" y="{y+4}" width="{p-4.4}" height="{h*0.55}" fill="url(#vent)"/>'
+        o += f'<rect x="{cx+2.0}" y="{y+h*0.55+8}" width="{p-4}" height="{h*0.16}" rx="0.5" fill="{LATCH}"/>'
+        o += led(cx + p/2, y + h - 6, GREEN, 0.7)
+    return o

@@ -19,9 +19,10 @@ Fronts drawn 482.6 x 88.9 mm; rear 448 x 87.5 mm.
 - Front 8SFF: Box 1 = Universal Media Bay (DisplayPort + 2x USB 2.0), Box 2 = blank, Box 3 = 8 SFF (matches photo + QuickSpecs).
 - Front 24SFF: three 8SFF boxes (QuickSpecs: 8SFF upgradable to 24SFF). Composed from the 8SFF box; no 24SFF photo seen.
 - Front 12LFF: 4 x 3 grid (photo).
+- Front 12EDSFF (added at Cody's request): box 1 blank, box 2 = 12 slim EDSFF carriers, box 3 blank, per the figure https://assets.ext.hpe.com/is/image/hpedam/a50004307enw_block1img5?$crimg$ . Carrier artwork generic.
 - Right ear: power, health, NIC, UID, iLO service port, USB 3.2 Gen1; left ear: serial-number pull tab, drive support label.
 - Rear: primary riser slots 1-3, secondary riser 4-6, tertiary riser 7-8 (optional), OCP 3.0 slots (x2, covered), 2 USB 3.2, iLO, serial (optional), VGA, 2 flex-slot PSUs, optional NS204i-u. Horizontal positions scaled from the QuickSpecs rear figure (approximate).
-- Variants chosen (most common real Gen11 cages): 8SFF, 24SFF, 12LFF. Other Gen11 cages not drawn: 12EDSFF (E3.S, up to 36 EDSFF), 8LFF, 8SFF with NVMe/U.3 cages (same face as 8SFF), 2LFF/4LFF/2SFF rear cages.
+- Variants drawn: 8SFF, 24SFF, 12LFF, 12EDSFF. Other Gen11 cages not drawn: 24/36-bay EDSFF layouts, 8LFF, 8SFF with NVMe/U.3 cages (same face as 8SFF), 2LFF/4LFF/2SFF rear cages.
 - Drive carrier artwork (vents, red latch, LEDs) is a generic drawing, not a copy of HPE artwork.
 
 ## Open questions
