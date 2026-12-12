@@ -1,53 +1,9 @@
 #!/usr/bin/env python3
 """Generate to-scale front/rear SVGs for APC SRT3000RMXLA (units = mm).
 Front: 19in rack face 482.6 x 88.9 (2U incl. ears). Rear: chassis 432 x 85."""
-import math
-
-BLK = "#1b1b1b"; DARK = "#2a2a2a"; MID = "#3c3c3c"; SIL = "#c9cbcd"; LINE = "#0d0d0d"
-
-def screw(x, y, r=2.2):
-    return (f'<circle cx="{x}" cy="{y}" r="{r}" fill="#9a9a9a" stroke="#555" stroke-width="0.4"/>'
-            f'<line x1="{x-r*0.6}" y1="{y}" x2="{x+r*0.6}" y2="{y}" stroke="#444" stroke-width="0.5"/>')
-
-def hexmesh_pattern(pid, s=4.2):
-    h = s * math.sqrt(3)
-    pts = lambda cx, cy: " ".join(f"{cx+s*0.82*math.cos(math.radians(a)):.2f},{cy+s*0.82*math.sin(math.radians(a)):.2f}" for a in range(0, 360, 60))
-    return (f'<pattern id="{pid}" width="{3*s:.2f}" height="{h:.2f}" patternUnits="userSpaceOnUse">'
-            f'<rect width="{3*s:.2f}" height="{h:.2f}" fill="#3a3a3a"/>'
-            f'<polygon points="{pts(0, 0)}" fill="#050505"/><polygon points="{pts(3*s, 0)}" fill="#050505"/>'
-            f'<polygon points="{pts(0, h)}" fill="#050505"/><polygon points="{pts(3*s, h)}" fill="#050505"/>'
-            f'<polygon points="{pts(1.5*s, h/2)}" fill="#050505"/></pattern>')
-
-def nema_520r(x, y, w=17, h=22):
-    """5-20R face, white body. x,y top-left."""
-    cx = x + w/2
-    return (f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="2" fill="#f2f2f2" stroke="#888" stroke-width="0.4"/>'
-            f'<rect x="{cx-5.5}" y="{y+5}" width="1.6" height="6" fill="#111"/>'           # hot
-            f'<path d="M{cx+3.6},{y+5} h1.6 v6 h-1.6 z M{cx+3.6},{y+7.2} h-2.6 v1.6 h2.6 z" fill="#111"/>'  # T neutral
-            f'<path d="M{cx-2},{y+19} v-2.6 a2,2 0 0 1 4,0 v2.6 z" fill="#111"/>')       # ground
-
-def l530r(cx, cy, r=17):
-    s = ""
-    s += f'<circle cx="{cx}" cy="{cy}" r="{r+2}" fill="#1a1a1a"/>'
-    s += f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="#f2f2f2" stroke="#888" stroke-width="0.4"/>'
-    s += f'<circle cx="{cx}" cy="{cy}" r="{r*0.62}" fill="none" stroke="#bbb" stroke-width="0.4"/>'
-    for a in (100, 220, 340):
-        a0, a1 = math.radians(a-14), math.radians(a+14); rr = r*0.62
-        s += (f'<path d="M{cx+rr*math.cos(a0):.2f},{cy+rr*math.sin(a0):.2f} A{rr},{rr} 0 0 1 '
-              f'{cx+rr*math.cos(a1):.2f},{cy+rr*math.sin(a1):.2f}" stroke="#111" stroke-width="2" fill="none"/>')
-    return s
-
-def rj45(x, y, w=11, h=9, leds=False):
-    s = (f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="#b5b5b5" stroke="#555" stroke-width="0.4"/>'
-         f'<rect x="{x+1.2}" y="{y+1.2}" width="{w-2.4}" height="{h-2.4}" fill="#111"/>'
-         f'<rect x="{x+w/2-1.8}" y="{y+h-2.4}" width="3.6" height="1.6" fill="#b5b5b5"/>')
-    if leds:
-        s += f'<rect x="{x+1.4}" y="{y+1.4}" width="1.6" height="1" fill="#3c3"/><rect x="{x+w-3}" y="{y+1.4}" width="1.6" height="1" fill="#fc3"/>'
-    return s
-
-def label(x, y, t, size=2.4, fill="#ddd", anchor="start", weight="normal"):
-    return (f'<text x="{x}" y="{y}" font-family="Arial,Helvetica,sans-serif" font-size="{size}" '
-            f'fill="{fill}" text-anchor="{anchor}" font-weight="{weight}">{t}</text>')
+import math, os, sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../../tools"))
+from drawlib import *  # noqa: F401,F403
 
 # ---------------- FRONT ----------------
 def front():

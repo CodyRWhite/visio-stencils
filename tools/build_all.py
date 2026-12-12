@@ -13,7 +13,8 @@ Outputs:
   assets/samples/<vendor>/<Vendor>_<Model>_sample.vsdx
   README.md catalog table (between CATALOG markers)
 
-Usage: python3 tools/build_all.py [vendor/model ...]   (no args = everything)
+Usage: python3 tools/build_all.py [--device-only] [vendor/model ...]   (no args = everything)
+  --device-only: skip vendor bundles + README catalog (safe for parallel work)
 Needs: python3, rsvg-convert (librsvg2-bin), Pillow.
 """
 import glob, json, os, shutil, subprocess, sys, tempfile
@@ -104,12 +105,15 @@ def update_catalog(all_devs):
 
 
 def main():
-    filters = set(sys.argv[1:])
+    device_only = "--device-only" in sys.argv
+    filters = set(a for a in sys.argv[1:] if not a.startswith("--"))
     all_devs = list(devices(set()))
     by_vendor = {}
     for key, ddir, dev in devices(filters):
         print(f"== {key}")
         build_device(key, ddir, dev)
+    if device_only:
+        return
     # vendor bundles always rebuilt from everything for that vendor
     for key, ddir, dev in all_devs:
         by_vendor.setdefault((key.split("/")[0], dev["vendor"]), []).extend(
