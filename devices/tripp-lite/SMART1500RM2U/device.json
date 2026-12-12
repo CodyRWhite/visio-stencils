@@ -1,0 +1,42 @@
+{
+  "vendor": "Tripp Lite",
+  "model": "SMART1500RM2U",
+  "category": "UPS",
+  "description": "SmartPro 120V 1.5kVA 1.35kW line-interactive UPS, 2U rack/tower, LCD",
+  "rack_units": 2,
+  "status": "complete",
+  "props": {
+    "Manufacturer": "Eaton Tripp Lite",
+    "Model": "SMART1500RM2U",
+    "Category": "UPS",
+    "Description": "SmartPro 1500VA 1350W 120V line-interactive UPS, 2U, LCD",
+    "Rack Units": "2U",
+    "Capacity VA": "1500",
+    "Capacity W": "1350",
+    "Input": "NEMA 5-15P (10 ft cord)",
+    "Outputs": "8x 5-15R (4 unswitched, 4 switchable in 2 load banks)",
+    "Ports": "USB, DB9 serial (RS232), EPO, accessory slot",
+    "Dimensions HxWxD mm": "88 x 439 x 342",
+    "Weight kg": "21.1",
+    "Asset Tag": "",
+    "Serial Number": "",
+    "Hostname/IP": "",
+    "Rack Location": ""
+  },
+  "views": [
+    {
+      "view": "Front",
+      "svg": "SMART1500RM2U_front.svg",
+      "width_mm": 482.6,
+      "height_mm": 88.9,
+      "prompt": "Tripp Lite SmartPro 1500VA 2U, front (19in incl. rack ears)"
+    },
+    {
+      "view": "Rear",
+      "svg": "SMART1500RM2U_rear.svg",
+      "width_mm": 439,
+      "height_mm": 88,
+      "prompt": "Tripp Lite SmartPro 1500VA 2U, rear (chassis)"
+    }
+  ]
+}
