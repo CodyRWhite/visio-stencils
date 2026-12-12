@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="444.5mm" height="43.9mm" viewBox="0 0 444.5 43.9"><title>Cisco WS-C3850-48P - Rear (1U)</title><defs><pattern id="vent" width="4" height="3.5" patternUnits="userSpaceOnUse"><rect width="4" height="3.5" fill="#6a6e72"/><circle cx="1" cy="0.9" r="1.1" fill="#222"/><circle cx="3" cy="2.6" r="1.1" fill="#222"/></pattern></defs>
+<rect x="0.3" y="0.3" width="443.9" height="43.3" fill="#26292d" stroke="#0d0d0d" stroke-width="0.6"/>
+<circle cx="8" cy="12" r="2.2" fill="#b08d57" stroke="#555" stroke-width="0.3"/>
+<text x="8" y="20" font-family="Arial,Helvetica,sans-serif" font-size="1.6" fill="#ccc" text-anchor="middle" font-weight="normal">GND</text>
+<rect x="16" y="6" width="11.6" height="10" fill="#b5b5b5" stroke="#555" stroke-width="0.4"/><rect x="17.2" y="7.2" width="9.2" height="7.6" fill="#111"/><rect x="20.0" y="13.6" width="3.6" height="1.6" fill="#b5b5b5"/>
+<text x="21.8" y="20" font-family="Arial,Helvetica,sans-serif" font-size="1.6" fill="#ccc" text-anchor="middle" font-weight="normal">CONSOLE</text>
+<rect x="31" y="6" width="11.6" height="10" fill="#b5b5b5" stroke="#555" stroke-width="0.4"/><rect x="32.2" y="7.2" width="9.2" height="7.6" fill="#111"/><rect x="35.0" y="13.6" width="3.6" height="1.6" fill="#b5b5b5"/><rect x="32.4" y="7.4" width="1.6" height="1" fill="#3c3"/><rect x="39.6" y="7.4" width="1.6" height="1" fill="#fc3"/>
+<text x="36.8" y="20" font-family="Arial,Helvetica,sans-serif" font-size="1.6" fill="#ccc" text-anchor="middle" font-weight="normal">MGMT</text>
+<circle cx="49" cy="10" r="1.2" fill="#111" stroke="#888" stroke-width="0.3"/>
+<text x="49" y="15" font-family="Arial,Helvetica,sans-serif" font-size="1.5" fill="#ccc" text-anchor="middle" font-weight="normal">RESET</text>
+<rect x="58" y="5" width="15" height="11" fill="#b5b5b5" stroke="#555" stroke-width="0.4"/><rect x="59.5" y="6.5" width="12" height="8" fill="#0e0e0e"/>
+<rect x="76" y="5" width="15" height="11" fill="#b5b5b5" stroke="#555" stroke-width="0.4"/><rect x="77.5" y="6.5" width="12" height="8" fill="#0e0e0e"/>
+<text x="74.5" y="20" font-family="Arial,Helvetica,sans-serif" font-size="1.6" fill="#ccc" text-anchor="middle" font-weight="normal">STACKPOWER</text>
+<rect x="100" y="5" width="18" height="11" fill="#b5b5b5" stroke="#555" stroke-width="0.4"/><rect x="101.5" y="6.5" width="15" height="8" fill="#0e0e0e"/>
+<rect x="121" y="5" width="18" height="11" fill="#b5b5b5" stroke="#555" stroke-width="0.4"/><rect x="122.5" y="6.5" width="15" height="8" fill="#0e0e0e"/>
+<text x="119.5" y="20" font-family="Arial,Helvetica,sans-serif" font-size="1.6" fill="#ccc" text-anchor="middle" font-weight="normal">STACKWISE</text>
+<rect x="152" y="3" width="35" height="37.9" fill="#1a1c1f" stroke="#555" stroke-width="0.4"/>
+<circle cx="169.5" cy="21.95" r="14" fill="#0a0a0a" stroke="#444" stroke-width="0.4"/>
+<line x1="169.5" y1="21.95" x2="182.50" y2="21.95" stroke="#333" stroke-width="0.6"/>
+<line x1="169.5" y1="21.95" x2="178.69" y2="31.14" stroke="#333" stroke-width="0.6"/>
+<line x1="169.5" y1="21.95" x2="169.50" y2="34.95" stroke="#333" stroke-width="0.6"/>
+<line x1="169.5" y1="21.95" x2="160.31" y2="31.14" stroke="#333" stroke-width="0.6"/>
+<line x1="169.5" y1="21.95" x2="156.50" y2="21.95" stroke="#333" stroke-width="0.6"/>
+<line x1="169.5" y1="21.95" x2="160.31" y2="12.76" stroke="#333" stroke-width="0.6"/>
+<line x1="169.5" y1="21.95" x2="169.50" y2="8.95" stroke="#333" stroke-width="0.6"/>
+<line x1="169.5" y1="21.95" x2="178.69" y2="12.76" stroke="#333" stroke-width="0.6"/>
+<circle cx="169.5" cy="21.95" r="3" fill="#333"/>
+<rect x="190" y="3" width="35" height="37.9" fill="#1a1c1f" stroke="#555" stroke-width="0.4"/>
+<circle cx="207.5" cy="21.95" r="14" fill="#0a0a0a" stroke="#444" stroke-width="0.4"/>
+<line x1="207.5" y1="21.95" x2="220.50" y2="21.95" stroke="#333" stroke-width="0.6"/>
+<line x1="207.5" y1="21.95" x2="216.69" y2="31.14" stroke="#333" stroke-width="0.6"/>
+<line x1="207.5" y1="21.95" x2="207.50" y2="34.95" stroke="#333" stroke-width="0.6"/>
+<line x1="207.5" y1="21.95" x2="198.31" y2="31.14" stroke="#333" stroke-width="0.6"/>
+<line x1="207.5" y1="21.95" x2="194.50" y2="21.95" stroke="#333" stroke-width="0.6"/>
+<line x1="207.5" y1="21.95" x2="198.31" y2="12.76" stroke="#333" stroke-width="0.6"/>
+<line x1="207.5" y1="21.95" x2="207.50" y2="8.95" stroke="#333" stroke-width="0.6"/>
+<line x1="207.5" y1="21.95" x2="216.69" y2="12.76" stroke="#333" stroke-width="0.6"/>
+<circle cx="207.5" cy="21.95" r="3" fill="#333"/>
+<rect x="228" y="3" width="35" height="37.9" fill="#1a1c1f" stroke="#555" stroke-width="0.4"/>
+<circle cx="245.5" cy="21.95" r="14" fill="#0a0a0a" stroke="#444" stroke-width="0.4"/>
+<line x1="245.5" y1="21.95" x2="258.50" y2="21.95" stroke="#333" stroke-width="0.6"/>
+<line x1="245.5" y1="21.95" x2="254.69" y2="31.14" stroke="#333" stroke-width="0.6"/>
+<line x1="245.5" y1="21.95" x2="245.50" y2="34.95" stroke="#333" stroke-width="0.6"/>
+<line x1="245.5" y1="21.95" x2="236.31" y2="31.14" stroke="#333" stroke-width="0.6"/>
+<line x1="245.5" y1="21.95" x2="232.50" y2="21.95" stroke="#333" stroke-width="0.6"/>
+<line x1="245.5" y1="21.95" x2="236.31" y2="12.76" stroke="#333" stroke-width="0.6"/>
+<line x1="245.5" y1="21.95" x2="245.50" y2="8.95" stroke="#333" stroke-width="0.6"/>
+<line x1="245.5" y1="21.95" x2="254.69" y2="12.76" stroke="#333" stroke-width="0.6"/>
+<circle cx="245.5" cy="21.95" r="3" fill="#333"/>
+<rect x="272" y="2" width="82" height="39.9" fill="#9a9ea2" stroke="#555" stroke-width="0.5"/>
+<rect x="276" y="6" width="50" height="31.9" fill="url(#vent)"/>
+<rect x="330" y="9" width="20" height="16" fill="#222" stroke="#666" stroke-width="0.4"/>
+<rect x="333" y="12" width="14" height="10" fill="#0c0c0c"/>
+<circle cx="334" cy="29" r="1" fill="#3c3"/>
+<circle cx="340" cy="29" r="1" fill="#3c3"/>
+<text x="335" y="34" font-family="Arial,Helvetica,sans-serif" font-size="1.5" fill="#222" text-anchor="start" font-weight="normal">AC OK</text>
+<text x="342" y="34" font-family="Arial,Helvetica,sans-serif" font-size="1.5" fill="#222" text-anchor="start" font-weight="normal">PS OK</text>
+<text x="301" y="39.9" font-family="Arial,Helvetica,sans-serif" font-size="2" fill="#222" text-anchor="middle" font-weight="normal">PWR-C1-715WAC</text>
+<rect x="358" y="2" width="82" height="39.9" fill="#9a9ea2" stroke="#555" stroke-width="0.5"/>
+<text x="399" y="22.95" font-family="Arial,Helvetica,sans-serif" font-size="2.6" fill="#444" text-anchor="middle" font-weight="normal">PSU 2 (EMPTY)</text>
+<circle cx="364" cy="21.95" r="1.8" fill="#9a9a9a" stroke="#555" stroke-width="0.4"/><line x1="362.92" y1="21.95" x2="365.08" y2="21.95" stroke="#444" stroke-width="0.5"/>
+<circle cx="434" cy="21.95" r="1.8" fill="#9a9a9a" stroke="#555" stroke-width="0.4"/><line x1="432.92" y1="21.95" x2="435.08" y2="21.95" stroke="#444" stroke-width="0.5"/>
+</svg>

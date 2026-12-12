@@ -1,0 +1,39 @@
+{
+  "vendor": "Cisco",
+  "model": "WS-C3850-48P",
+  "category": "Switch",
+  "description": "Catalyst 3850 48-port PoE+ stackable switch, 1U",
+  "rack_units": 1,
+  "status": "needs-review",
+  "props": {
+    "Manufacturer": "Cisco Systems",
+    "Model": "WS-C3850-48P",
+    "Category": "Switch",
+    "Description": "Catalyst 3850 48x 10/100/1000 PoE+, 1 uplink network module slot",
+    "Rack Units": "1U",
+    "Ports": "48x RJ45 PoE+, network module slot (4x SFP), USB-A, USB mini-B console, RJ45 console, MGMT, 2x StackWise-480, 2x StackPower, 2 PSU bays",
+    "Dimensions HxWxD mm": "43.9 x 444.5 x 449.6",
+    "Weight kg": "7.9 (approx., 17.4 lb)",
+    "Asset Tag": "",
+    "Serial Number": "",
+    "Hostname/IP": "",
+    "Rack Location": "",
+    "PoE budget W": "435 (715 W PSU)"
+  },
+  "views": [
+    {
+      "view": "Front",
+      "svg": "WS-C3850-48P_front.svg",
+      "width_mm": 482.6,
+      "height_mm": 44.45,
+      "prompt": "Cisco Catalyst 3850-48P, front (19in incl. rack ears)"
+    },
+    {
+      "view": "Rear",
+      "svg": "WS-C3850-48P_rear.svg",
+      "width_mm": 444.5,
+      "height_mm": 43.9,
+      "prompt": "Cisco Catalyst 3850-48P, rear (chassis)"
+    }
+  ]
+}
