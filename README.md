@@ -43,6 +43,12 @@ connection point on each side.
 <!-- CATALOG:START -->
 | Vendor | Model | Category | RU | Views | Stencil | Status |
 |---|---|---|---|---|---|---|
+| Cisco | WS-C2960X-24PS-L | Switch | 1U | Front, Rear | [Cisco_WS-C2960X-24PS-L.vssx](assets/visio/cisco/Cisco_WS-C2960X-24PS-L.vssx) | complete |
+| Cisco | WS-C2960X-24TD-L | Switch | 1U | Front, Rear | [Cisco_WS-C2960X-24TD-L.vssx](assets/visio/cisco/Cisco_WS-C2960X-24TD-L.vssx) | complete |
+| Cisco | WS-C2960X-24TS-LL | Switch | 1U | Front, Rear | [Cisco_WS-C2960X-24TS-LL.vssx](assets/visio/cisco/Cisco_WS-C2960X-24TS-LL.vssx) | needs-review |
+| Cisco | WS-C2960X-48FPS-L | Switch | 1U | Front, Rear | [Cisco_WS-C2960X-48FPS-L.vssx](assets/visio/cisco/Cisco_WS-C2960X-48FPS-L.vssx) | complete |
+| Cisco | WS-C2960X-48TD-L | Switch | 1U | Front, Rear | [Cisco_WS-C2960X-48TD-L.vssx](assets/visio/cisco/Cisco_WS-C2960X-48TD-L.vssx) | complete |
+| Cisco | WS-C2960X-48TS-LL | Switch | 1U | Front, Rear | [Cisco_WS-C2960X-48TS-LL.vssx](assets/visio/cisco/Cisco_WS-C2960X-48TS-LL.vssx) | needs-review |
 | APC | SRT3000RMXLA | UPS | 2U | Front, Rear | [APC_SRT3000RMXLA.vssx](assets/visio/apc/APC_SRT3000RMXLA.vssx) | complete |
 <!-- CATALOG:END -->
 
