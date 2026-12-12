@@ -25,5 +25,10 @@ Fronts drawn 482.6 x 88.9 mm; rear 448 x 87.5 mm.
 - Variants drawn: 8SFF, 24SFF, 12LFF, 12EDSFF. Other Gen11 cages not drawn: 24/36-bay EDSFF layouts, 8LFF, 8SFF with NVMe/U.3 cages (same face as 8SFF), 2LFF/4LFF/2SFF rear cages.
 - Drive carrier artwork (vents, red latch, LEDs) is a generic drawing, not a copy of HPE artwork.
 
+## Front Bezel view
+- Part: P50400-B21 "HPE Gen11 2U Bezel Kit" (QuickSpecs: https://support.hpe.com/hpesc/public/api/document/a50004307enw); lock kit 875519-B21 (requires the bezel kit). Note: the coordinator's suggested P48876-B21 is not the bezel in the QuickSpecs.
+- Photo-checked (reseller product image, not stored): https://c1.neweggimages.com/productimage/nb1280/16-269-069-02.jpg (Newegg listing https://www.newegg.com/p/N82E16816269069). Shows silver frame with tapered end wings, brick-slot grille, centre HPE mark, small key lock at left. Drawn: frame, wings, brick grille, keyhole, plain text "HPE" (no logo artwork).
+- Bezel width 17 in (CDW/Staples listings) = between the rack ears, so ears, left-ear items and right-ear controls are drawn visible. Not directly confirmed on a photo of an installed bezel (open question).
+
 ## Open questions
 - Confirm 24SFF look and exact rear slot spacing against a straight-on photo (photo check pending, browser pane was hidden).

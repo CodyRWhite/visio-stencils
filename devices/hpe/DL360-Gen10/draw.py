@@ -19,6 +19,9 @@ def front_10sff():
 def front_4lff():
     return front_frame("HPE ProLiant DL360 Gen10 - Front 4LFF", H, LW, RW, grid_lff(X0 + 0.6, (H - LFF_H)/2, 4, 1))
 
+def front_bezel_view():
+    return front_bezel("HPE ProLiant DL360 Gen10 - Front Bezel", H, LW, RW, "gen10")
+
 def rear():
     W, Hh = 434.6, 42.9
     o = [riser(4, 2, 135, 39, 2, None)]
@@ -34,5 +37,5 @@ def rear():
 
 if __name__ == "__main__":
     out = sys.argv[1]
-    for name, fn in (("front_8sff", front_8sff), ("front_10sff", front_10sff), ("front_4lff", front_4lff), ("rear", rear)):
+    for name, fn in (("front_8sff", front_8sff), ("front_10sff", front_10sff), ("front_4lff", front_4lff), ("front_bezel", front_bezel_view), ("rear", rear)):
         open(os.path.join(out, f"DL360-Gen10_{name}.svg"), "w").write(fn())

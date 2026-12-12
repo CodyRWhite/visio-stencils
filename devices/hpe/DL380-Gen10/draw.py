@@ -18,6 +18,9 @@ def front_24sff():
 def front_12lff():
     return front_frame("HPE ProLiant DL380 Gen10 - Front 12LFF", H, LW, RW, grid_lff(X0 + 0.6, (H - 3*LFF_H)/2))
 
+def front_bezel_view():
+    return front_bezel("HPE ProLiant DL380 Gen10 - Front Bezel", H, LW, RW, "gen10")
+
 def rear():
     W, Hh = 445.4, 87.3
     o = []
@@ -37,5 +40,5 @@ def rear():
 
 if __name__ == "__main__":
     out = sys.argv[1]
-    for name, fn in (("front_8sff", front_8sff), ("front_24sff", front_24sff), ("front_12lff", front_12lff), ("rear", rear)):
+    for name, fn in (("front_8sff", front_8sff), ("front_24sff", front_24sff), ("front_12lff", front_12lff), ("front_bezel", front_bezel_view), ("rear", rear)):
         open(os.path.join(out, f"DL380-Gen10_{name}.svg"), "w").write(fn())

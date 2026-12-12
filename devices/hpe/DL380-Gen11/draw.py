@@ -22,6 +22,9 @@ def front_12edsff():
     b = blank_vent(X0, BY, BOXW, SFF_V_H) + edsff_cage(X0 + BOXW, BY) + blank_vent(X0 + 2*BOXW, BY, BOXW, SFF_V_H)
     return front_frame("HPE ProLiant DL380 Gen11 - Front 12EDSFF", H, LW, RW, b)
 
+def front_bezel_view():
+    return front_bezel("HPE ProLiant DL380 Gen11 - Front Bezel", H, LW, RW, "gen11")
+
 def rear():
     W, Hh = 448, 87.5
     o = []
@@ -42,5 +45,5 @@ def rear():
 
 if __name__ == "__main__":
     out = sys.argv[1]
-    for name, fn in (("front_8sff", front_8sff), ("front_24sff", front_24sff), ("front_12lff", front_12lff), ("front_12edsff", front_12edsff), ("rear", rear)):
+    for name, fn in (("front_8sff", front_8sff), ("front_24sff", front_24sff), ("front_12lff", front_12lff), ("front_12edsff", front_12edsff), ("front_bezel", front_bezel_view), ("rear", rear)):
         open(os.path.join(out, f"DL380-Gen11_{name}.svg"), "w").write(fn())
