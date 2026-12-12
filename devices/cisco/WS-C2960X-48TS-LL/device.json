@@ -1,0 +1,44 @@
+{
+  "vendor": "Cisco",
+  "model": "WS-C2960X-48TS-LL",
+  "category": "Switch",
+  "description": "Catalyst 2960-X 48x GE, 2x SFP uplink, LAN Lite, 1U",
+  "rack_units": 1,
+  "status": "needs-review",
+  "props": {
+    "Manufacturer": "Cisco",
+    "Model": "WS-C2960X-48TS-LL",
+    "Category": "Switch",
+    "Description": "Catalyst 2960-X 48x GE, 2x SFP uplink, LAN Lite, 1U",
+    "Rack Units": "1U",
+    "Access Ports": "48x 10/100/1000",
+    "PoE Budget": "None",
+    "Uplinks": "2x SFP",
+    "Feature Set": "LAN Lite",
+    "Management Ports": "RJ45 console, USB mini-B console, 10/100 RJ45 mgmt, USB-A (storage)",
+    "Stacking": "None",
+    "Power": "Fixed AC 100-240V, RPS 2300 connector",
+    "Dimensions HxWxD mm": "44.5 x 445 x 279",
+    "Weight kg": "4.0",
+    "Asset Tag": "",
+    "Serial Number": "",
+    "Hostname/IP": "",
+    "Rack Location": ""
+  },
+  "views": [
+    {
+      "view": "Front",
+      "svg": "WS-C2960X-48TS-LL_front.svg",
+      "width_mm": 482.6,
+      "height_mm": 44.45,
+      "prompt": "Cisco WS-C2960X-48TS-LL, front (19in incl. rack ears)"
+    },
+    {
+      "view": "Rear",
+      "svg": "WS-C2960X-48TS-LL_rear.svg",
+      "width_mm": 445,
+      "height_mm": 44.45,
+      "prompt": "Cisco WS-C2960X-48TS-LL, rear (chassis)"
+    }
+  ]
+}
