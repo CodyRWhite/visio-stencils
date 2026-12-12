@@ -1,0 +1,42 @@
+{
+  "vendor": "APC",
+  "model": "SRT3000RMXLA",
+  "category": "UPS",
+  "description": "Smart-UPS On-Line SRT 3000VA, 2U rackmount, 120V",
+  "rack_units": 2,
+  "status": "complete",
+  "props": {
+    "Manufacturer": "APC by Schneider Electric",
+    "Model": "SRT3000RMXLA",
+    "Category": "UPS",
+    "Description": "Smart-UPS On-Line 3kVA, 2U rackmount, 120V",
+    "Rack Units": "2U",
+    "Capacity VA": "3000",
+    "Capacity W": "2700",
+    "Input": "NEMA L5-30P",
+    "Outputs": "Grp1 4x 5-20R (20A), Grp2 4x 5-20R (20A), Grp3 1x L5-30R (30A)",
+    "Ports": "USB, Serial RJ45, Network RJ45, EPO, SmartSlot, 96VDC ext. battery",
+    "Dimensions HxWxD mm": "85 x 432 x 611",
+    "Weight kg": "32",
+    "Asset Tag": "",
+    "Serial Number": "",
+    "Hostname/IP": "",
+    "Rack Location": ""
+  },
+  "views": [
+    {
+      "view": "Front",
+      "svg": "SRT3000RMXLA_front.svg",
+      "width_mm": 482.6,
+      "height_mm": 88.9,
+      "prompt": "APC Smart-UPS SRT 3000VA 2U, front (19in incl. rack ears)"
+    },
+    {
+      "view": "Rear",
+      "svg": "SRT3000RMXLA_rear.svg",
+      "width_mm": 432,
+      "height_mm": 85,
+      "prompt": "APC Smart-UPS SRT 3000VA 2U, rear (17in chassis)"
+    }
+  ]
+}
