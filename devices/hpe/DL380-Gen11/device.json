@@ -1,0 +1,67 @@
+{
+  "vendor": "HPE",
+  "model": "DL380-Gen11",
+  "category": "Server",
+  "description": "HPE ProLiant DL380 Gen11, 2U 2P rack server",
+  "rack_units": 2,
+  "status": "needs-review",
+  "props": {
+    "Manufacturer": "Hewlett Packard Enterprise",
+    "Model": "ProLiant DL380 Gen11",
+    "Category": "Server",
+    "Description": "HPE ProLiant DL380 Gen11, 2U 2P rack server",
+    "Rack Units": "2U",
+    "Dimensions HxWxD mm": "87.5 x 448 x 727 (SFF/EDSFF), 732.5 (LFF)",
+    "Weight kg": "16-33 (SFF), 18-37 (LFF)",
+    "Drive Bays": "8SFF / 24SFF / 12LFF / 12EDSFF front variants",
+    "Asset Tag": "",
+    "Serial Number": "",
+    "Hostname/IP": "",
+    "Rack Location": "",
+    "Bezel Part": "P50400-B21 (HPE Gen11 2U Bezel Kit); lock: 875519-B21"
+  },
+  "views": [
+    {
+      "view": "Front 8SFF",
+      "svg": "DL380-Gen11_front_8sff.svg",
+      "width_mm": 482.6,
+      "height_mm": 88.9,
+      "prompt": "HPE ProLiant DL380 Gen11, front 8sff (19in incl. rack ears)"
+    },
+    {
+      "view": "Front 24SFF",
+      "svg": "DL380-Gen11_front_24sff.svg",
+      "width_mm": 482.6,
+      "height_mm": 88.9,
+      "prompt": "HPE ProLiant DL380 Gen11, front 24sff (19in incl. rack ears)"
+    },
+    {
+      "view": "Front 12LFF",
+      "svg": "DL380-Gen11_front_12lff.svg",
+      "width_mm": 482.6,
+      "height_mm": 88.9,
+      "prompt": "HPE ProLiant DL380 Gen11, front 12lff (19in incl. rack ears)"
+    },
+    {
+      "view": "Front 12EDSFF",
+      "svg": "DL380-Gen11_front_12edsff.svg",
+      "width_mm": 482.6,
+      "height_mm": 88.9,
+      "prompt": "HPE ProLiant DL380 Gen11, front 12EDSFF (19in incl. rack ears)"
+    },
+    {
+      "view": "Front Bezel",
+      "svg": "DL380-Gen11_front_bezel.svg",
+      "width_mm": 482.6,
+      "height_mm": 88.9,
+      "prompt": "HPE ProLiant DL380 Gen11, front with security bezel installed (19in incl. rack ears)"
+    },
+    {
+      "view": "Rear",
+      "svg": "DL380-Gen11_rear.svg",
+      "width_mm": 448,
+      "height_mm": 87.5,
+      "prompt": "HPE ProLiant DL380 Gen11, rear (chassis)"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "vendor": "HPE",
+  "model": "DL360-Gen10",
+  "category": "Server",
+  "description": "HPE ProLiant DL360 Gen10, 1U 2P rack server",
+  "rack_units": 1,
+  "status": "needs-review",
+  "props": {
+    "Manufacturer": "Hewlett Packard Enterprise",
+    "Model": "ProLiant DL360 Gen10",
+    "Category": "Server",
+    "Description": "HPE ProLiant DL360 Gen10, 1U 2P rack server",
+    "Rack Units": "1U",
+    "Dimensions HxWxD mm": "42.9 x 434.6 x 707 (SFF), 749.8 (LFF)",
+    "Weight kg": "13.04-16.27 (SFF), 13.77-16.78 (LFF)",
+    "Drive Bays": "8SFF / 10SFF / 4LFF front variants",
+    "Asset Tag": "",
+    "Serial Number": "",
+    "Hostname/IP": "",
+    "Rack Location": "",
+    "Bezel Part": "867998-B21 (HPE 1U Gen10 Bezel Kit); lock: 875519-B21"
+  },
+  "views": [
+    {
+      "view": "Front 8SFF",
+      "svg": "DL360-Gen10_front_8sff.svg",
+      "width_mm": 482.6,
+      "height_mm": 44.45,
+      "prompt": "HPE ProLiant DL360 Gen10, front 8sff (19in incl. rack ears)"
+    },
+    {
+      "view": "Front 10SFF",
+      "svg": "DL360-Gen10_front_10sff.svg",
+      "width_mm": 482.6,
+      "height_mm": 44.45,
+      "prompt": "HPE ProLiant DL360 Gen10, front 10sff (19in incl. rack ears)"
+    },
+    {
+      "view": "Front 4LFF",
+      "svg": "DL360-Gen10_front_4lff.svg",
+      "width_mm": 482.6,
+      "height_mm": 44.45,
+      "prompt": "HPE ProLiant DL360 Gen10, front 4lff (19in incl. rack ears)"
+    },
+    {
+      "view": "Front Bezel",
+      "svg": "DL360-Gen10_front_bezel.svg",
+      "width_mm": 482.6,
+      "height_mm": 44.45,
+      "prompt": "HPE ProLiant DL360 Gen10, front with security bezel installed (19in incl. rack ears)"
+    },
+    {
+      "view": "Rear",
+      "svg": "DL360-Gen10_rear.svg",
+      "width_mm": 434.6,
+      "height_mm": 42.9,
+      "prompt": "HPE ProLiant DL360 Gen10, rear (chassis)"
+    }
+  ]
+}
