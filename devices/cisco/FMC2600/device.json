@@ -1,0 +1,40 @@
+{
+  "vendor": "Cisco",
+  "model": "FMC2600",
+  "category": "Firewall",
+  "description": "Cisco Secure Firewall Management Center 2600, 1RU",
+  "rack_units": 1,
+  "status": "complete",
+  "props": {
+    "Manufacturer": "Cisco Systems",
+    "Model": "FMC2600",
+    "Category": "Firewall",
+    "Description": "Cisco Secure Firewall Management Center 2600, 1RU",
+    "Rack Units": "1U",
+    "Drives": "4x SAS HDD (bays 1-4) in 10x SFF chassis",
+    "Ports": "eth0/eth1 RJ45 1/10G mgmt, 2x 10G SFP+ (eth2, eth3), CIMC (M), serial RJ45, VGA, 2x USB 3.0",
+    "Power": "2x 770 W AC hot-swap (1+1)",
+    "Dimensions HxWxD mm": "43.2 x 430 x 756",
+    "Weight kg": "16.8",
+    "Asset Tag": "",
+    "Serial Number": "",
+    "Hostname/IP": "",
+    "Rack Location": ""
+  },
+  "views": [
+    {
+      "view": "Front",
+      "svg": "FMC2600_front.svg",
+      "width_mm": 482.6,
+      "height_mm": 44.45,
+      "prompt": "Cisco FMC 2600 1RU, front, bezel removed (19in incl. ears)"
+    },
+    {
+      "view": "Rear",
+      "svg": "FMC2600_rear.svg",
+      "width_mm": 430,
+      "height_mm": 43.2,
+      "prompt": "Cisco FMC 2600 1RU, rear"
+    }
+  ]
+}

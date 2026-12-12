@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430mm" height="43.2mm" viewBox="0 0 430 43.2"><title>Cisco FMC FMC2600 - Rear (1RU)</title><defs><pattern id="hex" width="6.60" height="3.81" patternUnits="userSpaceOnUse"><rect width="6.60" height="3.81" fill="#3a3a3a"/><polygon points="1.80,0.00 0.90,1.56 -0.90,1.56 -1.80,0.00 -0.90,-1.56 0.90,-1.56" fill="#050505"/><polygon points="8.40,0.00 7.50,1.56 5.70,1.56 4.80,0.00 5.70,-1.56 7.50,-1.56" fill="#050505"/><polygon points="1.80,3.81 0.90,5.37 -0.90,5.37 -1.80,3.81 -0.90,2.25 0.90,2.25" fill="#050505"/><polygon points="8.40,3.81 7.50,5.37 5.70,5.37 4.80,3.81 5.70,2.25 7.50,2.25" fill="#050505"/><polygon points="5.10,1.91 4.20,3.47 2.40,3.47 1.50,1.91 2.40,0.34 4.20,0.34" fill="#050505"/></pattern><pattern id="perf" width="3" height="3" patternUnits="userSpaceOnUse"><rect width="3" height="3" fill="#c3c6c8"/><circle cx="1.5" cy="1.5" r="0.8" fill="#4a4a4a"/></pattern></defs>
+<rect x="0.3" y="0.3" width="429.4" height="42.6" fill="#c3c6c8" stroke="#0d0d0d" stroke-width="0.5"/>
+<rect x="3" y="2" width="100" height="21" fill="url(#perf)" stroke="#777" stroke-width="0.3"/>
+<circle cx="42" cy="11.5" r="2.2" fill="#8a8a8a" stroke="#444" stroke-width="0.4"/>
+<circle cx="60" cy="11.5" r="2.2" fill="#8a8a8a" stroke="#444" stroke-width="0.4"/>
+<rect x="15" y="25.5" width="86" height="15" fill="#a5a9ab" stroke="#666" stroke-width="0.4"/>
+<circle cx="21.0" cy="33" r="1.9" fill="#3a3a3a"/>
+<circle cx="29.2" cy="33" r="1.9" fill="#3a3a3a"/>
+<circle cx="37.4" cy="33" r="1.9" fill="#3a3a3a"/>
+<circle cx="45.599999999999994" cy="33" r="1.9" fill="#3a3a3a"/>
+<circle cx="53.8" cy="33" r="1.9" fill="#3a3a3a"/>
+<circle cx="62.0" cy="33" r="1.9" fill="#3a3a3a"/>
+<circle cx="70.19999999999999" cy="33" r="1.9" fill="#3a3a3a"/>
+<circle cx="78.39999999999999" cy="33" r="1.9" fill="#3a3a3a"/>
+<circle cx="86.6" cy="33" r="1.9" fill="#3a3a3a"/>
+<circle cx="94.8" cy="33" r="1.9" fill="#3a3a3a"/>
+<rect x="89" y="3" width="98" height="16" fill="#a5a9ab" stroke="#666" stroke-width="0.4"/>
+<rect x="133" y="6.5" width="9.5" height="8.5" fill="#c0c0c0" stroke="#555" stroke-width="0.4"/><rect x="134" y="7.9" width="7.5" height="5.7" fill="#111"/>
+<text x="137.75" y="18.2" font-family="Arial,Helvetica,sans-serif" font-size="1.8" fill="#222" text-anchor="middle" font-weight="normal">eth2</text>
+<rect x="152" y="6.5" width="9.5" height="8.5" fill="#c0c0c0" stroke="#555" stroke-width="0.4"/><rect x="153" y="7.9" width="7.5" height="5.7" fill="#111"/>
+<text x="156.75" y="18.2" font-family="Arial,Helvetica,sans-serif" font-size="1.8" fill="#222" text-anchor="middle" font-weight="normal">eth3</text>
+<rect x="187" y="3" width="5.5" height="19" rx="1" fill="#2b2b2b" stroke="#666" stroke-width="0.3"/>
+<circle cx="189.7" cy="9" r="1.5" fill="#888"/><circle cx="189.7" cy="15" r="1.5" fill="#888"/>
+<rect x="206" y="9" width="54" height="11" fill="#a5a9ab" stroke="#666" stroke-width="0.4"/>
+<circle cx="211.0" cy="14.5" r="1.7" fill="#3a3a3a"/>
+<circle cx="217.4" cy="14.5" r="1.7" fill="#3a3a3a"/>
+<circle cx="223.8" cy="14.5" r="1.7" fill="#3a3a3a"/>
+<circle cx="230.2" cy="14.5" r="1.7" fill="#3a3a3a"/>
+<circle cx="236.6" cy="14.5" r="1.7" fill="#3a3a3a"/>
+<circle cx="243.0" cy="14.5" r="1.7" fill="#3a3a3a"/>
+<circle cx="249.4" cy="14.5" r="1.7" fill="#3a3a3a"/>
+<circle cx="255.8" cy="14.5" r="1.7" fill="#3a3a3a"/>
+<rect x="112" y="27.4" width="13" height="6" fill="#b5b5b5" stroke="#555" stroke-width="0.3"/><rect x="113" y="28.599999999999998" width="11" height="2" fill="#2a64c8"/>
+<rect x="112" y="34.2" width="13" height="6" fill="#b5b5b5" stroke="#555" stroke-width="0.3"/><rect x="113" y="35.400000000000006" width="11" height="2" fill="#2a64c8"/>
+<text x="118.5" y="26.4" font-family="Arial,Helvetica,sans-serif" font-size="1.7" fill="#222" text-anchor="middle" font-weight="normal">USB</text>
+<rect x="129" y="26.5" width="19" height="11.5" fill="#b5b5b5" stroke="#555" stroke-width="0.4"/><rect x="130.2" y="27.7" width="16.6" height="9.1" fill="#111"/><rect x="136.7" y="35.6" width="3.6" height="1.6" fill="#b5b5b5"/><rect x="130.4" y="27.9" width="1.6" height="1" fill="#3c3"/><rect x="145" y="27.9" width="1.6" height="1" fill="#fc3"/>
+<text x="138.5" y="41.9" font-family="Arial,Helvetica,sans-serif" font-size="2.0" fill="#222" text-anchor="middle" font-weight="bold">1</text>
+<rect x="152" y="26.5" width="19" height="11.5" fill="#b5b5b5" stroke="#555" stroke-width="0.4"/><rect x="153.2" y="27.7" width="16.6" height="9.1" fill="#111"/><rect x="159.7" y="35.6" width="3.6" height="1.6" fill="#b5b5b5"/><rect x="153.4" y="27.9" width="1.6" height="1" fill="#3c3"/><rect x="168" y="27.9" width="1.6" height="1" fill="#fc3"/>
+<text x="161.5" y="41.9" font-family="Arial,Helvetica,sans-serif" font-size="2.0" fill="#222" text-anchor="middle" font-weight="bold">2</text>
+<path d="M177,29 h26 l-2.5,9.5 h-21 z" fill="#b5b5b5" stroke="#444" stroke-width="0.4"/>
+<path d="M180,30.8 h20 l-1.8,6 h-16.4 z" fill="#111"/>
+<text x="190" y="41.8" font-family="Arial,Helvetica,sans-serif" font-size="1.7" fill="#222" text-anchor="middle" font-weight="normal">VGA</text>
+<rect x="208" y="26.5" width="14" height="11" fill="#b5b5b5" stroke="#555" stroke-width="0.4"/><rect x="209.2" y="27.7" width="11.6" height="8.6" fill="#111"/><rect x="213.2" y="35.1" width="3.6" height="1.6" fill="#b5b5b5"/>
+<text x="215" y="41.9" font-family="Arial,Helvetica,sans-serif" font-size="2.0" fill="#222" text-anchor="middle" font-weight="bold">M</text>
+<rect x="230" y="26.5" width="17" height="11" fill="#b5b5b5" stroke="#555" stroke-width="0.4"/><rect x="231.2" y="27.7" width="14.6" height="8.6" fill="#111"/><rect x="236.7" y="35.1" width="3.6" height="1.6" fill="#b5b5b5"/><rect x="231.4" y="27.9" width="1.6" height="1" fill="#3c3"/><rect x="244" y="27.9" width="1.6" height="1" fill="#fc3"/>
+<text x="238.5" y="41.9" font-family="Arial,Helvetica,sans-serif" font-size="1.6" fill="#222" text-anchor="middle" font-weight="normal">SERIAL</text>
+<circle cx="257.5" cy="33" r="3" fill="#6a7fa5" stroke="#445" stroke-width="0.4"/><circle cx="257.5" cy="33" r="1.1" fill="#ddd"/>
+<rect x="277" y="1.6" width="72" height="40" fill="#d5d7d9" stroke="#666" stroke-width="0.4"/><rect x="282" y="9.6" width="22" height="14" fill="#151515" stroke="#444" stroke-width="0.4"/><path d="M285,12.6 h16 v6 l-3,3 h-10 l-3,-3 z" fill="#050505" stroke="#555" stroke-width="0.3"/><rect x="285" y="13.6" width="2.4" height="3.2" fill="#aaa"/><rect x="298.6" y="13.6" width="2.4" height="3.2" fill="#aaa"/><circle cx="328" cy="23.6" r="14" fill="#1a1a1a" stroke="#555" stroke-width="0.4"/><circle cx="328" cy="23.6" r="11" fill="url(#hex)"/><circle cx="328" cy="23.6" r="3.6" fill="#555"/><rect x="281" y="32.6" width="46" height="3.2" rx="1.6" fill="#8a8d8f"/><circle cx="283" cy="5.800000000000001" r="0.8" fill="#3c3"/><text x="286" y="6.6" font-family="Arial,Helvetica,sans-serif" font-size="2.2" fill="#333" text-anchor="start" font-weight="normal">PSU 01</text>
+<rect x="354" y="1.6" width="72" height="40" fill="#d5d7d9" stroke="#666" stroke-width="0.4"/><rect x="359" y="9.6" width="22" height="14" fill="#151515" stroke="#444" stroke-width="0.4"/><path d="M362,12.6 h16 v6 l-3,3 h-10 l-3,-3 z" fill="#050505" stroke="#555" stroke-width="0.3"/><rect x="362" y="13.6" width="2.4" height="3.2" fill="#aaa"/><rect x="375.6" y="13.6" width="2.4" height="3.2" fill="#aaa"/><circle cx="405" cy="23.6" r="14" fill="#1a1a1a" stroke="#555" stroke-width="0.4"/><circle cx="405" cy="23.6" r="11" fill="url(#hex)"/><circle cx="405" cy="23.6" r="3.6" fill="#555"/><rect x="358" y="32.6" width="46" height="3.2" rx="1.6" fill="#8a8d8f"/><circle cx="360" cy="5.800000000000001" r="0.8" fill="#3c3"/><text x="363" y="6.6" font-family="Arial,Helvetica,sans-serif" font-size="2.2" fill="#333" text-anchor="start" font-weight="normal">PSU 02</text>
+</svg>
