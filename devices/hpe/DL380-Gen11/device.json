@@ -13,7 +13,7 @@
     "Rack Units": "2U",
     "Dimensions HxWxD mm": "87.5 x 448 x 727 (SFF/EDSFF), 732.5 (LFF)",
     "Weight kg": "16-33 (SFF), 18-37 (LFF)",
-    "Drive Bays": "8SFF / 24SFF / 12LFF front variants",
+    "Drive Bays": "8SFF / 24SFF / 12LFF / 12EDSFF front variants",
     "Asset Tag": "",
     "Serial Number": "",
     "Hostname/IP": "",
@@ -40,6 +40,13 @@
       "width_mm": 482.6,
       "height_mm": 88.9,
       "prompt": "HPE ProLiant DL380 Gen11, front 12lff (19in incl. rack ears)"
+    },
+    {
+      "view": "Front 12EDSFF",
+      "svg": "DL380-Gen11_front_12edsff.svg",
+      "width_mm": 482.6,
+      "height_mm": 88.9,
+      "prompt": "HPE ProLiant DL380 Gen11, front 12EDSFF (19in incl. rack ears)"
     },
     {
       "view": "Rear",
