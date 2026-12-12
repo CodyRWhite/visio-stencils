@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432mm" height="85mm" viewBox="0 0 432 85"><title>APC SMX2000RMLV2U - Rear (2U)</title><defs><pattern id="slot" width="8" height="6" patternUnits="userSpaceOnUse"><rect width="8" height="6" fill="#1b1b1b"/><rect x="0.5" y="2" width="6" height="2" rx="1" fill="#000"/></pattern></defs>
+<rect x="0.5" y="0.5" width="431" height="84" fill="#1b1b1b" stroke="#0d0d0d" stroke-width="0.8"/>
+<rect x="4" y="4" width="248" height="77" fill="url(#slot)"/>
+<rect x="8" y="4.5" width="117" height="35" fill="#2a2a2a" stroke="#777" stroke-width="0.6"/>
+<text x="66" y="24" font-family="Arial,Helvetica,sans-serif" font-size="3.4" fill="#aaa" text-anchor="middle" font-weight="normal">SmartSlot</text>
+<circle cx="13" cy="22" r="2.2" fill="#9a9a9a" stroke="#555" stroke-width="0.4"/><line x1="11.68" y1="22" x2="14.32" y2="22" stroke="#444" stroke-width="0.5"/>
+<circle cx="120" cy="22" r="2.2" fill="#9a9a9a" stroke="#555" stroke-width="0.4"/><line x1="118.68" y1="22" x2="121.32" y2="22" stroke="#444" stroke-width="0.5"/>
+<rect x="14" y="58" width="20" height="14" fill="#2a2a2a"/>
+<rect x="17" y="60" width="14" height="9" fill="#b5b5b5" stroke="#555" stroke-width="0.3"/><rect x="19" y="62" width="10" height="5" fill="#111"/>
+<text x="24" y="76.5" font-family="Arial,Helvetica,sans-serif" font-size="2.2" fill="#ddd" text-anchor="middle" font-weight="normal">USB</text>
+<rect x="36" y="59.5" width="13" height="10.5" fill="#b5b5b5" stroke="#555" stroke-width="0.4"/><rect x="37.2" y="60.7" width="10.6" height="8.1" fill="#111"/><rect x="40.7" y="67.6" width="3.6" height="1.6" fill="#b5b5b5"/>
+<text x="42.5" y="76.5" font-family="Arial,Helvetica,sans-serif" font-size="2.2" fill="#ddd" text-anchor="middle" font-weight="normal">SERIAL</text>
+<rect x="53" y="59.5" width="16" height="10" fill="#2e8b3e" stroke="#124" stroke-width="0.3"/>
+<rect x="54.8" y="61.5" width="2.4" height="4" fill="#0e3b17"/>
+<rect x="58.5" y="61.5" width="2.4" height="4" fill="#0e3b17"/>
+<rect x="62.199999999999996" y="61.5" width="2.4" height="4" fill="#0e3b17"/>
+<rect x="65.9" y="61.5" width="2.4" height="4" fill="#0e3b17"/>
+<text x="61" y="76.5" font-family="Arial,Helvetica,sans-serif" font-size="2.2" fill="#ddd" text-anchor="middle" font-weight="normal">EPO</text>
+<rect x="73" y="58" width="42" height="18" rx="1" fill="#101010" stroke="#777" stroke-width="0.5"/>
+<rect x="78" y="62" width="32" height="10" rx="1" fill="#1c1c1c" stroke="#666" stroke-width="0.4"/>
+<rect x="81" y="64" width="7" height="6" fill="#303030"/>
+<rect x="91" y="64" width="7" height="6" fill="#303030"/>
+<rect x="101" y="64" width="7" height="6" fill="#303030"/>
+<text x="94" y="56" font-family="Arial,Helvetica,sans-serif" font-size="2.4" fill="#ddd" text-anchor="middle" font-weight="normal">120VDC  SEE MANUAL</text>
+<text x="135" y="66" font-family="Arial,Helvetica,sans-serif" font-size="1.7" fill="#aaa" text-anchor="start" font-weight="normal">FOR BATTERY REPLACEMENT</text>
+<text x="135" y="68.5" font-family="Arial,Helvetica,sans-serif" font-size="1.7" fill="#aaa" text-anchor="start" font-weight="normal">REMOVE FRONT BEZEL</text>
+<text x="135" y="79" font-family="Arial,Helvetica,sans-serif" font-size="1.8" fill="#bbb" text-anchor="start" font-weight="normal">CAUTION  SEE TOP LABEL FOR SAFETY AND POWER RATING INFORMATION</text>
+<path d="M158,4 h66 v46 h-66 z" fill="#c9cbcd" stroke="#777" stroke-width="0.5"/>
+<path d="M158,4 h12 v8 h-12 z M212,4 h12 v8 h-12 z" fill="#1b1b1b"/>
+<circle cx="166" cy="8" r="1.6" fill="#9a9a9a" stroke="#555" stroke-width="0.4"/><line x1="165.04" y1="8" x2="166.96" y2="8" stroke="#444" stroke-width="0.5"/>
+<circle cx="216" cy="8" r="1.6" fill="#9a9a9a" stroke="#555" stroke-width="0.4"/><line x1="215.04" y1="8" x2="216.96" y2="8" stroke="#444" stroke-width="0.5"/>
+<circle cx="166" cy="46" r="1.6" fill="#9a9a9a" stroke="#555" stroke-width="0.4"/><line x1="165.04" y1="46" x2="166.96" y2="46" stroke="#444" stroke-width="0.5"/>
+<circle cx="216" cy="46" r="1.6" fill="#9a9a9a" stroke="#555" stroke-width="0.4"/><line x1="215.04" y1="46" x2="216.96" y2="46" stroke="#444" stroke-width="0.5"/>
+<path d="M191,24 C191,55 200,70 225,85" stroke="#111" stroke-width="10" fill="none"/>
+<circle cx="191" cy="24" r="8.5" fill="#111" stroke="#333" stroke-width="0.6"/>
+<text x="191" y="48.5" font-family="Arial,Helvetica,sans-serif" font-size="1.8" fill="#333" text-anchor="middle" font-weight="normal">AC IN  NEMA 5-20P</text>
+<rect x="259" y="3" width="168" height="79" rx="1.5" fill="#c9cbcd" stroke="#777" stroke-width="0.6"/>
+<circle cx="263" cy="7" r="1.8" fill="#9a9a9a" stroke="#555" stroke-width="0.4"/><line x1="261.92" y1="7" x2="264.08" y2="7" stroke="#444" stroke-width="0.5"/>
+<circle cx="263" cy="78" r="1.8" fill="#9a9a9a" stroke="#555" stroke-width="0.4"/><line x1="261.92" y1="78" x2="264.08" y2="78" stroke="#444" stroke-width="0.5"/>
+<circle cx="320" cy="7" r="1.8" fill="#9a9a9a" stroke="#555" stroke-width="0.4"/><line x1="318.92" y1="7" x2="321.08" y2="7" stroke="#444" stroke-width="0.5"/>
+<circle cx="320" cy="78" r="1.8" fill="#9a9a9a" stroke="#555" stroke-width="0.4"/><line x1="318.92" y1="78" x2="321.08" y2="78" stroke="#444" stroke-width="0.5"/>
+<circle cx="423" cy="7" r="1.8" fill="#9a9a9a" stroke="#555" stroke-width="0.4"/><line x1="421.92" y1="7" x2="424.08" y2="7" stroke="#444" stroke-width="0.5"/>
+<circle cx="423" cy="78" r="1.8" fill="#9a9a9a" stroke="#555" stroke-width="0.4"/><line x1="421.92" y1="78" x2="424.08" y2="78" stroke="#444" stroke-width="0.5"/>
+<circle cx="286" cy="41" r="17.5" fill="#1a1a1a" stroke="#666" stroke-width="0.5"/>
+<circle cx="286" cy="41" r="14" fill="#0c0c0c" stroke="#555" stroke-width="0.4"/>
+<circle cx="286" cy="41" r="9" fill="none" stroke="#777" stroke-width="0.4"/>
+<path d="M286.63,49.98 A9,9 0 0 1 282.34,49.22" stroke="#aaa" stroke-width="1.6" fill="none"/>
+<path d="M277.91,37.05 A9,9 0 0 1 280.71,33.72" stroke="#aaa" stroke-width="1.6" fill="none"/>
+<path d="M293.46,35.97 A9,9 0 0 1 294.95,40.06" stroke="#aaa" stroke-width="1.6" fill="none"/>
+<text transform="translate(266.5,45) rotate(-90)" font-family="Arial,Helvetica,sans-serif" font-size="2.2" fill="#222" font-weight="bold" text-anchor="middle">GROUP 3</text>
+<circle cx="318" cy="25" r="3.6" fill="#222" stroke="#666" stroke-width="0.4"/><circle cx="318" cy="25" r="2" fill="#444"/>
+<text x="318" y="32.5" font-family="Arial,Helvetica,sans-serif" font-size="1.5" fill="#333" text-anchor="middle" font-weight="normal">OVERLOAD</text>
+<text x="318" y="34.5" font-family="Arial,Helvetica,sans-serif" font-size="1.5" fill="#333" text-anchor="middle" font-weight="normal">PROTECTOR</text>
+<rect x="328" y="10" width="91" height="31.0" fill="#101010" stroke="#555" stroke-width="0.4"/>
+<rect x="328" y="44.0" width="91" height="31.0" fill="#101010" stroke="#555" stroke-width="0.4"/>
+<text transform="translate(331.4,22) rotate(-90)" font-family="Arial,Helvetica,sans-serif" font-size="2.0" fill="#eee" font-weight="bold" text-anchor="middle">GROUP 1</text>
+<text transform="translate(331.4,56.0) rotate(-90)" font-family="Arial,Helvetica,sans-serif" font-size="2.0" fill="#eee" font-weight="bold" text-anchor="middle">GROUP 2</text>
+<rect x="337" y="14" width="24" height="28" rx="1.5" fill="#0c0c0c" stroke="#555" stroke-width="0.4"/><rect x="343.6" y="21.84" width="1.5" height="5.6" fill="#9a9a9a"/><rect x="352.9" y="21.84" width="1.5" height="5.6" fill="#9a9a9a"/><path d="M347.2,38 v-2.4 a1.8,1.8 0 0 1 3.6,0 v2.4 z" fill="#9a9a9a"/>
+<rect x="337" y="48.0" width="24" height="28" rx="1.5" fill="#0c0c0c" stroke="#555" stroke-width="0.4"/><rect x="343.6" y="55.84" width="1.5" height="5.6" fill="#9a9a9a"/><rect x="352.9" y="55.84" width="1.5" height="5.6" fill="#9a9a9a"/><rect x="350.6" y="57.84" width="2.4" height="1.5" fill="#9a9a9a"/><path d="M347.2,72.0 v-2.4 a1.8,1.8 0 0 1 3.6,0 v2.4 z" fill="#9a9a9a"/>
+<rect x="366" y="14" width="24" height="28" rx="1.5" fill="#0c0c0c" stroke="#555" stroke-width="0.4"/><rect x="372.6" y="21.84" width="1.5" height="5.6" fill="#9a9a9a"/><rect x="381.9" y="21.84" width="1.5" height="5.6" fill="#9a9a9a"/><path d="M376.2,38 v-2.4 a1.8,1.8 0 0 1 3.6,0 v2.4 z" fill="#9a9a9a"/>
+<rect x="366" y="48.0" width="24" height="28" rx="1.5" fill="#0c0c0c" stroke="#555" stroke-width="0.4"/><rect x="372.6" y="55.84" width="1.5" height="5.6" fill="#9a9a9a"/><rect x="381.9" y="55.84" width="1.5" height="5.6" fill="#9a9a9a"/><rect x="379.6" y="57.84" width="2.4" height="1.5" fill="#9a9a9a"/><path d="M376.2,72.0 v-2.4 a1.8,1.8 0 0 1 3.6,0 v2.4 z" fill="#9a9a9a"/>
+<rect x="395" y="14" width="24" height="28" rx="1.5" fill="#0c0c0c" stroke="#555" stroke-width="0.4"/><rect x="401.6" y="21.84" width="1.5" height="5.6" fill="#9a9a9a"/><rect x="410.9" y="21.84" width="1.5" height="5.6" fill="#9a9a9a"/><path d="M405.2,38 v-2.4 a1.8,1.8 0 0 1 3.6,0 v2.4 z" fill="#9a9a9a"/>
+<rect x="395" y="48.0" width="24" height="28" rx="1.5" fill="#0c0c0c" stroke="#555" stroke-width="0.4"/><rect x="401.6" y="55.84" width="1.5" height="5.6" fill="#9a9a9a"/><rect x="410.9" y="55.84" width="1.5" height="5.6" fill="#9a9a9a"/><rect x="408.6" y="57.84" width="2.4" height="1.5" fill="#9a9a9a"/><path d="M405.2,72.0 v-2.4 a1.8,1.8 0 0 1 3.6,0 v2.4 z" fill="#9a9a9a"/>
+<text x="424" y="48" font-family="Arial,Helvetica,sans-serif" font-size="1.6" fill="#333" text-anchor="middle" font-weight="normal">OUTPUT</text>
+<circle cx="428" cy="42" r="2.2" fill="#9a9a9a" stroke="#555" stroke-width="0.4"/>
+</svg>
