@@ -1,0 +1,42 @@
+{
+  "vendor": "Avocent",
+  "model": "MPU2032",
+  "category": "KVM",
+  "description": "Avocent MergePoint Unity MPU2032 KVM over IP switch, 32 target ports, 1U",
+  "rack_units": 1,
+  "status": "needs-review",
+  "props": {
+    "Manufacturer": "Vertiv (Avocent)",
+    "Model": "MPU2032",
+    "Category": "KVM",
+    "Description": "MergePoint Unity KVM over IP switch, 32 target ports, dual power, 1U",
+    "Rack Units": "1U",
+    "Target Ports": "32 (RJ45, IQ/DSAVIQ modules)",
+    "Network": "2x 10/100/1000 RJ45 (LAN 1/2)",
+    "Local Port": "VGA + USB (4 rear + 1 front)",
+    "Other Ports": "MODEM, SETUP, PDU 1, PDU 2 (RJ45)",
+    "Power": "Dual 100-240 VAC, 17 W typical, 40 W max",
+    "Dimensions HxWxD mm": "44 x 432 x 340",
+    "Weight kg": "",
+    "Asset Tag": "",
+    "Serial Number": "",
+    "Hostname/IP": "",
+    "Rack Location": ""
+  },
+  "views": [
+    {
+      "view": "Front",
+      "svg": "MPU2032_front.svg",
+      "width_mm": 482.6,
+      "height_mm": 44.45,
+      "prompt": "Avocent MergePoint Unity MPU2032, front (19in incl. rack ears)"
+    },
+    {
+      "view": "Rear",
+      "svg": "MPU2032_rear.svg",
+      "width_mm": 432,
+      "height_mm": 43.7,
+      "prompt": "Avocent MergePoint Unity MPU2032, rear (32 target ports)"
+    }
+  ]
+}
