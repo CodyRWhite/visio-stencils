@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260mm" height="260mm" viewBox="0 0 260 260"><title>MR57 - Top (face seen from below)</title><defs></defs>
+<path d="M52.0,0 H208.0 C236.7196,0 260,23.2804 260,52.0 V208.0 C260,236.7196 236.7196,260 208.0,260 H52.0 C23.2804,260 0,236.7196 0,208.0 V52.0 C0,23.2804 23.2804,0 52.0,0 Z" fill="#f1f2f3" stroke="#8b8f94" stroke-width="0.6"/>
+<path d="M36.400000000000006,44.2 Q40.300000000000004,130.0 36.400000000000006,215.79999999999998" fill="none" stroke="#b9bcc0" stroke-width="0.5"/>
+<path d="M223.6,44.2 Q219.7,130.0 223.6,215.79999999999998" fill="none" stroke="#b9bcc0" stroke-width="0.5"/>
+<text x="130.0" y="130.0" font-family="Arial,Helvetica,sans-serif" font-size="19.5" fill="#6b6f74" text-anchor="middle" font-weight="bold">CISCO</text>
+<rect x="129.5" y="211.0" width="1.0" height="4.4" rx="0.5" fill="#43b02a"/>
+</svg>

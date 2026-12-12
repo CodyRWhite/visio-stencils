@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="306mm" height="128.4mm" viewBox="0 0 306 128.4"><title>Cisco Meraki MR46 - Ports (back panel)</title><defs></defs>
+<path d="M3.0,4.494000000000001 Q153.0,-4.494000000000001 303.0,4.494000000000001 Q306,4.494000000000001 306,7.494000000000001 V120.906 Q306,123.906 303.0,123.906 Q153.0,132.894 3.0,123.906 Q0,123.906 0,120.906 V7.494000000000001 Q0,4.494000000000001 3.0,4.494000000000001 Z" fill="#f1f2f3" stroke="#8b8f94" stroke-width="0.6"/>
+<line x1="73.44" y1="2.6964" x2="73.44" y2="125.70360000000001" stroke="#b9bcc0" stroke-width="0.4"/>
+<line x1="232.56" y1="2.6964" x2="232.56" y2="125.70360000000001" stroke="#b9bcc0" stroke-width="0.4"/>
+<rect x="94.42" y="34.352000000000004" width="7.0" height="3.2" rx="0.8" fill="#e2e4e6" stroke="#8b8f94" stroke-width="0.4"/><rect x="95.42" y="35.152" width="5.0" height="1.6" fill="#cfd2d5"/>
+<rect x="94.42" y="90.84800000000001" width="7.0" height="3.2" rx="0.8" fill="#e2e4e6" stroke="#8b8f94" stroke-width="0.4"/><rect x="95.42" y="91.64800000000001" width="5.0" height="1.6" fill="#cfd2d5"/>
+<rect x="204.58" y="34.352000000000004" width="7.0" height="3.2" rx="0.8" fill="#e2e4e6" stroke="#8b8f94" stroke-width="0.4"/><rect x="205.58" y="35.152" width="5.0" height="1.6" fill="#cfd2d5"/>
+<rect x="204.58" y="90.84800000000001" width="7.0" height="3.2" rx="0.8" fill="#e2e4e6" stroke="#8b8f94" stroke-width="0.4"/><rect x="205.58" y="91.64800000000001" width="5.0" height="1.6" fill="#cfd2d5"/>
+<rect x="145.5" y="15.134000000000004" width="15" height="4.4" rx="1" fill="#e2e4e6" stroke="#8b8f94" stroke-width="0.4"/>
+<rect x="145.5" y="108.866" width="15" height="4.4" rx="1" fill="#e2e4e6" stroke="#8b8f94" stroke-width="0.4"/>
+<rect x="243.27" y="25.680000000000003" width="52.02" height="73.83" rx="3" fill="#d5d8db" stroke="#8b8f94" stroke-width="0.5"/>
+<circle cx="269.28000000000003" cy="55.286500000000004" r="3.4" fill="#9a9da1" stroke="#555" stroke-width="0.4"/><circle cx="269.28000000000003" cy="55.286500000000004" r="2.3120000000000003" fill="#1d1f21"/><circle cx="269.28000000000003" cy="55.286500000000004" r="0.68" fill="#8a8d90"/>
+<rect x="262.28000000000003" y="61.786500000000004" width="14.0" height="11.0" rx="0.6" fill="#b9bcc0" stroke="#555" stroke-width="0.4"/><rect x="263.28000000000003" y="62.786500000000004" width="12.0" height="9.0" fill="#1d1f21"/><rect x="267.08000000000004" y="70.18650000000001" width="4.4" height="1.6" fill="#b9bcc0"/><rect x="264.48" y="63.1865" width="0.7" height="3.3" fill="#d9b44a"/><rect x="265.73" y="63.1865" width="0.7" height="3.3" fill="#d9b44a"/><rect x="266.98" y="63.1865" width="0.7" height="3.3" fill="#d9b44a"/><rect x="268.23" y="63.1865" width="0.7" height="3.3" fill="#d9b44a"/><rect x="269.48" y="63.1865" width="0.7" height="3.3" fill="#d9b44a"/><rect x="270.73" y="63.1865" width="0.7" height="3.3" fill="#d9b44a"/><rect x="271.98" y="63.1865" width="0.7" height="3.3" fill="#d9b44a"/><rect x="273.23" y="63.1865" width="0.7" height="3.3" fill="#d9b44a"/>
+<circle cx="269.28000000000003" cy="77.2865" r="1.4" fill="#e2e4e6" stroke="#8b8f94" stroke-width="0.3"/><circle cx="269.28000000000003" cy="77.2865" r="0.9" fill="#1d1f21"/>
+<text x="269.28000000000003" y="97.11" font-family="Arial,Helvetica,sans-serif" font-size="2.2" fill="#6b6f74" text-anchor="middle" font-weight="normal">Eth0, PoE</text>
+<text x="269.28000000000003" y="49.286500000000004" font-family="Arial,Helvetica,sans-serif" font-size="2.0" fill="#6b6f74" text-anchor="middle" font-weight="normal">12V DC</text>
+<rect x="1.7000000000000002" y="60.7" width="3.0" height="7.0" rx="1.5" fill="#1d1f21" stroke="#8b8f94" stroke-width="0.4"/>
+</svg>

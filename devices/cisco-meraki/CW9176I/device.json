@@ -1,0 +1,38 @@
+{
+  "vendor": "Cisco Meraki",
+  "model": "CW9176I",
+  "category": "Wireless",
+  "description": "Cisco Wireless Wi-Fi 7 tri-radio access point (Meraki-managed), omni antennas",
+  "rack_units": 0,
+  "status": "needs-review",
+  "props": {
+    "Manufacturer": "Cisco (Meraki-managed)",
+    "Model": "CW9176I",
+    "Category": "Wireless",
+    "Description": "Cisco Wireless Wi-Fi 7 tri-radio access point (Meraki-managed), omni antennas",
+    "Rack Units": "0",
+    "Ports": "1x 10G mGig RJ45 Eth1 (PoE), RJ45 console, GPS port, USB 2.0, mode button, Kensington",
+    "Dimensions HxWxD mm": "51 x 240 x 240",
+    "Weight kg": "1.56",
+    "Asset Tag": "",
+    "Serial Number": "",
+    "Hostname/IP": "",
+    "Rack Location": ""
+  },
+  "views": [
+    {
+      "view": "Top",
+      "svg": "CW9176I_top.svg",
+      "width_mm": 240,
+      "height_mm": 240,
+      "prompt": "Cisco CW9176I - Top (face seen from below when ceiling mounted)"
+    },
+    {
+      "view": "Ports",
+      "svg": "CW9176I_ports.svg",
+      "width_mm": 240,
+      "height_mm": 51,
+      "prompt": "Cisco CW9176I - Ports (edge view)"
+    }
+  ]
+}

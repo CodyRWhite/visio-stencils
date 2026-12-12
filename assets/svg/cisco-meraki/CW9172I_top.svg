@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200mm" height="200mm" viewBox="0 0 200 200"><title>CW9172I - Top (face seen from below)</title><defs></defs>
+<path d="M32.0,0 H168.0 C185.6736,0 200,14.3264 200,32.0 V168.0 C200,185.6736 185.6736,200 168.0,200 H32.0 C14.3264,200 0,185.6736 0,168.0 V32.0 C0,14.3264 14.3264,0 32.0,0 Z" fill="#f1f2f3" stroke="#8b8f94" stroke-width="0.6"/>
+<circle cx="100.0" cy="100.0" r="80.0" fill="none" stroke="#b9bcc0" stroke-width="0.5"/>
+<text x="100.0" y="100.0" font-family="Arial,Helvetica,sans-serif" font-size="15.0" fill="#6b6f74" text-anchor="middle" font-weight="bold">CISCO</text>
+<rect x="99.5" y="143.8" width="1.0" height="4.4" rx="0.5" fill="#43b02a"/>
+</svg>
