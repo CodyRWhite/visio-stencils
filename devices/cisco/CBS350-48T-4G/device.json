@@ -1,0 +1,39 @@
+{
+  "vendor": "Cisco",
+  "model": "CBS350-48T-4G",
+  "category": "Switch",
+  "description": "Cisco Business 350, 48x GE + 4x 1G SFP, 1RU",
+  "rack_units": 1,
+  "status": "needs-review",
+  "props": {
+    "Manufacturer": "Cisco Systems",
+    "Model": "CBS350-48T-4G",
+    "Category": "Switch",
+    "Description": "Cisco Business 350, 48x GE + 4x 1G SFP, 1RU",
+    "Rack Units": "1U",
+    "Ports": "48x 10/100/1000 RJ45, 4x SFP, console RJ45 (rear), mini-USB console, USB-A",
+    "Power": "Internal 100-240V AC",
+    "Dimensions HxWxD mm": "44 x 445 x 288",
+    "Weight kg": "3.95",
+    "Asset Tag": "",
+    "Serial Number": "",
+    "Hostname/IP": "",
+    "Rack Location": ""
+  },
+  "views": [
+    {
+      "view": "Front",
+      "svg": "CBS350-48T-4G_front.svg",
+      "width_mm": 482.6,
+      "height_mm": 44.45,
+      "prompt": "Cisco CBS350-48T-4G front (19in incl. ears)"
+    },
+    {
+      "view": "Rear",
+      "svg": "CBS350-48T-4G_rear.svg",
+      "width_mm": 445,
+      "height_mm": 44,
+      "prompt": "Cisco CBS350-48T-4G rear"
+    }
+  ]
+}

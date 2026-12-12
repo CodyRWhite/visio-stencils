@@ -1,0 +1,39 @@
+{
+  "vendor": "Cisco",
+  "model": "CBS350-8T-E-2G",
+  "category": "Switch",
+  "description": "Cisco Business 350, 8x GE + 2 combo GE/SFP, desktop, external PSU",
+  "rack_units": 0,
+  "status": "needs-review",
+  "props": {
+    "Manufacturer": "Cisco Systems",
+    "Model": "CBS350-8T-E-2G",
+    "Category": "Switch",
+    "Description": "Cisco Business 350, 8x GE + 2 combo GE/SFP, desktop, external PSU",
+    "Rack Units": "Desktop",
+    "Ports": "8x 10/100/1000 RJ45, 2x combo RJ45/SFP, console RJ45 (rear), mini-USB console, USB-A",
+    "Power": "External adapter 100-240V",
+    "Dimensions HxWxD mm": "44 x 268 x 185",
+    "Weight kg": "1.39",
+    "Asset Tag": "",
+    "Serial Number": "",
+    "Hostname/IP": "",
+    "Rack Location": ""
+  },
+  "views": [
+    {
+      "view": "Front",
+      "svg": "CBS350-8T-E-2G_front.svg",
+      "width_mm": 268,
+      "height_mm": 44,
+      "prompt": "Cisco CBS350-8T-E-2G front (desktop)"
+    },
+    {
+      "view": "Rear",
+      "svg": "CBS350-8T-E-2G_rear.svg",
+      "width_mm": 268,
+      "height_mm": 44,
+      "prompt": "Cisco CBS350-8T-E-2G rear (desktop)"
+    }
+  ]
+}
