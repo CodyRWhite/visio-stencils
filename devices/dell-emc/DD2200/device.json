@@ -1,0 +1,30 @@
+{
+  "vendor": "Dell EMC",
+  "model": "DD2200",
+  "category": "Backup",
+  "description": "Data Domain DD2200 deduplication appliance, 2U, 12x 3.5in SAS bays",
+  "rack_units": 2,
+  "status": "needs-review",
+  "props": {
+    "Manufacturer": "Dell EMC (EMC Data Domain)",
+    "Model": "DD2200",
+    "Category": "Backup",
+    "Description": "Data Domain DD2200, 2U, 12x 3.5in SAS drive bays (7 or 12 populated)",
+    "Rack Units": "2U",
+    "Drive Bays": "12x 3.5in SAS (hot-swap)",
+    "Ports": "4x 1GbE onboard, 1x service/mgmt RJ45, USB, serial; 5 I/O slots (FC/Ethernet/SAS)",
+    "Power": "2x PSU, 100-120/200-240 VAC",
+    "Dimensions HxWxD mm": "89 x 483 x 749",
+    "Weight kg": "29.5 (7 HDD) / 33.1 (12 HDD)",
+    "Asset Tag": "",
+    "Serial Number": "",
+    "Hostname/IP": "",
+    "Rack Location": ""
+  },
+  "views": [
+    {"view": "Front", "svg": "DD2200_front.svg", "width_mm": 482.6, "height_mm": 88.9,
+     "prompt": "Data Domain DD2200 2U, front with bezel on (19in incl. ears)"},
+    {"view": "Rear", "svg": "DD2200_rear.svg", "width_mm": 444.5, "height_mm": 88.9,
+     "prompt": "Data Domain DD2200 2U, rear"}
+  ]
+}

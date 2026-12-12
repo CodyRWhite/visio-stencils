@@ -1,0 +1,32 @@
+{
+  "vendor": "Dell EMC",
+  "model": "DD3300",
+  "category": "Backup",
+  "description": "Data Domain DD3300, 2U, PowerEdge R740xd-based, 12x 3.5in bays",
+  "rack_units": 2,
+  "status": "needs-review",
+  "props": {
+    "Manufacturer": "Dell EMC",
+    "Model": "DD3300",
+    "Category": "Backup",
+    "Description": "Data Domain DD3300, 2U, 12x 3.5in front bays, rear SSD",
+    "Rack Units": "2U",
+    "Drive Bays": "12x 3.5in front, rear SSD bay(s)",
+    "Ports": "4x 10GbE RJ45 (ethMa-d), iDRAC9, serial, optional 2x10GbE and 4x16G FC",
+    "Power": "1-2x 1100 W PSU",
+    "Dimensions HxWxD mm": "86.8 x 434.1 x 715.5",
+    "Weight kg": "33.1",
+    "Asset Tag": "",
+    "Serial Number": "",
+    "Hostname/IP": "",
+    "Rack Location": ""
+  },
+  "views": [
+    {"view": "Front", "svg": "DD3300_front.svg", "width_mm": 482.6, "height_mm": 88.9,
+     "prompt": "Data Domain DD3300 2U, front with bezel on (19in incl. ears)"},
+    {"view": "Front no bezel", "svg": "DD3300_front_nobezel.svg", "width_mm": 482.6, "height_mm": 88.9,
+     "prompt": "Data Domain DD3300 2U, front with bezel removed (12x 3.5in bays)"},
+    {"view": "Rear", "svg": "DD3300_rear.svg", "width_mm": 434.1, "height_mm": 86.9,
+     "prompt": "Data Domain DD3300 2U, rear"}
+  ]
+}
