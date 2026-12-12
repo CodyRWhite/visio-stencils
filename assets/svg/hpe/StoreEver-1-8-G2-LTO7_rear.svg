@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440mm" height="43.2mm" viewBox="0 0 440 43.2"><title>HPE StoreEver 1/8 G2 Tape Autoloader - Rear (1U)</title><defs></defs>
+<rect x="0.3" y="0.3" width="439.4" height="42.6" fill="#2b2d2f" stroke="#0d0d0d" stroke-width="0.6"/>
+<rect x="6" y="8" width="26" height="19" rx="1" fill="#111" stroke="#555" stroke-width="0.4"/>
+<path d="M9,10 h20 v9 l-3,6 h-14 l-3,-6 z" fill="#000" stroke="#444" stroke-width="0.3"/>
+<text x="19" y="33" font-family="Arial,Helvetica,sans-serif" font-size="1.8" fill="#ccc" text-anchor="middle" font-weight="normal">100-240V~ 50/60Hz</text>
+<rect x="44" y="6.0" width="70" height="2.6" rx="1.2" fill="#080808"/>
+<rect x="44" y="11.6" width="70" height="2.6" rx="1.2" fill="#080808"/>
+<rect x="44" y="17.2" width="70" height="2.6" rx="1.2" fill="#080808"/>
+<rect x="44" y="22.799999999999997" width="70" height="2.6" rx="1.2" fill="#080808"/>
+<rect x="44" y="28.4" width="70" height="2.6" rx="1.2" fill="#080808"/>
+<rect x="44" y="34.0" width="70" height="2.6" rx="1.2" fill="#080808"/>
+<rect x="150" y="1.5" width="152" height="40.2" fill="#c4c6c8" stroke="#666" stroke-width="0.5"/>
+<rect x="156" y="8" width="13" height="11" fill="#b5b5b5" stroke="#555" stroke-width="0.4"/><rect x="157.2" y="9.2" width="10.6" height="8.6" fill="#111"/><rect x="160.7" y="16.6" width="3.6" height="1.6" fill="#b5b5b5"/>
+<text x="162.5" y="24" font-family="Arial,Helvetica,sans-serif" font-size="1.9" fill="#222" text-anchor="middle" font-weight="normal">ETH</text>
+<circle cx="162.5" cy="29" r="0.9" fill="#3c3"/>
+<rect x="176" y="9" width="22" height="9" fill="#1a1a1a" stroke="#666" stroke-width="0.4"/><rect x="178" y="11" width="18" height="5" fill="#000"/>
+<text x="187" y="24" font-family="Arial,Helvetica,sans-serif" font-size="1.9" fill="#222" text-anchor="middle" font-weight="normal">SAS A</text>
+<rect x="202" y="9" width="22" height="9" fill="#1a1a1a" stroke="#666" stroke-width="0.4"/><rect x="204" y="11" width="18" height="5" fill="#000"/>
+<text x="213" y="24" font-family="Arial,Helvetica,sans-serif" font-size="1.9" fill="#222" text-anchor="middle" font-weight="normal">SAS B</text>
+<circle cx="230" cy="30" r="0.9" fill="#3c3"/>
+<text x="230" y="34" font-family="Arial,Helvetica,sans-serif" font-size="1.7" fill="#222" text-anchor="middle" font-weight="normal">PWR</text>
+<circle cx="276" cy="21.6" r="18" fill="#111" stroke="#555" stroke-width="0.5"/><circle cx="276" cy="21.6" r="15" fill="#000"/>
+<line x1="276" y1="21.6" x2="290.00" y2="21.60" stroke="#333" stroke-width="1.2"/>
+<line x1="276" y1="21.6" x2="285.90" y2="31.50" stroke="#333" stroke-width="1.2"/>
+<line x1="276" y1="21.6" x2="276.00" y2="35.60" stroke="#333" stroke-width="1.2"/>
+<line x1="276" y1="21.6" x2="266.10" y2="31.50" stroke="#333" stroke-width="1.2"/>
+<line x1="276" y1="21.6" x2="262.00" y2="21.60" stroke="#333" stroke-width="1.2"/>
+<line x1="276" y1="21.6" x2="266.10" y2="11.70" stroke="#333" stroke-width="1.2"/>
+<line x1="276" y1="21.6" x2="276.00" y2="7.60" stroke="#333" stroke-width="1.2"/>
+<line x1="276" y1="21.6" x2="285.90" y2="11.70" stroke="#333" stroke-width="1.2"/>
+<circle cx="276" cy="21.6" r="4" fill="#222" stroke="#444" stroke-width="0.4"/>
+<rect x="306" y="1.5" width="132" height="40.2" fill="#c4c6c8" stroke="#666" stroke-width="0.5"/>
+<rect x="318" y="10" width="14" height="12" fill="#b5b5b5" stroke="#555" stroke-width="0.4"/><rect x="319.2" y="11.2" width="11.6" height="9.6" fill="#111"/><rect x="323.2" y="19.6" width="3.6" height="1.6" fill="#b5b5b5"/><rect x="319.4" y="11.4" width="1.6" height="1" fill="#3c3"/><rect x="329" y="11.4" width="1.6" height="1" fill="#fc3"/>
+<text x="325" y="27" font-family="Arial,Helvetica,sans-serif" font-size="1.8" fill="#222" text-anchor="middle" font-weight="normal">ETHERNET</text>
+<rect x="340" y="10" width="14" height="12" fill="#b5b5b5" stroke="#555" stroke-width="0.4"/><rect x="341.2" y="11.2" width="11.6" height="9.6" fill="#111"/><rect x="345.2" y="19.6" width="3.6" height="1.6" fill="#b5b5b5"/>
+<text x="347" y="27" font-family="Arial,Helvetica,sans-serif" font-size="1.8" fill="#222" text-anchor="middle" font-weight="normal">SERIAL</text>
+<circle cx="367" cy="32" r="1.1" fill="#3c3"/>
+<text x="367" y="37" font-family="Arial,Helvetica,sans-serif" font-size="1.6" fill="#222" text-anchor="middle" font-weight="normal">HEALTH</text>
+<rect x="383" y="12" width="16" height="7" fill="#c0c0c0" stroke="#555" stroke-width="0.3"/><rect x="385" y="14.2" width="12" height="2.6" fill="#111"/>
+<text x="391" y="25" font-family="Arial,Helvetica,sans-serif" font-size="1.8" fill="#222" text-anchor="middle" font-weight="normal">USB</text>
+</svg>
