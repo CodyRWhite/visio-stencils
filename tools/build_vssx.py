@@ -14,6 +14,20 @@ Each master is a foreign (PNG) shape rendered from the SVG at high DPI, sized to
 dimensions, with Shape Data (Property section) from "props". Requires rsvg-convert + Pillow.
 """
 import json, os, subprocess, sys, tempfile, uuid, zipfile, io, base64
+
+_FIXED = (2026, 1, 1, 0, 0, 0)
+
+
+class StableZip(zipfile.ZipFile):
+    """ZipFile with fixed timestamps so identical content gives identical bytes."""
+    def writestr(self, name, data, *a, **k):
+        if isinstance(name, str):
+            name = zipfile.ZipInfo(name, _FIXED); name.compress_type = zipfile.ZIP_DEFLATED
+        return super().writestr(name, data, *a, **k)
+
+    def write(self, filename, arcname=None, *a, **k):
+        with open(filename, "rb") as f:
+            return self.writestr(arcname or os.path.basename(filename), f.read())
 from xml.sax.saxutils import escape as esc
 from PIL import Image
 
@@ -22,7 +36,10 @@ NS = 'xmlns="http://schemas.microsoft.com/office/visio/2012/main" ' \
 HDR = '<?xml version="1.0" encoding="utf-8" standalone="yes"?>\n'
 DPI = 300
 
-def guid(): return "{" + str(uuid.uuid4()).upper() + "}"
+def guid(seed=None):
+    """Deterministic GUID from a seed so rebuilds are byte-stable in git."""
+    u = uuid.uuid5(uuid.NAMESPACE_URL, seed) if seed else uuid.uuid4()
+    return "{" + str(u).upper() + "}"
 
 def render(svg, w_in):
     fd, png = tempfile.mkstemp(suffix=".png"); os.close(fd)
@@ -79,7 +96,7 @@ def masters_xml(ms):
         w, h = m["width_in"], m["height_in"]
         out.append(
             f'<Master ID="{i}" NameU="{esc(m["name"])}" Name="{esc(m["name"])}" Prompt="{esc(m.get("prompt", ""))}" '
-            f'IconSize="1" AlignName="2" MatchByName="0" IconUpdate="1" UniqueID="{guid()}" BaseID="{guid()}" '
+            f'IconSize="1" AlignName="2" MatchByName="0" IconUpdate="1" UniqueID="{guid("unique:" + m["name"])}" BaseID="{guid("base:" + m["name"])}" '
             f'PatternFlags="0" Hidden="0" MasterType="2">'
             f'<PageSheet LineStyle="0" FillStyle="0" TextStyle="0">{cell("PageWidth", w, "IN")}{cell("PageHeight", h, "IN")}'
             f'{cell("ShdwOffsetX", 0.125, "IN")}{cell("ShdwOffsetY", -0.125, "IN")}{cell("PageScale", 1, "IN")}'
@@ -157,7 +174,7 @@ def build(spec_path, out):
             '</cp:coreProperties>')
     app = (HDR + '<Properties xmlns="http://schemas.openxmlformats.org/officeDocument/2006/extended-properties">'
            '<Application>Microsoft Visio</Application><Template></Template></Properties>')
-    with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
+    with StableZip(out, "w", zipfile.ZIP_DEFLATED) as z:
         z.writestr("[Content_Types].xml", "".join(ct))
         z.writestr("_rels/.rels", root_rels)
         z.writestr("docProps/core.xml", core); z.writestr("docProps/app.xml", app)
@@ -194,7 +211,7 @@ def build_sample_vsdx(spec_path, out):
              f'<PageSheet LineStyle="0" FillStyle="0" TextStyle="0">{cell("PageWidth", pw, "IN")}{cell("PageHeight", ph, "IN")}'
              f'{cell("PageScale", 1, "IN")}{cell("DrawingScale", 1, "IN")}{cell("DrawingSizeType", 0)}</PageSheet>'
              '<Rel r:id="rId1"/></Page></Pages>')
-    with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
+    with StableZip(out, "w", zipfile.ZIP_DEFLATED) as z:
         for n in src.namelist():
             d = src.read(n)
             if n == "[Content_Types].xml":
