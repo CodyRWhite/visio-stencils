@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="482.6mm" height="88.9mm" viewBox="0 0 482.6 88.9"><title>Tripp Lite SMART1500RM2U - Front (2U)</title><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b2a14"/><stop offset="1" stop-color="#14391f"/></linearGradient></defs>
+<rect x="0" y="3" width="21.80000000000001" height="82.9" fill="#1b1b1b" stroke="#0d0d0d" stroke-width="0.5"/>
+<rect x="7.400000000000006" y="9" width="7" height="6" rx="3" fill="#000"/>
+<rect x="7.400000000000006" y="74" width="7" height="6" rx="3" fill="#000"/>
+<rect x="460.8" y="3" width="21.80000000000001" height="82.9" fill="#1b1b1b" stroke="#0d0d0d" stroke-width="0.5"/>
+<rect x="468.20000000000005" y="9" width="7" height="6" rx="3" fill="#000"/>
+<rect x="468.20000000000005" y="74" width="7" height="6" rx="3" fill="#000"/>
+<rect x="21.80000000000001" y="2" width="439" height="84.9" fill="#262626" stroke="#0d0d0d" stroke-width="0.6"/>
+<rect x="27.80000000000001" y="6" width="334.0" height="76.9" fill="#111"/>
+<rect x="28.80000000000001" y="8.00" width="332.0" height="5.70" fill="#050505"/>
+<rect x="28.80000000000001" y="16.10" width="332.0" height="5.70" fill="#050505"/>
+<rect x="28.80000000000001" y="24.20" width="332.0" height="5.70" fill="#050505"/>
+<rect x="28.80000000000001" y="32.30" width="332.0" height="5.70" fill="#050505"/>
+<rect x="28.80000000000001" y="40.40" width="332.0" height="5.70" fill="#050505"/>
+<rect x="28.80000000000001" y="48.50" width="332.0" height="5.70" fill="#050505"/>
+<rect x="28.80000000000001" y="56.60" width="332.0" height="5.70" fill="#050505"/>
+<rect x="28.80000000000001" y="64.70" width="332.0" height="5.70" fill="#050505"/>
+<rect x="28.80000000000001" y="72.80" width="332.0" height="5.70" fill="#050505"/>
+<rect x="93.40" y="6" width="2.4" height="76.9" fill="#2e2e2e"/>
+<rect x="160.20" y="6" width="2.4" height="76.9" fill="#2e2e2e"/>
+<rect x="227.00" y="6" width="2.4" height="76.9" fill="#2e2e2e"/>
+<rect x="293.80" y="6" width="2.4" height="76.9" fill="#2e2e2e"/>
+<rect x="31.80000000000001" y="55.900000000000006" width="26" height="14" fill="#1c1c1c" stroke="#555" stroke-width="0.3"/>
+<text x="44.80000000000001" y="62.900000000000006" font-family="Arial,Helvetica,sans-serif" font-size="4" fill="#eee" text-anchor="middle" font-weight="bold">EATON</text>
+<text x="44.80000000000001" y="66.9" font-family="Arial,Helvetica,sans-serif" font-size="2.4" fill="#ccc" text-anchor="middle" font-weight="normal">TRIPP LITE</text>
+<rect x="369.8" y="6" width="85.0" height="76.9" rx="2" fill="#151515" stroke="#444" stroke-width="0.5"/>
+<rect x="375.8" y="12" width="73.0" height="46" rx="1.5" fill="url(#g)" stroke="#555" stroke-width="0.4"/>
+<text x="412.3" y="34" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#6ee07a" text-anchor="middle" font-weight="bold">120</text>
+<rect x="380.8" y="40" width="11.0" height="3.4" fill="#6ee07a"/>
+<rect x="393.40000000000003" y="40" width="11.0" height="3.4" fill="#6ee07a"/>
+<rect x="406.0" y="40" width="11.0" height="3.4" fill="#6ee07a"/>
+<rect x="418.6" y="40" width="11.0" height="3.4" fill="#6ee07a"/>
+<rect x="431.2" y="40" width="11.0" height="3.4" fill="#6ee07a"/>
+<text x="378.8" y="20" font-family="Arial,Helvetica,sans-serif" font-size="2" fill="#6ee07a" text-anchor="start" font-weight="normal">INPUT</text>
+<text x="445.8" y="20" font-family="Arial,Helvetica,sans-serif" font-size="2" fill="#6ee07a" text-anchor="end" font-weight="normal">OUTPUT</text>
+<text x="412.3" y="52" font-family="Arial,Helvetica,sans-serif" font-size="2.2" fill="#6ee07a" text-anchor="middle" font-weight="normal">▮ LOAD  ▮ BATT</text>
+<circle cx="381.8" cy="67" r="3.4" fill="#3c3c3c" stroke="#666" stroke-width="0.3"/>
+<text x="381.8" y="68.3" font-family="Arial,Helvetica,sans-serif" font-size="3" fill="#eee" text-anchor="middle" font-weight="normal">⏻</text>
+<circle cx="412.3" cy="67" r="3.4" fill="#3c3c3c" stroke="#666" stroke-width="0.3"/>
+<text x="412.3" y="68.3" font-family="Arial,Helvetica,sans-serif" font-size="3" fill="#eee" text-anchor="middle" font-weight="normal"></text>
+<circle cx="442.8" cy="67" r="3.4" fill="#3c3c3c" stroke="#666" stroke-width="0.3"/>
+<text x="442.8" y="68.3" font-family="Arial,Helvetica,sans-serif" font-size="3" fill="#eee" text-anchor="middle" font-weight="normal">↵</text>
+<text x="412.3" y="75.5" font-family="Arial,Helvetica,sans-serif" font-size="2" fill="#aaa" text-anchor="middle" font-weight="normal">MODE</text>
+</svg>
