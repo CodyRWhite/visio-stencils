@@ -21,3 +21,5 @@ closes after 14 days without an answer.
 
 Never commit vendor photos or vendor artwork, and don't put real serial numbers, host names or asset tags in the
 Shape Data.
+
+<!-- Trial of the template check. This line is never merged. -->
