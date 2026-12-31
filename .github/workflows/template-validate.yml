@@ -13,4 +13,4 @@ jobs:
   template:
     permissions:
       contents: read
-    uses: CodyRWhite/.github/.github/workflows/validate.yml@64e97f9cfad237be38b5ad24da13c78e1eac9a2a
+    uses: CodyRWhite/.github/.github/workflows/validate.yml@fa5654610f552a47715ff15f5c7cef29f0d0c05f

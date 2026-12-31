@@ -1,9 +1,8 @@
 # Checks that the description of a pull request is filled in. How it works: https://github.com/CodyRWhite/.github
 name: Template
 
-# pull_request_target: the check may comment on pull requests from forks. It reads the description only, never the code.
 on:
-  pull_request_target:
+  pull_request:
     types: [opened, edited, reopened, synchronize]
 
 permissions: {}
@@ -13,4 +12,4 @@ jobs:
     permissions:
       contents: read
       pull-requests: write
-    uses: CodyRWhite/.github/.github/workflows/pull-request.yml@64e97f9cfad237be38b5ad24da13c78e1eac9a2a
+    uses: CodyRWhite/.github/.github/workflows/pull-request.yml@fa5654610f552a47715ff15f5c7cef29f0d0c05f
