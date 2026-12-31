@@ -1,7 +1,53 @@
-# Visio Stencils
+<h1 align="center">Visio Stencils</h1>
 
-To-scale front/rear drawings of rack and network hardware, published as **SVG**, **PNG** and
-**Visio stencils (.vssx)**, for gear that has no usable vendor stencil online.
+<p align="center">
+  <a href="https://github.com/CodyRWhite/visio-stencils/actions/workflows/checks.yml"><img alt="Checks" src="https://github.com/CodyRWhite/visio-stencils/actions/workflows/checks.yml/badge.svg"></a>
+  <a href="LICENSE"><img alt="License" src="https://img.shields.io/github/license/CodyRWhite/visio-stencils"></a>
+  <img alt="39 devices" src="https://img.shields.io/badge/devices-39-4468BB">
+  <img alt="Visio stencils" src="https://img.shields.io/badge/format-vssx%20%7C%20svg%20%7C%20png-4468BB">
+</p>
+
+Drawing a rack and the vendor has no usable stencil for that one box? Visio Stencils has to-scale
+drawings of rack and network hardware, published as **SVG**, **PNG** and **Visio stencils
+(.vssx)**. Grab a file and drop it into your diagram.
+
+## A Quick Look
+
+| Device | Drawing |
+|---|---|
+| APC SRT3000RMXLA UPS, front | <img alt="APC SRT3000RMXLA UPS, front, drawing from this repository" src="assets/png/apc/SRT3000RMXLA_front.png" width="560"> |
+| Cisco WS-C2960X-48FPS-L switch, front | <img alt="Cisco WS-C2960X-48FPS-L switch, front, drawing from this repository" src="assets/png/cisco/WS-C2960X-48FPS-L_front.png" width="560"> |
+| HPE DL380 Gen11 server, 8 SFF front | <img alt="HPE DL380 Gen11 server, 8 SFF front, drawing from this repository" src="assets/png/hpe/DL380-Gen11_front_8sff.png" width="560"> |
+| Cisco Meraki CW9172I access point, top | <img alt="Cisco Meraki CW9172I access point, top, drawing from this repository" src="assets/png/cisco-meraki/CW9172I_top.png" width="160"> |
+
+## What's in It
+
+| Folder | What you find there |
+|---|---|
+| [assets/visio](assets/visio) | Visio stencils (`.vssx`), one per device and one per vendor |
+| [assets/svg](assets/svg), [assets/png](assets/png) | The same views as pictures |
+| [assets/samples](assets/samples) | Sample drawings with the shapes placed |
+| [devices](devices) | The source of each device, with its notes |
+| [templates](templates) | Blank rack-unit outlines |
+| [tools](tools) | The build scripts and the repository check |
+
+## Status
+
+9 of 39 devices are marked `complete` and 30 `needs-review`. The [catalog](#catalog) says which is which. The
+checks on pull requests don't rebuild the drawings or open them in Visio.
+
+## Using a Stencil
+
+1. **Pick your device** in the [catalog](#catalog) and download its `.vssx` from the Stencil column.
+   Every device for one vendor is also bundled as `<Vendor>_All.vssx` in `assets/visio/<vendor>/`.
+2. **Open it in Visio** with **More Shapes > Open Stencil** and pick the `.vssx`.
+3. **Place the shapes.** They're sized to real dimensions (rack fronts are 19" wide including ears;
+   1U = 1.75"), carry Shape Data (model, power, ports, asset tag, serial, hostname, rack location)
+   and have a connection point on each side.
+
+**Check the status before you rely on a drawing.** `needs-review` means a layout assumption still
+has to be confirmed, and the device's `NOTES.md` says which one. The notes also say what a drawing
+was checked against, and some haven't been opened in Microsoft Visio yet.
 
 ## Layout
 
@@ -25,7 +71,10 @@ Vendor folders are lowercase (`apc`, `cisco`, `hpe`, `dell-emc`, `cisco-meraki`,
 use the vendor's part number. Category (UPS, Switch, Router, Server, Storage, Backup, KVM,
 Firewall, Wireless) lives in `device.json` and drives the catalog below.
 
-## Build
+## Building
+
+You only need this to change a drawing or add a device. It takes Python 3, `rsvg-convert`
+(`librsvg2-bin`) and Pillow:
 
 ```bash
 sudo apt install librsvg2-bin && pip install pillow
@@ -33,10 +82,7 @@ python3 tools/build_all.py                 # everything
 python3 tools/build_all.py apc/SRT3000RMXLA  # one device (vendor bundle is always rebuilt)
 ```
 
-In Visio: **More Shapes > Open Stencil** and pick a `.vssx` from `assets/visio/<vendor>/`.
-Shapes are sized to real dimensions (rack fronts are 19" wide including ears; 1U = 1.75"),
-carry Shape Data (model, power, ports, asset tag, serial, hostname, rack location) and have a
-connection point on each side.
+[Adding a Device](docs/adding-a-device.md) walks you through a new one.
 
 ## Catalog
 
@@ -84,7 +130,17 @@ connection point on each side.
 | Cisco Meraki | MR57 | Wireless | 0U | Top, Ports | [Cisco-Meraki_MR57.vssx](assets/visio/cisco-meraki/Cisco-Meraki_MR57.vssx) | needs-review |
 <!-- CATALOG:END -->
 
-## Notes
+## Trademarks
 
 Drawings are original illustrations made from vendor product photos and datasheets; they are not
 vendor artwork. Product names and logos are trademarks of their owners.
+
+## Contributing and Security
+
+- **Ideas and bugs** are welcome. [CONTRIBUTING.md](CONTRIBUTING.md) says how a change gets in.
+- **Security problems** go in private: see [SECURITY.md](SECURITY.md).
+
+## License
+
+[MIT](LICENSE) for the drawings and scripts in this repository. Product names and logos belong to their owners (see
+[Trademarks](#trademarks)), and the MIT license gives you no rights to them.

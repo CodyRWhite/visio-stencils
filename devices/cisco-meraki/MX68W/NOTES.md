@@ -1,4 +1,4 @@
-# Cisco Meraki MX68W - sources and notes
+# Cisco Meraki MX68W: Sources and Notes
 
 Status: needs-review (see questions).
 
@@ -11,7 +11,7 @@ Status: needs-review (see questions).
 - Front: 284 x 27 mm plain face with status LED slot at the left (from the front-panel diagram).
 - Rear: port face with 2x WAN, 8x LAN, 2x LAN PoE+ (30 W each), DC input and reset pinhole. The view height includes the two upright 85 mm external dipole antennas (so it is 112 mm tall; the chassis is 27 mm).
 
-## Open questions
+## Open Questions
 - USB 2.0 is on the SIDE panel (not drawn; no side view requested). Per-port numbering labels not drawn.
 - Body height 27 mm taken from spec; diagram ratios suggest ~17-20 mm of vertical face plus feet.
 - Antenna length/diameter estimated from the diagram; antennas are rotatable and sold as accessory.

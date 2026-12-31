@@ -1,4 +1,4 @@
-# Cisco Meraki MX67W - sources and notes
+# Cisco Meraki MX67W: Sources and Notes
 
 Status: needs-review (see questions).
 
@@ -11,7 +11,7 @@ Status: needs-review (see questions).
 - Front: 239 x 27 mm plain face with status LED slot at the left (from the front-panel diagram).
 - Rear: port face with USB 3.0, 1x WAN, 4x LAN (LAN2 convertible to WAN), DC input and reset pinhole. The view height includes the two upright 85 mm external dipole antennas (so it is 112 mm tall; the chassis is 27 mm).
 
-## Open questions
+## Open Questions
 - Per-port numbering labels not drawn (generic WAN/LAN groups). USB 3.0 is on the rear for MX67W.
 - Body height 27 mm taken from spec; diagram ratios suggest ~17-20 mm of vertical face plus feet.
 - Antenna length/diameter estimated from the diagram; antennas are rotatable and sold as accessory.

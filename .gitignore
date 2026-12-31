@@ -5,3 +5,21 @@ __pycache__/
 .~lock.*
 ~$*
 /reference-photos/
+
+# secrets and local settings
+.env
+.env.*
+!.env.example
+*.pem
+*.pfx
+*.key
+*.local.*
+
+# local work
+.private/
+.worktrees/
+
+# languages and systems
+.venv/
+node_modules/
+.DS_Store

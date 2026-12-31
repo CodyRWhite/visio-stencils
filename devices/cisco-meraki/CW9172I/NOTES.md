@@ -1,4 +1,4 @@
-# Cisco CW9172I (Meraki-managed) - sources and notes
+# Cisco CW9172I (Meraki-managed): Sources and Notes
 
 Status: complete (port edge read from the vendor diagram; fine proportions estimated).
 

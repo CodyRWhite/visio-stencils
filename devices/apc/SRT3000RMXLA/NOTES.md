@@ -1,4 +1,4 @@
-# APC SRT3000RMXLA — sources and notes
+# APC SRT3000RMXLA: Sources and Notes
 
 Status: complete (not yet opened in Microsoft Visio; validated in LibreOffice).
 

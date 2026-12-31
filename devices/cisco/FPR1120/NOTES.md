@@ -1,8 +1,8 @@
-# Cisco Firepower 1120 (FPR1120-NGFW-K9) - sources and notes
+# Cisco Firepower 1120 (FPR1120-NGFW-K9): Sources and Notes
 
 Status: needs-review (front photo-verified; rear from install-guide line art only).
 
-## Form factor
+## Form Factor
 - 1RU, native full-width 19in chassis (436.9 mm); two rack-mount brackets + four M4 screws ship in the box (spare PID FPR1K-RM-BRKT=). No separate rack kit needed. Front drawn 482.6 mm wide with the brackets/ears attached.
 - ALL I/O is on the REAR ("I/O side"); the front panel has no connectors or LEDs (logo, hex vent, 'Firepower 1000 Series' text only).
 - Airflow I/O side to non-I/O side. Not PoE.
@@ -17,10 +17,10 @@ Status: needs-review (front photo-verified; rear from install-guide line art onl
 ## Dimensions
 - 43.7 H x 436.9 W x 268.7 D mm (1.72 x 17.2 x 10.58 in; the install guide lists the same numbers in H x D x W order). 3.63 kg.
 
-## Ports (guide callouts)
+## Ports (Guide Callouts)
 Rear, left to right: power rocker switch, C14 inlet, USB-A 3.0, USB mini-B console, mgmt RJ45 (top) over RJ45 console, 8x GE RJ45 (2 rows x 4, numbered top-to-bottom, left-to-right), 4x SFP (9-12, 2x2), 3 status LEDs, reset button, SSD LED, SSD bay (200 GB SATA).
 
-## Assumptions / open questions
+## Assumptions / Open Questions
 - Rear positions are scaled from the guide line art (about 1.74 px/mm); small items (LED row, reset, vent patches) are approximate.
 - USB-A is drawn vertical as in the line art; confirm orientation with a rear photo.
-- Exact status-LED count/labels (3 drawn) and SFP numbering order (9,10 top / 11,12 bottom assumed) are not photo-confirmed. Question for Cody: is a straight-on rear photo available to confirm?
+- Exact status-LED count/labels (3 drawn) and SFP numbering order (9,10 top / 11,12 bottom assumed) are not photo-confirmed. Open question: is a straight-on rear photo available to confirm?

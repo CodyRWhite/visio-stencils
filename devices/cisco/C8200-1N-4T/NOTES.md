@@ -1,4 +1,4 @@
-# Cisco C8200-1N-4T - sources and notes
+# Cisco C8200-1N-4T: Sources and Notes
 Status: needs-review (no photo viewed).
 
 ## Sources
@@ -7,6 +7,6 @@ Status: needs-review (no photo viewed).
 - Hardware Installation Guide for 8200: https://www.cisco.com/c/en/us/support/routers/catalyst-8200-series-edge-platforms/products-installation-guides-list.html
 
 ## Assumptions
-- Per your brief: ports and slots on the rear, front mostly blank (ears, vent slots, plain wordmark). Rear order (AC inlet/switch, PIM, NIM, USB x2, console RJ45 + mini-USB, MGMT, GE0-3) is my best reading and is not photo-confirmed. NIM and PIM drawn as blank covers.
-## Open questions
+- Ports and slots on the rear, front mostly blank (ears, vent slots, plain wordmark). Rear order (AC inlet/switch, PIM, NIM, USB x2, console RJ45 + mini-USB, MGMT, GE0-3) is a best reading and is not photo-confirmed. NIM and PIM drawn as blank covers.
+## Open Questions
 - Confirm rear left-to-right order, and whether front has LEDs. Does the PSU inlet sit on the rear left?
