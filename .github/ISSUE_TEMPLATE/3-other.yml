@@ -1,0 +1,16 @@
+name: Something else
+description: An idea, a question, or a problem with the docs or the build scripts.
+body:
+  - type: textarea
+    id: about
+    attributes:
+      label: What is it about
+      description: Name the page or script if there is one. For a script, add the command and its message.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What should be different
+    validations:
+      required: true

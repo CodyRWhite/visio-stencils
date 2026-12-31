@@ -1,0 +1,23 @@
+# Checks once a day for incomplete issues without an answer, and closes them after 14 days. How it works: https://github.com/CodyRWhite/.github
+name: Issues without an answer
+
+on:
+  schedule:
+    - cron: "23 5 * * *"
+  workflow_dispatch:
+    inputs:
+      dry-run:
+        description: Only say what would be done
+        type: boolean
+        default: true
+
+permissions: {}
+
+jobs:
+  template:
+    permissions:
+      contents: read
+      issues: write
+    uses: CodyRWhite/.github/.github/workflows/stale.yml@0000000000000000000000000000000000000000
+    with:
+      dry-run: ${{ inputs.dry-run || false }}

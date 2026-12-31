@@ -1,0 +1,35 @@
+name: Problem with a shape or file
+description: A drawing is wrong, or a stencil doesn't open or behaves oddly.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for helping! Leave out real serial numbers, host names and asset tags, also in pictures.
+  - type: input
+    id: shape
+    attributes:
+      label: Which shape or file
+      description: The model and view, or the file name, as in the catalog.
+      placeholder: APC SRT3000RMXLA, rear
+    validations:
+      required: true
+  - type: input
+    id: program
+    attributes:
+      label: Visio version
+      description: The program and version you opened it with. For an SVG or PNG, name that program.
+      placeholder: Visio Plan 2, version 2611
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong
+      description: What do you see, and what did you expect? For a message, copy its text. A picture helps.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: How do you know
+      description: "For a wrong port, size or label: a link to the datasheet, or what the real device shows."
