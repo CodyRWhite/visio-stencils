@@ -1,8 +1,40 @@
-# Visio Stencils
+<h1 align="center">Visio Stencils</h1>
+
+<p align="center">
+  <a href="https://github.com/CodyRWhite/visio-stencils/actions/workflows/checks.yml"><img alt="Checks" src="https://github.com/CodyRWhite/visio-stencils/actions/workflows/checks.yml/badge.svg"></a>
+  <a href="LICENSE"><img alt="License" src="https://img.shields.io/github/license/CodyRWhite/visio-stencils"></a>
+  <img alt="39 devices" src="https://img.shields.io/badge/devices-39-4468BB">
+  <img alt="Visio stencils" src="https://img.shields.io/badge/format-vssx%20%7C%20svg%20%7C%20png-4468BB">
+</p>
 
 Drawing a rack and the vendor has no usable stencil for that one box? Visio Stencils has to-scale
 drawings of rack and network hardware, published as **SVG**, **PNG** and **Visio stencils
 (.vssx)**. Grab a file and drop it into your diagram.
+
+## A Quick Look
+
+| Device | Drawing |
+|---|---|
+| APC SRT3000RMXLA UPS, front | <img alt="APC SRT3000RMXLA UPS, front, drawing from this repository" src="assets/png/apc/SRT3000RMXLA_front.png" width="560"> |
+| Cisco WS-C2960X-48FPS-L switch, front | <img alt="Cisco WS-C2960X-48FPS-L switch, front, drawing from this repository" src="assets/png/cisco/WS-C2960X-48FPS-L_front.png" width="560"> |
+| HPE DL380 Gen11 server, 8 SFF front | <img alt="HPE DL380 Gen11 server, 8 SFF front, drawing from this repository" src="assets/png/hpe/DL380-Gen11_front_8sff.png" width="560"> |
+| Cisco Meraki CW9172I access point, top | <img alt="Cisco Meraki CW9172I access point, top, drawing from this repository" src="assets/png/cisco-meraki/CW9172I_top.png" width="160"> |
+
+## What's in It
+
+| Folder | What you find there |
+|---|---|
+| [assets/visio](assets/visio) | Visio stencils (`.vssx`), one per device and one per vendor |
+| [assets/svg](assets/svg), [assets/png](assets/png) | The same views as pictures |
+| [assets/samples](assets/samples) | Sample drawings with the shapes placed |
+| [devices](devices) | The source of each device, with its notes |
+| [templates](templates) | Blank rack-unit outlines |
+| [tools](tools) | The build scripts and the repository check |
+
+## Status
+
+9 of 39 devices are marked `complete` and 30 `needs-review`. The [catalog](#catalog) says which is which. The
+checks on pull requests don't rebuild the drawings or open them in Visio.
 
 ## Using a Stencil
 
@@ -102,3 +134,13 @@ python3 tools/build_all.py apc/SRT3000RMXLA  # one device (vendor bundle is alwa
 
 Drawings are original illustrations made from vendor product photos and datasheets; they are not
 vendor artwork. Product names and logos are trademarks of their owners.
+
+## Contributing and Security
+
+- **Ideas and bugs** are welcome. [CONTRIBUTING.md](CONTRIBUTING.md) says how a change gets in.
+- **Security problems** go in private: see [SECURITY.md](SECURITY.md).
+
+## License
+
+[MIT](LICENSE) for the drawings and scripts in this repository. Product names and logos belong to their owners (see
+[Trademarks](#trademarks)), and the MIT license gives you no rights to them.
