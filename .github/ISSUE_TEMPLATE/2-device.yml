@@ -1,0 +1,26 @@
+name: New device or view
+description: Ask for a device that isn't in the catalog, or for a missing view of one that is.
+labels: [enhancement]
+body:
+  - type: input
+    id: device
+    attributes:
+      label: Vendor and part number
+      description: One device per issue. The exact part number matters, because ports differ between models.
+      placeholder: Cisco C9300-48P
+    validations:
+      required: true
+  - type: input
+    id: views
+    attributes:
+      label: Which views
+      placeholder: Front and rear
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Where the details are
+      description: Links to the vendor's datasheet or hardware guide, with dimensions and ports. Please link vendor photos, don't attach them.
+    validations:
+      required: true
