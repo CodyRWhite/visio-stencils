@@ -1,4 +1,4 @@
-# Cisco Meraki MR57 - sources and notes
+# Cisco Meraki MR57: Sources and Notes
 
 Status: needs-review.
 
@@ -7,7 +7,7 @@ Status: needs-review.
 - Install guide: https://documentation.meraki.com/Wireless/Install_and_Get_Started/Installation_Guides/MR57_Installation_Guide
 - Diagrams read (not stored): 'MR57 Top View with LED Indicator' (files/17462: CISCO logo centre, LED below it) and 'MR57 Back Panel' (files/17463: cable access bay at top, USB slot on left edge, Kensington at top-right edge, 4 feet).
 
-## Assumptions / open questions
+## Assumptions / Open Questions
 - Positions of DC jack, ETH0, ETH1 and reset inside the bay are estimated; guide gives no reset location.
 - USB slot is on the left edge of the body; drawn as a USB-A symbol at the edge (not true edge-on).
 - Corner radius / side scoops approximate.

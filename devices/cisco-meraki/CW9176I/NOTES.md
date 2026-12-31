@@ -1,4 +1,4 @@
-# Cisco CW9176I (Meraki-managed) - sources and notes
+# Cisco CW9176I (Meraki-managed): Sources and Notes
 
 Status: needs-review.
 
@@ -7,7 +7,7 @@ Status: needs-review.
 - Meraki install guide: https://documentation.meraki.com/Wireless/Install_and_Get_Started/Installation_Guides/CW9176I_Installation_Guide (top-view diagram files/30962 with callouts 1-6; face view files/30961)
 - Callout mapping used: 1 GPS antenna port, 2 security hasp, 3 mode (reset) button, 4 RJ-45 console, 5 Ethernet (Eth1, mGig), 6 Kensington. Taken from the guide's labelled list order (fetched summary of the guide).
 
-## Open questions
+## Open Questions
 - Callout-to-port mapping (4 vs 5) inferred from list order and port appearance; please confirm against the printed legend.
 - Edge view is drawn from a perspective diagram; x positions scaled linearly. Silhouette simplified.
 - USB 2.0 on a side edge; not drawn.

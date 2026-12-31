@@ -1,4 +1,4 @@
-# Avocent MergePoint Unity MPU2032 — sources and notes
+# Avocent MergePoint Unity MPU2032: Sources and Notes
 
 Status: needs-review (two small questions below; layout otherwise photo-verified).
 
@@ -8,10 +8,10 @@ Status: needs-review (two small questions below; layout otherwise photo-verified
 - Quick install guide: https://vertiv.com/4adbcd/globalassets/products/monitoring-control-and-management/ip-kvm/avocent-mergepoint-unity-quick-installation-guide.pdf
 - Photos (not committed): rear https://www.vertiv.com/492ded/globalassets/shared/avocent-mpu2032dac-digital-kvm-switch.png ; front angle https://www.vertiv.com/492df2/globalassets/shared/avocent-mpu2032dac-digital-kvm-switch2.png
 
-## Dimensions used
+## Dimensions Used
 Front 482.6 x 44.45 mm (1U incl. ears); rear 432 x 43.7 mm. Depth 340 mm. Weight not found (8.6 lb listed only for the 8032).
 
-## Open questions for Cody
+## Open Questions
 1. Single RJ45-style port between PDU 2 and VGA: drawn and labelled "ACI" (guide lists an ACI port for cascading); photo is too small to read the silkscreen.
 2. Target port numbering: drawn odd numbers on the top row, even on the bottom row (1/2 ... 31/32) from the photo's two label rows; unconfirmed.
 3. Photo is low resolution (800 px); small labels (LAN/PDU/MODEM/SETUP) from the guide's port names.

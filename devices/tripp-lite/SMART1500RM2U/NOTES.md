@@ -1,4 +1,4 @@
-# Tripp Lite SMART1500RM2U — sources and notes
+# Tripp Lite SMART1500RM2U: Sources and Notes
 
 Status: complete (photo-verified; small silkscreen labels are barely legible in the photo, see assumptions).
 
@@ -9,7 +9,7 @@ Status: complete (photo-verified; small silkscreen labels are barely legible in 
 - Photos (Eaton media, not committed): front straight-on https://www.eaton.com/mdmfiles/PDM95819704/SMART1500RM2U_DT01/1000x1000_300dpi ;
   rear straight-on https://www.eaton.com/mdmfiles/PDM95819702/SMART1500RM2U_BK/1000x1000_300dpi ; angle https://www.eaton.com/mdmfiles/PDM95819703/SMART1500RM2U_C/1000x1000_300dpi
 
-## Dimensions used
+## Dimensions Used
 Front 482.6 x 88.9 mm (2U incl. ears); rear 439 x 88 mm chassis (spec 3.45 x 17.3 x 13.45 in).
 
 ## Assumptions

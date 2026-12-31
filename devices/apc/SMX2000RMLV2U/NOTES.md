@@ -1,4 +1,4 @@
-# APC SMX2000RMLV2U — sources and notes
+# APC SMX2000RMLV2U: Sources and Notes
 
 Status: complete (photo-verified front and rear; not opened in Microsoft Visio, validated in LibreOffice).
 
@@ -10,7 +10,7 @@ Status: complete (photo-verified front and rear; not opened in Microsoft Visio, 
   front = https://cdn.blueally.com/apcguard/images/SMX2000RMLV2U_gallery_1.jpg
   rear (rack orientation, straight on) = .../SMX2000RMLV2U_gallery_3.jpg ; tower rear = gallery_4.jpg
 
-## Dimensions used
+## Dimensions Used
 Front 482.6 x 88.9 mm (2U incl. ears); rear 432 x 85 mm chassis. Depth 667 mm.
 
 ## Assumptions

@@ -1,4 +1,4 @@
-# Cisco WS-C2960X-48TS-LL - sources and notes
+# Cisco WS-C2960X-48TS-LL: Sources and Notes
 
 Status: needs-review. Shared drawing code: devices/cisco/_lib_2960x.py (LAN Lite; **no** FlexStack-Plus slot (rear left is blank)).
 
@@ -15,7 +15,7 @@ Status: needs-review. Shared drawing code: devices/cisco/_lib_2960x.py (LAN Lite
 ## Dimensions
 1U; data sheet H x D x W 1.75 x D x 17.5 in (44.5 x 445 mm chassis, depth in device.json props). Front drawn 482.6 x 44.45 incl. ears; rear 445 x 44.45.
 
-## Assumptions / open questions
+## Assumptions / Open Questions
 - Cisco's own figures cover 24PD/48FPD-class fronts; layout for this model is inferred from them plus the family photo.
 - Port pitch, left-panel width and LED/USB positions are estimated to scale from photos, not measured.
 - Left front panel: top strip = cisco logo, Mode button, SYST/STAT/SPED/STCK LEDs, 2x USB-A, USB mini-B console; mgmt RJ45 over RJ45 console. Exact LED set/order not verified at high zoom.

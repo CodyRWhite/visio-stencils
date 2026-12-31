@@ -1,4 +1,4 @@
-# Cisco C1111-8P - sources and notes
+# Cisco C1111-8P: Sources and Notes
 Status: needs-review (no photo viewed).
 
 ## Sources
@@ -9,5 +9,5 @@ Status: needs-review (no photo viewed).
 ## Notes
 - Desktop/compact, real footprint, no ears. It is rack-mountable with an optional rack-mount kit (ears not drawn).
 - Views: Top (323 x 230), Front (logo face), Rear (I/O face carrying all ports).
-## Assumptions / open questions
-- Rear port order (lock, GND, switch, DC in, reset, USB 3.0, micro-USB console, WAN0, WAN1 combo, LAN0-7) is my best reading, not photo-confirmed. Which ports are PoE/PoE+ is not marked. Confirm the order and which face the LAN ports are on.
+## Assumptions / Open Questions
+- Rear port order (lock, GND, switch, DC in, reset, USB 3.0, micro-USB console, WAN0, WAN1 combo, LAN0-7) is a best reading, not photo-confirmed. Which ports are PoE/PoE+ is not marked. Confirm the order and which face the LAN ports are on.

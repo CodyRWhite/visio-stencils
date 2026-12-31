@@ -1,4 +1,4 @@
-# Cisco C8300-1N1S-4T2X - sources and notes
+# Cisco C8300-1N1S-4T2X: Sources and Notes
 Status: needs-review (no photo viewed).
 
 ## Sources
@@ -6,6 +6,6 @@ Status: needs-review (no photo viewed).
 - Q&A: https://www.cisco.com/c/en/us/products/collateral/routers/catalyst-8300-series-edge-platforms/q-and-a-c67-744085.pdf
 
 ## Assumptions
-- Ports and slots on the rear, front mostly blank, per your brief. Rear order (2 PSU bays, fan tray, SM, NIM, PIM, USB/console/MGMT, 4x1GE as 2 RJ45 + 2 SFP, 2x SFP+) is a best reading, not photo-confirmed. Which of the 4x1G are RJ45 vs SFP, and 10G placement, unconfirmed. Slots drawn as blank covers.
-## Open questions
+- Ports and slots on the rear, front mostly blank. Rear order (2 PSU bays, fan tray, SM, NIM, PIM, USB/console/MGMT, 4x1GE as 2 RJ45 + 2 SFP, 2x SFP+) is a best reading, not photo-confirmed. Which of the 4x1G are RJ45 vs SFP, and 10G placement, unconfirmed. Slots drawn as blank covers.
+## Open Questions
 - Confirm rear layout and slot widths from a photo or HIG figure.

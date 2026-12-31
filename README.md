@@ -1,7 +1,21 @@
 # Visio Stencils
 
-To-scale front/rear drawings of rack and network hardware, published as **SVG**, **PNG** and
-**Visio stencils (.vssx)**, for gear that has no usable vendor stencil online.
+Drawing a rack and the vendor has no usable stencil for that one box? Visio Stencils has to-scale
+drawings of rack and network hardware, published as **SVG**, **PNG** and **Visio stencils
+(.vssx)**. Grab a file and drop it into your diagram.
+
+## Using a Stencil
+
+1. **Pick your device** in the [catalog](#catalog) and download its `.vssx` from the Stencil column.
+   Every device for one vendor is also bundled as `<Vendor>_All.vssx` in `assets/visio/<vendor>/`.
+2. **Open it in Visio** with **More Shapes > Open Stencil** and pick the `.vssx`.
+3. **Place the shapes.** They're sized to real dimensions (rack fronts are 19" wide including ears;
+   1U = 1.75"), carry Shape Data (model, power, ports, asset tag, serial, hostname, rack location)
+   and have a connection point on each side.
+
+**Check the status before you rely on a drawing.** `needs-review` means a layout assumption still
+has to be confirmed, and the device's `NOTES.md` says which one. The notes also say what a drawing
+was checked against, and some haven't been opened in Microsoft Visio yet.
 
 ## Layout
 
@@ -25,7 +39,10 @@ Vendor folders are lowercase (`apc`, `cisco`, `hpe`, `dell-emc`, `cisco-meraki`,
 use the vendor's part number. Category (UPS, Switch, Router, Server, Storage, Backup, KVM,
 Firewall, Wireless) lives in `device.json` and drives the catalog below.
 
-## Build
+## Building
+
+You only need this to change a drawing or add a device. It takes Python 3, `rsvg-convert`
+(`librsvg2-bin`) and Pillow:
 
 ```bash
 sudo apt install librsvg2-bin && pip install pillow
@@ -33,10 +50,7 @@ python3 tools/build_all.py                 # everything
 python3 tools/build_all.py apc/SRT3000RMXLA  # one device (vendor bundle is always rebuilt)
 ```
 
-In Visio: **More Shapes > Open Stencil** and pick a `.vssx` from `assets/visio/<vendor>/`.
-Shapes are sized to real dimensions (rack fronts are 19" wide including ears; 1U = 1.75"),
-carry Shape Data (model, power, ports, asset tag, serial, hostname, rack location) and have a
-connection point on each side.
+[Adding a Device](docs/adding-a-device.md) walks you through a new one.
 
 ## Catalog
 
@@ -84,7 +98,7 @@ connection point on each side.
 | Cisco Meraki | MR57 | Wireless | 0U | Top, Ports | [Cisco-Meraki_MR57.vssx](assets/visio/cisco-meraki/Cisco-Meraki_MR57.vssx) | needs-review |
 <!-- CATALOG:END -->
 
-## Notes
+## Trademarks
 
 Drawings are original illustrations made from vendor product photos and datasheets; they are not
 vendor artwork. Product names and logos are trademarks of their owners.

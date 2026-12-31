@@ -1,4 +1,4 @@
-# Dell EMC Unity XT 15-drive 3.5in 3U DAE (D3123F) - sources and notes
+# Dell EMC Unity XT 15-drive 3.5in 3U DAE (D3123F): Sources and Notes
 Status: needs-review (rear layout not confirmed at port level).
 
 Why this device: the Unity XT 380 DPE exists ONLY as a 2U 25x 2.5in enclosure (spec sheet h17713; platform paper h17782). 3.5in drives on an XT 380 go in a DAE: the 3U 15x 3.5in DAE (hybrid arrays only). Other DAEs for the 380: 2U 25x 2.5in DAE (see UnityXT-380 front for the drive look) and 3U 80x 2.5in DAE (not drawn; the spec sheet gives no dimensions for it). A 2U 12x 3.5in DPE existed only on the original Unity (non-XT) hybrid models, not on XT 380.
@@ -13,6 +13,6 @@ Why this device: the Unity XT 380 DPE exists ONLY as a 2U 25x 2.5in enclosure (s
 ## Photo-verified
 - Front no bezel: 15 vertical 3.5in drives, one row, with side tabs (verified).
 - Front with bezel: verified from small listing images (hex pattern, DELL EMC text, XT badge at right; exact badge position approximate).
-## Not confirmed (needs-review)
+## Not Confirmed (needs-review)
 - Rear: only an angled, low-res photo. It shows a PSU band (IEC inlet at one end, fan grille at the other, yellow warning label) at top, a similar PSU band inverted at the bottom, and an LCC strip in between. Drawn as PSU / LCC A + LCC B side by side / PSU. Open questions: are the two LCCs side by side or stacked; the exact port set per LCC (drawn 2x mini-SAS HD + LEDs; the photo suggests RJ45-looking ports that may be a service/other port); PSU width (drawn full width, may be half width with fans).
 - Dell's 15-drive DAE figures 26/27 in h17782 and the Unity Hardware Information Guide (Dell Online Support, login) would settle the rear.
